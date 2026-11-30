@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-infosec:2026-11-30",
+  "sector": "TLDR InfoSec",
+  "sector_slug": "tldr-infosec",
+  "date": "2026-11-30",
+  "source_path": "TLDR InfoSec/article_30-11-2026.md",
+  "source_content_hash": "sha256:662baf29b83f6323a6cb6d22ca97b4a24d1b22cd725f88fd00e2637d59c85cb3",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR INFORMATION SECURITY 2026-11-30",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-11-30:a04",
+          "order": 1,
+          "title": "HOW AMAZON BROUGHT ITS DATA CATALOGS TOGETHER",
+          "summary": "When teams keep data in their own catalogs, it gets hard to know what exists and who can reach it. Go behind the scenes with Amazon's Business Data Technologies [4] team to see how it extended its enterprise catalog (Andes) with Amazon SageMaker. Teams now find datasets, dashboards, and metrics in one place, request access once, and have it enforced the same way across every analytics engine, tied to their corporate identity with a full audit trail.",
+          "url": "https://aws.amazon.com/sagemaker/lakehouse/?refid=8987dd52-6f33-407a-b89b-a7ba025c913c&trk=dcc16600-9ab5-4188-9a43-a5a11d986542&sc_channel=el%3Ftrk%3D8e527f57-c2c6-4735-9367-2b3e9bbdcfd2",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a05",
+          "order": 2,
+          "title": "Read the architecture breakdown.",
+          "summary": "",
+          "url": "https://aws.amazon.com/blogs/big-data/how-amazon-is-moving-to-integrate-catalogs-to-improve-data-discovery-with-amazon-sagemaker/?trk=8e527f57-c2c6-4735-9367-2b3e9bbdcfd2",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "attacks-vulnerabilities",
+      "heading": "ATTACKS & VULNERABILITIES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-11-30:a06",
+          "order": 1,
+          "title": "SOFTWARE GIANT SAP CONFIRMS CYBER INCIDENT AMID REPORTS OF SOURCE CODE BREACH",
+          "summary": "Hackers reportedly stole employee authentication tokens for SAP's GitHub development environment, enabling them to copy and modify source code. SAP confirmed the incident and said it found no evidence of access to customer business data, but it has not said whether altered code reached shipped software or whether the intrusion is contained. In response, SAP restricted GitHub access, paused automated build pipelines, and rotated its code-signing keys. SAP customers should watch for re-signed releases and check recent updates against the new signatures.",
+          "url": "https://therecord.media/sap-germany-cyberattack-github?utm_source=tldrinfosec",
+          "reading_time_minutes": 3,
+          "source_domain": "therecord.media",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a07",
+          "order": 2,
+          "title": "GGUF LLM MODELS WITH HIDDEN MALWARE ON HUGGING FACE REACHED 2,400+ VICTIMS",
+          "summary": "An actor named Mir2k hid a Windows RAT in the last tensor of two \"uncensored\" GGUF models on Hugging Face, then rewrote their chat templates days later so every reply began with a PowerShell line that extracted it. Malspark scanned 3.27 million repos, found five malicious models with 2,428 downloads, and found that the Mir2k payload steals browser credentials and crypto wallets while mining Monero over Tor. Defenders should run community models with a reviewed external template (llama.cpp's --chat-template-file or Ollama's TEMPLATE) and check incoming .gguf files with Malspark's open-source gguf-radar, since antivirus did not flag the hidden payloads.",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/?utm_source=tldrinfosec",
+          "reading_time_minutes": 14,
+          "source_domain": "malspark.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a08",
+          "order": 3,
+          "title": "HACKERS INFILTRATED THE AIR FORCE CLOUD COMPUTING SYSTEM BUT CRITICAL PARTS NOT IMPACTED",
+          "summary": "Hackers breached the Air Force's Cloud One platform in early 2026. The platform supports operations, logistics, maintenance records, weapons tracking, and personnel data. The Pentagon's Cyber Defense Command says it mitigated the threat, and mission-critical and classified systems were reportedly unaffected. The White House National Security Council and Homeland Security Council are investigating.\n\nHOW MUCH DO YOU SPEND ON AI EACH MONTH? One TLDR reader pays $800 across 7 tools. Others run local models. Check out their numbers and add yours in TLDR Community [9]. Sponsor",
+          "url": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "apnews.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "strategies-tactics",
+      "heading": "STRATEGIES & TACTICS",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-11-30:a10",
+          "order": 1,
+          "title": "WHEN AN IP ADDRESS LOOKS LIKE A NUMBER",
+          "summary": "A ClickFix intrusion used curl.exe to pull a PowerShell payload from \"1566454813/455\", which is 93.94.52[.]29 written as a single decimal number that curl accepts with no scheme or dots. Hunts for dotted IPs missed it because the process log kept the number as typed while the network log recorded the real address. Defenders should pull numeric and hex hosts out of command lines for curl, PowerShell, and mshta, decode them with KQL's format_ipv4(), and treat a hit as confirmed only when it matches a ConnectionSuccess event or a Run/RunOnce registry write from the same process.",
+          "url": "https://detect.fyi/when-an-ip-address-looks-like-a-number-a2aac799ebca?utm_source=tldrinfosec",
+          "reading_time_minutes": 8,
+          "source_domain": "detect.fyi",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a11",
+          "order": 2,
+          "title": "THE V8 JAVASCRIPT RUNTIME UNDERMINED MY CONSTANT-TIME JAVASCRIPT LIBRARY",
+          "summary": "Researchers found that V8 leaked secret-dependent cache behavior from constant-time-js, a JavaScript library intended to demonstrate constant-time cryptographic operations. The select, select_alt, and select_ints functions used branchless masks, but V8's ToBoolean handling branched on secret values. It also read true and false objects from different cache lines. Signed-zero handling created another timing difference. The maintainer verified the report, released version 0.5.0, requested a CVE, and removed booleans and negation-and-mask patterns from internal selection code. The fix uses numeric 0/1 flags and subtraction from positive zero. The reporter confirmed the patched code no longer showed the leakage. WebAssembly has no constant-time guarantee.",
+          "url": "https://soatok.blog/2026/09/12/the-v8-javascript-runtime-undermined-my-constant-time-javascript-library/?utm_source=tldrinfosec",
+          "reading_time_minutes": 17,
+          "source_domain": "soatok.blog",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a12",
+          "order": 3,
+          "title": "ADAPTING TO AI PENETRATION TESTING ORCHESTRATORS: THE MODERN SECURITY MODEL",
+          "summary": "ARTEX kicked off an advent of AI penetration testing orchestrators, with Cloudflare now tracking over 50 tools. These tools are shifting the threat landscape because they can quickly “acquire” new skills and operate faster and at a larger scale than humans, enabling them to discover and exploit small mistakes. To combat this spread, Cloudflare introduced the Modern Security Model, which outlines six pillars of defense-in-depth to protect modern applications.",
+          "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/?utm_source=tldrinfosec",
+          "reading_time_minutes": 11,
+          "source_domain": "blog.cloudflare.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-11-30:a04-02",
+          "order": 1,
+          "title": "HOW AMAZON CUT DOWN ON SHADOW DATA",
+          "summary": "Amazon's Business Data Technologies team brought datasets, dashboards, and metrics into one governed catalog with Amazon SageMaker [4], so access is requested once, enforced across every engine, and tied to each user's corporate identity. Read the",
+          "url": "https://aws.amazon.com/sagemaker/lakehouse/?refid=8987dd52-6f33-407a-b89b-a7ba025c913c&trk=dcc16600-9ab5-4188-9a43-a5a11d986542&sc_channel=el%3Ftrk%3D8e527f57-c2c6-4735-9367-2b3e9bbdcfd2",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a05-02",
+          "order": 2,
+          "title": "architecture breakdown.",
+          "summary": "",
+          "url": "https://aws.amazon.com/blogs/big-data/how-amazon-is-moving-to-integrate-catalogs-to-improve-data-discovery-with-amazon-sagemaker/?trk=8e527f57-c2c6-4735-9367-2b3e9bbdcfd2",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a13",
+          "order": 3,
+          "title": "SQLGUARDLLM",
+          "summary": "sqlguardllm is a SQL firewall that sits between an LLM and a database: it allows only one read-only statement on allowlisted tables and columns, and adds a row filter for each user and a row limit. Instead of matching keywords, it parses queries into a syntax tree with sqlglot, so it catches tricks like a DELETE hidden inside a CTE or SELECT INTO, blocks risky functions like pg_read_file, and rejects any query it can't parse. The Apache-2.0 alpha supports Python, Node.js, and .NET and works as a CLI, HTTP sidecar, or MCP server for text-to-SQL agents.",
+          "url": "https://github.com/jmmana/sqlguardllm?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a14",
+          "order": 4,
+          "title": "1TIME.IO",
+          "summary": "1time.io encrypts secrets and files up to 250 MB in the browser with AES-256-GCM and keeps the key in the URL fragment, so the server only ever stores ciphertext. Read access is gated by a token derived with HKDF, and the server holds only its SHA-256 hash, so a leaked database can't decrypt a link or burn it. The MIT-licensed Go and Redis stack self-hosts with Docker Compose, and its CLI and Chromium extension work with any instance.",
+          "url": "https://github.com/shingrus/1time.io?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a15",
+          "order": 5,
+          "title": "LIBKRUN",
+          "summary": "libkrun is a dynamic library that allows programs to easily acquire the ability to run processes in a partially isolated environment using LVM on Linux, HVF on macOS/ARM64, and WHP on Windows.",
+          "url": "https://github.com/libkrun/libkrun?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-11-30:a16",
+          "order": 1,
+          "title": "CREDIT CARD SKIMMING SCRIPTS USING WEBRTC FOUND ON POPULAR SHOPPING SITES",
+          "summary": "In the week before Black Friday, attackers planted a card skimmer on the online stores of Samsonite, American Tourister, Lascana, Revolve, and FWRD through a tampered Quorum marketing pixel, edited Seers cookie-banner settings, and Revolve's own CDN. The skimmer ran only on mobile checkout pages, pulled its code, and sent stolen card data over a WebRTC data channel through Cloudflare's TURN relay, which CSP connect-src rules don't cover. Defenders should set a strict connect-src allowlist on payment pages to block the setup requests to northbridgeads[.]com, and should hunt for Insds.js or gtage.js loaded from brand-named S3 buckets.",
+          "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer?utm_source=tldrinfosec",
+          "reading_time_minutes": 7,
+          "source_domain": "infohawk.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a17",
+          "order": 2,
+          "title": "FREE E-GOVERNMENT PLATFORM THAT SERVES TWO BILLION PEOPLE IN TEN COUNTRIES HAS CRITICAL SQL INJECTION BUG",
+          "summary": "India's DIGIT e-government platform has CVE-2026-136706, a CVSS 9.3 SQL injection flaw in its User and Access Control Service. An unauthenticated remote attacker can send crafted API input and run arbitrary SQL queries, potentially reading, changing, or deleting database records. eGov India has released DIGIT v2.9.3 with a fix. All Indian state and union territory governments, over 20,000 local bodies, and nine other countries use DIGIT.",
+          "url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "theregister.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a18",
+          "order": 3,
+          "title": "NEW BALANCE JAPAN SUFFERS BREACH EXPOSING 3.7M CUSTOMER RECORDS",
+          "summary": "The Japanese subsidiary of New Balance suffered a data breach affecting 3.7M customer records through a third-party breach involving the KARTE analytics and marketing platform. The exposed data includes customer numbers, gender, dates of birth, purchased product names, and 120K hashed email addresses. New Balance Japan said the exposed data did not include full names, phone numbers, credit card numbers, or passwords.",
+          "url": "https://links.tldrnewsletter.com/0gGbmw",
+          "reading_time_minutes": 2,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-11-30:a04-03",
+          "order": 1,
+          "title": "INSIDE AMAZON'S GOVERNED DATA CATALOG",
+          "summary": "See how Amazon gives teams one place to find data, with the same",
+          "url": "https://aws.amazon.com/sagemaker/lakehouse/?refid=8987dd52-6f33-407a-b89b-a7ba025c913c&trk=dcc16600-9ab5-4188-9a43-a5a11d986542&sc_channel=el%3Ftrk%3D8e527f57-c2c6-4735-9367-2b3e9bbdcfd2",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a05-03",
+          "order": 2,
+          "title": "access rules on every engine. Read the architecture breakdown.",
+          "summary": "",
+          "url": "https://aws.amazon.com/blogs/big-data/how-amazon-is-moving-to-integrate-catalogs-to-improve-data-discovery-with-amazon-sagemaker/?trk=8e527f57-c2c6-4735-9367-2b3e9bbdcfd2",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a19",
+          "order": 3,
+          "title": "GOOGLE WILL SOON SHARE ANDROID DEVELOPERS' ADDRESSES PUBLICLY",
+          "summary": "Starting March 1, 2027, Google will show the phone numbers and addresses of Android developers who declare themselves traders under the EU DSA and UK law to Play Store users worldwide, going further than Apple's EU-only disclosure and leaving home-based indie developers with no PO Box option.",
+          "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "engadget.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a20",
+          "order": 4,
+          "title": "SWITZERLAND CONFIRMS AI-ASSISTED CYBERATTACKS BREACHED CRITICAL INFRASTRUCTURE OPERATORS",
+          "summary": "Switzerland says AI agents breached systems at four of five confirmed targets.",
+          "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "thehackernews.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-11-30:a21",
+          "order": 5,
+          "title": "DWP CONFIRMS CYBER ATTACK FORCED IT TO TAKE PENSION AND BENEFITS SYSTEMS OFFLINE",
+          "summary": "The UK Department for Work and Pensions confirmed an unauthorized attempt to access its system, forcing pension and benefits services offline.",
+          "url": "https://www.bbc.com/news/articles/cmlyeqd14d7qo?utm_source=tldrinfosec%5B22%5D%5B23",
+          "reading_time_minutes": 3,
+          "source_domain": "bbc.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}

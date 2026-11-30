@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-data:2026-11-30",
+  "sector": "TLDR Data",
+  "sector_slug": "tldr-data",
+  "date": "2026-11-30",
+  "source_path": "TLDR Data/article_30-11-2026.md",
+  "source_content_hash": "sha256:d8cc1fe7ab5217a74bd2a7559010010af3a1aa1f402d4d6c8f6f033a0e951df1",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DATA 2026-11-30",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-data:2026-11-30:a04",
+          "order": 1,
+          "title": "INDEED MODERNIZES A PETABYTE-SCALE DATA LAKE USING APACHE ICEBERG AND AWS",
+          "summary": "Learn how Indeed modernized its 101-petabyte data lake with Apache Iceberg on Amazon S3 Tables [4], moving to a managed, open architecture that handles maintenance automatically and keeps all four of its query engines running.\n\nKEY HIGHLIGHTS:\n\n* 100% migration from hybrid cloud to AWS * 10% annual cost savings on data lake * 1,000+ developer hours saved each year * Improved data interoperability using Apache Iceberg open table format",
+          "url": "https://aws.amazon.com/solutions/case-studies/indeed-s3-tables-case-study/?trk=d84fa3fb-e078-410a-bce6-8270df6b652b",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-data:2026-11-30:a04-02",
+          "order": 2,
+          "title": "Read the Indeed case study",
+          "summary": "",
+          "url": "https://aws.amazon.com/solutions/case-studies/indeed-s3-tables-case-study/?trk=d84fa3fb-e078-410a-bce6-8270df6b652b",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "deep-dives",
+      "heading": "DEEP DIVES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-data:2026-11-30:a05",
+          "order": 1,
+          "title": "THE DATABASE PIN: ZERO-DOWNTIME DATABASE MIGRATIONS WITH STRONG READ-AFTER-WRITE CONSISTENCY",
+          "summary": "LinkedIn migrated its financial systems from Oracle to MySQL with zero downtime or data loss. It used short-lived Database Pins to keep each customer's reads and writes on the same database long enough for replication to catch up before allowing traffic to switch.",
+          "url": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency?utm_source=tldrdata",
+          "reading_time_minutes": 11,
+          "source_domain": "linkedin.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-11-30:a06",
+          "order": 2,
+          "title": "CODE MODE VS. TOOL CALLING BENCHMARKS FIND A 16-TOOL CROSSOVER",
+          "summary": "In one benchmark, Code Mode used about 120x fewer tokens and ran 18x faster than direct tool calling on 100-item tasks by processing intermediate results in a sandbox. Direct tool calling was more reliable for simple lookups and generally used fewer tokens below roughly 16 available tools, while results for multi-step tasks varied.",
+          "url": "https://towardsdatascience.com/code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover/?utm_source=tldrdata",
+          "reading_time_minutes": 19,
+          "source_domain": "towardsdatascience.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-11-30:a07",
+          "order": 3,
+          "title": "A DOCUMENTATION ASSISTANT ON AIVEN: ARCHITECTURE AND DATA CONTRACTS",
+          "summary": "Aiven illustrates an architecture for a RAG-based documentation assistant using Kafka and Schema Registry for replayable ingestion, Kafka Connect for code-free indexing, pgvector and OpenSearch for hybrid retrieval, and ClickHouse for observability. Experiments highlight two challenges: hybrid search alone cannot establish source authority, and semantic answer caching can be unreliable because questions with opposite answers may exhibit higher embedding similarity than genuine paraphrases.",
+          "url": "https://aiven.io/blog/documentation-assistant-architecture-data-contracts?utm_source=tldrdata",
+          "reading_time_minutes": 10,
+          "source_domain": "aiven.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-11-30:a08",
+          "order": 4,
+          "title": "OUTGROWING LAMBDA FUNCTIONS, NOT LAMBDA",
+          "summary": "Honeycomb shifted most query compute from Lambda Functions to Lambda Managed Instances after realizing its workload had enough steady, network-bound traffic to make pay-per-wall-clock expensive. The migration and follow-up tuning cut query cost per hour of customer data queried by about 40% in the US and 56% in Europe.",
+          "url": "https://www.honeycomb.io/blog/outgrowing-lambda-functions-not-lambda?utm_source=tldrdata",
+          "reading_time_minutes": 18,
+          "source_domain": "honeycomb.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-advice",
+      "heading": "OPINIONS & ADVICE",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-data:2026-11-30:a09",
+          "order": 1,
+          "title": "CONVERGED DATABASE VERSUS LAKEHOUSE PLATFORM FOR AI AGENTS",
+          "summary": "AI agents sharpen a familiar architecture tradeoff: use a converged database when every read must reflect one transactionally consistent moment, and use a lakehouse when some replication lag is acceptable. The useful takeaway is not choosing one camp universally, but splitting workloads by consistency needs: write-critical reads stay converged, analytics can generally tolerate synchronized copies.",
+          "url": "https://www.kai-waehner.de/blog/2026/11/27/converged-database-versus-lakehouse-platform-ai-agents?utm_source=tldrdata",
+          "reading_time_minutes": 6,
+          "source_domain": "kai-waehner.de",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-11-30:a10",
+          "order": 2,
+          "title": "PGAIBENCH AND AAA: CAN AI SAFELY CHANGE PRODUCTION POSTGRES?",
+          "summary": "In PostgresAI's benchmark, 13 of 408 AI-generated changes caused harm on live Postgres test clusters under load. In a retrospective replay, rehearsing changes on a live clone and adding an independent AI reviewer would have blocked 12 of those 13 harmful changes while approving 377 of 378 safe or unclassified changes.",
+          "url": "https://postgres.ai/blog/20261123-pgaibench?utm_source=tldrdata",
+          "reading_time_minutes": 21,
+          "source_domain": "postgres.ai",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-11-30:a11",
+          "order": 3,
+          "title": "HOW THE GRAPHS GET MADE",
+          "summary": "Ryan Burge publishes two editions of Graphs about Religion each week by starting with questions his data can answer and building each story around charts he makes in R. He uses AI to speed up coding, proofread drafts, and generate titles and cover art, while writing and recording each piece himself to preserve his voice.",
+          "url": "https://www.graphsaboutreligion.com/p/how-the-graphs-get-made?utm_source=tldrdata",
+          "reading_time_minutes": 6,
+          "source_domain": "graphsaboutreligion.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-data:2026-11-30:a04-03",
+          "order": 1,
+          "title": "HOW INDEED BUILT AN AI-READY DATA LAKE",
+          "summary": "Learn how Indeed modernized its 101 PB data lake with Apache Iceberg on Amazon S3 Tables, saving 1,000+ developer hours a year with a",
+          "url": "https://aws.amazon.com/solutions/case-studies/indeed-s3-tables-case-study/?trk=d84fa3fb-e078-410a-bce6-8270df6b652b",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-data:2026-11-30:a04-04",
+          "order": 2,
+          "title": "managed, open architecture. Read the Indeed case study.",
+          "summary": "",
+          "url": "https://aws.amazon.com/solutions/case-studies/indeed-s3-tables-case-study/?trk=d84fa3fb-e078-410a-bce6-8270df6b652b",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-11-30:a12",
+          "order": 3,
+          "title": "MASON: A DROP-IN POSTGRES READ REPLICA FOR ANALYTICS",
+          "summary": "Mason is a drop-in Postgres read replica built for analytics. On 10 million rows, a GROUP BY took 15.7 seconds on the Postgres primary and 0.193 seconds on Mason. It is a single Node.js process under Apache-2.0 that keeps its config and synced data in a local folder.",
+          "url": "https://masondata.ai/?utm_source=tldrdata",
+          "reading_time_minutes": 5,
+          "source_domain": "masondata.ai",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-11-30:a13",
+          "order": 4,
+          "title": "PEAT: A FORK OF NEON'S SERVERLESS POSTGRES, ON POSTGRES 18 AND 19",
+          "summary": "Peat is a fork of Neon's open-source serverless Postgres, kept for Postgres 18 and 19 after Neon's repository stopped taking new Postgres releases in 2025. It adds a Kubernetes operator that installs and runs the platform.",
+          "url": "https://github.com/Zabaca/peat?utm_source=tldrdata",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-11-30:a14",
+          "order": 5,
+          "title": "RECAP OF MICROSOFT IGNITE 2026: COPILOT AS THE WORK OS AND AGENT GOVERNANCE",
+          "summary": "Microsoft Ignite 2026 highlighted the convergence of enterprise data platforms and agentic AI. Key announcements include Azure HorizonDB, a PostgreSQL-compatible database with native vector indexing, zero-copy federation between Salesforce Data 360 and Fabric OneLake, and knowledge graphs in Foundry IQ (preview). Microsoft IQ exposes enterprise context to MCP-compatible agents, extending governed data access beyond Microsoft's own ecosystem.",
+          "url": "https://www.infoq.com/news/2026/11/microsoft-ignite-2026-recap?utm_source=tldrdata",
+          "reading_time_minutes": 9,
+          "source_domain": "infoq.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-data:2026-11-30:a15",
+          "order": 1,
+          "title": "ELEVEN SMALL MEASUREMENTS ON POSTGRESQL 18: JOINS, CASTS, TOAST, AND TYPES",
+          "summary": "Tiny SQL choices still matter, as illustrated by these PostgreSQL 18 microbenchmarks. EXISTS and IN now optimize well, but a JOIN can still explode intermediate rows before deduping. Casts or wrappers on indexed columns can turn an index lookup into a slower sequential scan.",
+          "url": "https://explainmeasured.com/posts/joins-casts-toast-pg18?utm_source=tldrdata",
+          "reading_time_minutes": 3,
+          "source_domain": "explainmeasured.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-11-30:a16",
+          "order": 2,
+          "title": "ALL YOUR GUCS IN A ROW: SEGMENT_SIZE",
+          "summary": "PostgreSQL relation size is inferred by walking 1GB segment files, which creates a nasty failure mode: if a middle segment disappears, the database can look healthy while silently truncating data. Keep the default segment size, and always verify file-level backups with pg_verifybackup before startup.",
+          "url": "https://thebuild.com/blog/all-your-gucs-in-a-row-segment_size?utm_source=tldrdata",
+          "reading_time_minutes": 6,
+          "source_domain": "thebuild.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-data:2026-11-30:a17",
+          "order": 1,
+          "title": "ENABLING MID-EPOCH TRAINING RESUMPTION WITH RAY TRAIN",
+          "summary": "Ray Train now supports mid-epoch recovery by checkpointing data loader state alongside the model, so a restart resumes from the exact consumed rows instead of skipping ahead.",
+          "url": "https://anyscale.com/blog/mid-epoch-resumption-ray-train?utm_source=tldrdata",
+          "reading_time_minutes": 7,
+          "source_domain": "anyscale.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-11-30:a18",
+          "order": 2,
+          "title": "I DON'T WANT A LESSON IN COMPUTER SCIENCE!",
+          "summary": "How to replicate Star Trek: The Next Generation scenes with DuckDB.",
+          "url": "https://duckdb.org/2026/11/25/star-trek-queries-duckdb.html?utm_source=tldrdata",
+          "reading_time_minutes": 29,
+          "source_domain": "duckdb.org",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
