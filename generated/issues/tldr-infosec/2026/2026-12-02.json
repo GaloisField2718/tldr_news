@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-infosec:2026-12-02",
+  "sector": "TLDR InfoSec",
+  "sector_slug": "tldr-infosec",
+  "date": "2026-12-02",
+  "source_path": "TLDR InfoSec/article_02-12-2026.md",
+  "source_content_hash": "sha256:cb7f50491997adb53944f0d2aecc32cb7d9e5a6b28d875689a9f7c69a93e2ce0",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR INFORMATION SECURITY 2026-12-02",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-02:a04",
+          "order": 1,
+          "title": "INNOVATE FAST. STAY AUDIT-READY.",
+          "summary": "Amazon Connect Customer [5] brings agentic AI to customer experience without adding attack surface. Everything stays inside a single AWS trust boundary, with no third-party network hops or vendor proxies.\n\n* TURN-LEVEL POLICY ENFORCEMENT: every AI reasoning step is evaluated in real time before a response reaches the customer. * CITATION-BACKED ANSWERS: every response links to your approved source content, for auditable proof. * MACHINE-SPEED GOVERNANCE: no more slow manual committee reviews.",
+          "url": "https://aws.amazon.com/products/connect/customer/security/?trk=b1ed6573-0602-4849-ab33-782ba14b50b8&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a05",
+          "order": 2,
+          "title": "See security and compliance [4]or explore Amazon Connect Customer.",
+          "summary": "",
+          "url": "https://aws.amazon.com/products/connect/customer/?trk=b1ed6573-0602-4849-ab33-782ba14b50b8&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "attacks-vulnerabilities",
+      "heading": "ATTACKS & VULNERABILITIES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-02:a06",
+          "order": 1,
+          "title": "CRITICAL VULNERABILITY IN ERLANG/OTP TLS CLIENT IMPLEMENTATION DISCLOSED",
+          "summary": "CVE-2026-124286, rated 9.1, allows an adversary-in-the-middle to bypass TLS 1.2 authentication. An unsigned ServerKeyExchange message without a certificate can cause an Erlang/OTP client to accept an unauthenticated server connection. It affects Erlang/OTP 17.0 and later, as well as SSL 5.3.4 and later. Upgrade to a patched release or restrict clients to TLS 1.3. Static RSA key transport is a temporary workaround that lacks forward secrecy.",
+          "url": "https://www.scworld.com/brief/critical-vulnerability-in-erlang-otp-tls-client-implementation-disclosed?utm_source=tldrinfosec",
+          "reading_time_minutes": 1,
+          "source_domain": "scworld.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a07",
+          "order": 2,
+          "title": "‘TROJANPONY' TARGETS AI CODING TOOLS, SENDS MALWARE TO 400+ REPOS",
+          "summary": "TrojanPony spreads MopsStealer through trojanized AI coding-agent skills and plug-ins. It reached 487 public GitHub repositories. 413 malicious copies or forks remained available on November 26. Infected Windows systems load a malicious libcurl.dll via a renamed Notepad++ updater, disable Defender exclusions, run MopsStealer as RuntimeBroker.exe, persist through scheduled tasks, bypass UAC, and tamper with AMSI. Stolen GitHub tokens can compromise repositories and expose CI/CD secrets.",
+          "url": "https://links.tldrnewsletter.com/Y4HWIu",
+          "reading_time_minutes": 3,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a08",
+          "order": 3,
+          "title": "CRITICAL RABBITMQ OAUTH2 FLAW COULD GRANT ADMIN ACCESS WITHOUT CREDENTIALS",
+          "summary": "RabbitMQ disclosed a critical OAuth2 flaw (GHSA-cfvg-5q96-8mhm), rated 9.1, affecting management-plugin deployments with OAuth2 enabled and a configured client secret. An unauthenticated caller can reach the management port and prompt the broker to issue a signed token with attacker-chosen scopes. A demonstrated token created a persistent administrator account and accessed AMQP queues and messages across all virtual hosts. Fixes were shipped in RabbitMQ 4.4.1 and 4.3.8 on November 16. The 4.2 branch has no community fix.",
+          "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "thehackernews.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "strategies-tactics",
+      "heading": "STRATEGIES & TACTICS",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-02:a09",
+          "order": 1,
+          "title": "AI TEAMS NEED TO PROVE THEIR PRIVACY PROTECTIONS STILL WORK AS MODELS AND PERMISSIONS CHANGE",
+          "summary": "Evolving AI systems expose sensitive data to unauthorized access when organizations rely on standard compliance checklists and one-time reviews. AI teams must implement continuous failure-path testing to monitor retrieval leakage. This testing must also enforce data-use restrictions and verify agent authority limits.",
+          "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change?utm_source=tldrinfosec",
+          "reading_time_minutes": 5,
+          "source_domain": "venturebeat.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a10",
+          "order": 2,
+          "title": "DEPENDENCY VULNERABILITIES",
+          "summary": "Dependency vulnerabilities target an organization's internal build environment and developers to attack an organization from the inside. Dependency confusion occurs when an attacker registers an internal package name on a public registry and publishes a malicious package under that name, whereas dependency hijacking occurs when an attacker compromises a public package and uploads a malicious version. To defend against confusion, defenders should route all package installations through an internal proxy that does not fall back to public registries for internal names and also claim their org scope or namespace on public registries. To defend against hijacking, defenders should commit lock files alongside code, use dependency cooldowns, and disable install scripts.",
+          "url": "https://executiveoffense.beehiiv.com/p/dependency-vulnerabilities?utm_source=tldrinfosec",
+          "reading_time_minutes": 10,
+          "source_domain": "executiveoffense.beehiiv.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a11",
+          "order": 3,
+          "title": "THE RISE OF LLMJACKING: HOW THREAT ACTORS MONETIZE COMPROMISED CLOUD AND MODEL RESOURCES",
+          "summary": "Mandiant and Google Threat Intelligence Group (GTIG) have detected an increase in attackers using compromised cloud accounts to hijack LLM access keys. Some threat actors use this access for their own purposes, while others sell it through LLM mixers or other services. The post includes threat-hunting tips for AWS, Azure, and GCP environments.",
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models?utm_source=tldrinfosec",
+          "reading_time_minutes": 15,
+          "source_domain": "cloud.google.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-02:a04-02",
+          "order": 1,
+          "title": "AI YOUR COMPLIANCE TEAM CAN TRUST.",
+          "summary": "Amazon Connect Customer [5] uses customer context responsibly to make every interaction feel personal, built on a secure, governed AWS foundation. The result: trust, retention and customer experience as a",
+          "url": "https://aws.amazon.com/products/connect/customer/security/?trk=b1ed6573-0602-4849-ab33-782ba14b50b8&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a04-03",
+          "order": 2,
+          "title": "differentiator. See security and compliance.",
+          "summary": "",
+          "url": "https://aws.amazon.com/products/connect/customer/security/?trk=b1ed6573-0602-4849-ab33-782ba14b50b8&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a12",
+          "order": 3,
+          "title": "PATHVIZ",
+          "summary": "PathViz is a small packet path visualizer for Linux that shows how a packet travels through the Netfilter hooks of the kernel.",
+          "url": "https://github.com/iximiuz/pathviz?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a13",
+          "order": 4,
+          "title": "AMAZON VIRTUAL PRIVATE CLOUD (AMAZON VPC) SSE CONNECT HELPS SECURE NETWORK ACCESS",
+          "summary": "AWS introduced Amazon VPC SSE Connect to simplify secure network access by integrating Security Service Edge services directly into AWS Transit Gateway and Cloud WAN networks. This managed capability eliminates the need to route traffic through a separate cloud or manage multiple connector appliances across individual virtual private clouds. Launch partners for the service include Cisco, Fortinet, Netskope, Palo Alto Networks, and Versa Networks.",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a14",
+          "order": 5,
+          "title": "AGENTIC ATTACK DETECTIONS",
+          "summary": "A collection of open-source detection rules, hunting queries, and IoCs for security teams defending against agentic attack frameworks like ARTEX.",
+          "url": "https://github.com/ThreatDefence/agentic-attack-detections?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-02:a15",
+          "order": 1,
+          "title": "YOUR PCLOUD PASS EMAIL MAY BE A PHISHING TARGET AFTER PASSWORD MANAGER DATA BREACH",
+          "summary": "pCloud confirmed that a November 27 cyberattack on pCloud Pass exposed users' email addresses and led to login attempts. A later notification said attackers also accessed fully encrypted vault copies, which remain unreadable without each user's master password. The main risk is phishing: attackers may impersonate pCloud to request master passwords, recovery words, or 2FA codes. Users should review active sessions, reset 2FA, use a long, unique master password, and rotate credentials for email, banking, and investment accounts.",
+          "url": "https://allaboutcookies.org/pcloud-pass-data-breach?utm_source=tldrinfosec",
+          "reading_time_minutes": 4,
+          "source_domain": "allaboutcookies.org",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a16",
+          "order": 2,
+          "title": "POST-QUANTUM CRYPTOGRAPHY IS STILL SAFE",
+          "summary": "Cloudflare responded to Anthropic's new AI-assisted lattice papers, which described quantum algorithms against the Module-LWE and Module-SIS problems that ML-KEM and ML-DSA rely on, and said the results were purely theoretical. Running these algorithms would take billions of logical qubits, and on real-world parameters they would be orders of magnitude slower than the best classical attacks, so quantum computers would likely break RSA and elliptic curves long before lattices. Cloudflare, which already protects 73% of human traffic to its network with post-quantum encryption, argued that AI changes how fast cryptographers can measure a scheme's real security level, not whether it is secure.",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/?utm_source=tldrinfosec",
+          "reading_time_minutes": 4,
+          "source_domain": "blog.cloudflare.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a17",
+          "order": 3,
+          "title": "EVERY DOCKER LAYER SHIPS, INCLUDING THE ONE WITH YOUR KEYS",
+          "summary": "Truffle Security began scanning Docker Hub in July and, in October alone, found 8,349 unique working secrets, 2,927 of which hadn't appeared in any other public source it monitored. Most came from .env files, JSON, and Git internals. Many were \"deleted\" files that remained readable because removing a file in a later layer leaves the original in an earlier layer, which still ships with the image. In one AMD image, an earlier layer still contained a shell history with a live Databricks token granting indirect workspace-admin access, along with Hugging Face tokens and saved Cursor agent chats about internal engineering plans.",
+          "url": "https://trufflesecurity.com/blog/every-docker-layer-ships-including-the-one-with-your-keys?utm_source=tldrinfosec",
+          "reading_time_minutes": 5,
+          "source_domain": "trufflesecurity.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-02:a05-02",
+          "order": 1,
+          "title": "FAST AI. FULL AUDIT TRAIL.",
+          "summary": "Amazon Connect Customer brings personal, context-aware AI to customer experience, built on a secure, governed AWS foundation. See security",
+          "url": "https://aws.amazon.com/products/connect/customer/?trk=b1ed6573-0602-4849-ab33-782ba14b50b8&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a04-04",
+          "order": 2,
+          "title": "and compliance.",
+          "summary": "",
+          "url": "https://aws.amazon.com/products/connect/customer/security/?trk=b1ed6573-0602-4849-ab33-782ba14b50b8&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a18",
+          "order": 3,
+          "title": "BOSTON SCIENTIFIC DATA BREACH EXPOSES 177,000 PEOPLE",
+          "summary": "Boston Scientific is notifying more than 177,000 people after a vishing attack exposed data from cloud-based business applications.",
+          "url": "https://links.tldrnewsletter.com/XxJ004",
+          "reading_time_minutes": 1,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a19",
+          "order": 4,
+          "title": "UK SAYS CYBERATTACK ON PENSIONS DEPARTMENT WAS ‘AI-ENABLED'",
+          "summary": "UK Prime Minister Andy Burnham said attackers likely used AI-powered tools against the Department for Work and Pensions, although there is no evidence yet that personal data was stolen.",
+          "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/?utm_source=tldrinfosec",
+          "reading_time_minutes": 1,
+          "source_domain": "techcrunch.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-02:a20",
+          "order": 5,
+          "title": "CANADA WARNS SOME PUBLIC WEBSITES MAY GO OFFLINE AFTER DETECTING AI ENABLED CYBER ATTACK",
+          "summary": "Canada detected unauthorized activity in government networks over several weeks.",
+          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack?utm_source=tldrinfosec%5B21%5D%5B22",
+          "reading_time_minutes": 2,
+          "source_domain": "theguardian.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
