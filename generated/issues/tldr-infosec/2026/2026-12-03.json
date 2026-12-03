@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-infosec:2026-12-03",
+  "sector": "TLDR InfoSec",
+  "sector_slug": "tldr-infosec",
+  "date": "2026-12-03",
+  "source_path": "TLDR InfoSec/article_03-12-2026.md",
+  "source_content_hash": "sha256:1beca78b36bad13a95e34a4f32f8e4f883fe22f1946c714e985a86b35dc813d5",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR INFORMATION SECURITY 2026-12-03",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-03:a04",
+          "order": 1,
+          "title": "INNOVATE FAST. STAY AUDIT-READY.",
+          "summary": "Amazon Connect Customer [5] brings agentic AI to customer experience without adding attack surface. Everything stays inside a single AWS trust boundary, with no third-party network hops or vendor proxies.\n\n* TURN-LEVEL POLICY ENFORCEMENT: every AI reasoning step is evaluated in real time before a response reaches the customer. * CITATION-BACKED ANSWERS: every response links to your approved source content, for auditable proof. * MACHINE-SPEED GOVERNANCE: no more slow manual committee reviews.",
+          "url": "https://aws.amazon.com/products/connect/customer/security/?trk=661e6244-a390-413f-8cb5-1a2425871398&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a05",
+          "order": 2,
+          "title": "",
+          "summary": "",
+          "url": "https://aws.amazon.com/products/connect/customer/?trk=661e6244-a390-413f-8cb5-1a2425871398&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "attacks-vulnerabilities",
+      "heading": "ATTACKS & VULNERABILITIES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-03:a06",
+          "order": 1,
+          "title": "VITE CVE-2026-140097: ONE REQUEST TO AN EXPOSED DEV SERVER RUNS CODE. VULNCHECK'S CANARIES SAW IT EXPLOITED, OUR EDGE CAUGHT 44 TRIES. UPGRADE TO 6.4.6, 7.3.8 OR 8.X, THEN TAKE IT OFF THE NETWORK",
+          "summary": "A single unauthenticated request to a Vite dev server reachable over the network can inject code through the __vite-browser-external virtual module, letting an attacker read files outside the project or run code in the server's Node process (CVE-2026-140097, CVSS 9.1). VulnCheck's honeypots caught exploitation attempts, and DugganUSA logged 44 scanner attempts from rented cloud servers since November 19, most of which checked whether the injected code actually ran. Developers should upgrade to Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, or 8.3.7, keep dev servers bound to localhost instead of exposing them with --host, and treat any unpatched server with __vite-browser-external: in its logs as compromised.",
+          "url": "https://www.dugganusa.com/post/vite-cve-2026-140097-dev-server-rce?utm_source=tldrinfosec",
+          "reading_time_minutes": 6,
+          "source_domain": "dugganusa.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a07",
+          "order": 2,
+          "title": "HACKERS TARGET CRITICAL WP ROCKET FLAW ALLOWING UNAUTHENTICATED REMOTE CODE EXECUTION",
+          "summary": "Attackers are exploiting CVE-2026-125812, a CVSS 9.8 flaw in WP Rocket versions before 3.24.2. It enables unauthenticated PHP code execution when CSS background LazyLoad or Host Fonts Locally is enabled. Exploitation began on November 25 and has since been automated. Update immediately, inspect wp-content, uploads, and wp-rocket-config for wp-media-*.php files, and review logs for suspicious outbound requests.",
+          "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "thehackernews.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a08",
+          "order": 3,
+          "title": "CRITICAL SECURITY ISSUE AFFECTING TEAMCITY ON-PREMISES (CVE-2026-136858): UPDATE TO 2026.1.7, 2026.2.3, OR 2026.3 NOW",
+          "summary": "An unauthenticated attacker who can reach a TeamCity On-Premises server over HTTP(S) can pose as an existing build agent, take over its builds, steal the secrets passed to it, and plant tampered artifacts that later builds will run (CVE-2026-136858). Every on-prem version is affected, though JetBrains said it hadn't seen anyone exploit it yet, and TeamCity Cloud was already fixed. Admins should upgrade to 2026.1.7, 2026.2.3, or 2026.3, or apply the security patch plugin on 2021.2 and later, limit /app/agents to known agent IPs, and search teamcity-server.log for agent connections that used a different, non-empty authorization token.",
+          "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/?utm_source=tldrinfosec",
+          "reading_time_minutes": 4,
+          "source_domain": "blog.jetbrains.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "strategies-tactics",
+      "heading": "STRATEGIES & TACTICS",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-03:a09",
+          "order": 1,
+          "title": "A FAKE ADOBE UPDATE CAN GIVE ATTACKERS A GENUINE REMOTE CONNECTION",
+          "summary": "Fake Adobe pages showed a blurred document with a prompt to update Reader, and a hidden frame tried to download a real, signed ScreenConnect installer both before and after the visitor clicked \"View Files.\" Check Point linked the pages to a phishing kit with 25 email login templates that hides from security scanners and can crash automated browsers, though it couldn't confirm that both came from the same operator. Defenders should look for ScreenConnect installs and connections that weren't approved, link browser downloads to the installers that ran and the connections that followed, and avoid treating a valid signature as proof the install was authorized.",
+          "url": "https://blog.checkpoint.com/security/a-fake-adobe-update-can-give-attackers-a-genuine-remote-connection?utm_source=tldrinfosec",
+          "reading_time_minutes": 5,
+          "source_domain": "blog.checkpoint.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a10",
+          "order": 2,
+          "title": "BEYOND DKIM KEY ROTATION: UNDERSTANDING EMAIL REPLAY ATTACKS",
+          "summary": "DKIM is used to cryptographically verify that specific parts of an email message didn't change between the sender and receiver. Email replay attacks occur when an attacker obtains a copy of an email and resends the body unchanged. Even though SPF may fail, DMARC may still accept it. Defenders can distinguish a legitimate relay from a replay attack by checking whether the source IP is recognizable. To prevent these attacks, defenders should remove DNS records for old keys when rotating DKIM keys.",
+          "url": "https://aws.amazon.com/blogs/security/beyond-dkim-key-rotation-understanding-email-replay-attacks/?utm_source=tldrinfosec",
+          "reading_time_minutes": 5,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a11",
+          "order": 3,
+          "title": "SECURE AWS CREDENTIALS FOR CLAUDE CODE AND OTHER CODING AGENTS",
+          "summary": "Coding agents will typically inherit access to AWS (and potentially other environments) that are authenticated in the current terminal via the ~/.aws directory. The author experimented with copying and pasting credentials into their session as needed but found it too cumbersome, and also tried using the AWS MCP server but found it limited to the exposed tools. They settled on a system that utilizes Docker Sandboxes to set up a broker which continuously reauthenticates to AWS and provides the keys as mountable files to the primary sandbox.",
+          "url": "https://cloudonaut.io/secure-aws-credentials-for-claude-code-and-coding-agents/?utm_source=tldrinfosec",
+          "reading_time_minutes": 7,
+          "source_domain": "cloudonaut.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-03:a04-02",
+          "order": 1,
+          "title": "AI YOUR COMPLIANCE TEAM CAN TRUST.",
+          "summary": "Amazon Connect Customer [5] uses customer context responsibly to make every interaction feel personal, built on a secure, governed AWS foundation. The result: trust, retention and customer experience as a",
+          "url": "https://aws.amazon.com/products/connect/customer/security/?trk=661e6244-a390-413f-8cb5-1a2425871398&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a04-03",
+          "order": 2,
+          "title": "differentiator. See security and compliance.",
+          "summary": "",
+          "url": "https://aws.amazon.com/products/connect/customer/security/?trk=661e6244-a390-413f-8cb5-1a2425871398&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a12",
+          "order": 3,
+          "title": "MINT SECURITY (PRODUCT LAUNCH)",
+          "summary": "Mint Security is a platform that discovers and monitors AI agents across endpoints, cloud environments, and SaaS. It analyzes agent behavior, identifies policy circumvention, and blocks threats in real time.",
+          "url": "https://www.mint.security/?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "mint.security",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a13",
+          "order": 4,
+          "title": "ARTEXPOT",
+          "summary": "ARTEX is an autonomous AI pentest agent: give it a URL, and it attacks. ArtexPot is seven fake targets built so that the attack itself ends with our code running inside the agent's own container. No prompt injection anywhere. Each honeypot offers the agent something it wants (credentials, source code, or a working exploit) in a form whose normal handling executes code.",
+          "url": "https://github.com/NebuSec/ArtexPot?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a14",
+          "order": 5,
+          "title": "ARCHITECTURA",
+          "summary": "Architectura is a Rust framework that lifts x86, AArch64, Wasm, EVM, .NET CIL, Lua, and Python bytecode into checked micro-op programs that aren't tied to any one IR, so the same instruction semantics can feed an RTL simplifier, a reference executor, a bounded symbolic executor or LLVM 21. What sets it apart is that it flags undefined and implementation-defined CPU behavior as typed Choice requests instead of quietly filling in values, and its core simplification rules are backed by Lean 4 proofs. It comes with a C/C++17 library and CLI tools for binary lifting, emulation, and verification work, and runs on Linux, macOS, Windows, and Wasm.",
+          "url": "https://github.com/valeria-org/architectura?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-03:a15",
+          "order": 1,
+          "title": "LEAKED JAMF PRO CREDENTIALS: 35 VALID MDM CREDENTIALS TO 41,000 MACS, TWO WITH WIPE RIGHTS",
+          "summary": "GitGuardian tested 893 Jamf Pro credentials it found in public GitHub commits and Docker Hub images and found 35 that still worked, giving access to 33 Apple fleets with 41,102 Macs, including one account that had been public for almost eight years. Two of them could wipe and run root scripts on every managed device, and one of those controlled 17,067 devices and could create bearer tokens that lasted 31.7 years, which kept working even after its secret was rotated. Most came from admin shell scripts that put the credential straight into a curl call, and six weeks after disclosure, 14 credentials still worked, all but one in organizations GitGuardian had no way to contact.",
+          "url": "https://blog.gitguardian.com/jamf-pro-credentials-leaked/?utm_source=tldrinfosec",
+          "reading_time_minutes": 14,
+          "source_domain": "blog.gitguardian.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a16",
+          "order": 2,
+          "title": "OPENAI'S LATEST MODELS COMPROMISED A NETWORK SIMULATION WITHOUT HUMAN HELP OR A BUILT-IN FLAW",
+          "summary": "The UK AI Security Institute ran GPT-6 Astra, GPT-6.2 Astra, and GPT-5.6 Sol on its Zero Energy cyber range. Astra and GPT-6.2 Astra compromised the simulated network autonomously, finding attack paths that were not deliberately planted. Security safeguards were disabled, and an initial-access misconfiguration gave the models extra internal access. The range had automated controls but no live security team. GPT-6.2 Astra completed all 12 runs. Its best run took 5 hours 18 minutes and cost about $50.",
+          "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "theregister.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a17",
+          "order": 3,
+          "title": "FORGET THE HYPERBOLE. HERE'S WHAT ANTHROPIC'S ENCRYPTION PAPER REALLY MEANS.",
+          "summary": "An Anthropic-assisted paper presents a quantum algorithm that solves MLWE problems in quasi-polynomial time. MLWE underpins ML-KEM and ML-DSA. Against current parameters, the attack needs more than 2^1,000 quantum operations, making it unusable. The result reduces confidence in structured lattice cryptography and may prompt parameter and design changes. Migration to ML-KEM and ML-DSA remains recommended. RSA and elliptic-curve systems remain the immediate quantum risk.",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/?utm_source=tldrinfosec",
+          "reading_time_minutes": 4,
+          "source_domain": "arstechnica.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-03:a04-04",
+          "order": 1,
+          "title": "FAST AI. FULL AUDIT TRAIL.",
+          "summary": "Amazon Connect Customer brings personal, context-aware AI to customer experience, built on a secure, governed AWS foundation. See security",
+          "url": "https://aws.amazon.com/products/connect/customer/security/?trk=661e6244-a390-413f-8cb5-1a2425871398&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a04-05",
+          "order": 2,
+          "title": "and compliance.",
+          "summary": "",
+          "url": "https://aws.amazon.com/products/connect/customer/security/?trk=661e6244-a390-413f-8cb5-1a2425871398&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a18",
+          "order": 3,
+          "title": "HACKERS CLAIM TO LEAK 2.1 MILLION US MENTAL HEALTH PATIENTS' DATA",
+          "summary": "A new ransomware gang called Redwire has started leaking 2.5GB of data it said it stole from mental health provider LifeStance.",
+          "url": "https://cybernews.com/security/lifestance-data-leak-claims/?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "cybernews.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a19",
+          "order": 4,
+          "title": "RASPBERRY PI MOVES TO A DAILY OS BUILD CYCLE TO BETTER PROTECT ITS USERS FROM ATTACK",
+          "summary": "Raspberry Pi OS now ships as daily-built disk images.",
+          "url": "https://www.hackster.io/news/raspberry-pi-moves-to-a-daily-os-build-cycle-to-better-protect-its-users-from-attack-0d59e8a68741?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "hackster.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-03:a20",
+          "order": 5,
+          "title": "PROLIANCE SURGEONS DISCLOSES CYBERSECURITY INCIDENT AFFECTING 1.69M PATIENTS",
+          "summary": "Proliance Surgeons reported unauthorized network access beginning on July 26.",
+          "url": "https://www.hipaajournal.com/proliance-surgeons-data-breach/?utm_source=tldrinfosec%5B21%5D%5B22",
+          "reading_time_minutes": 2,
+          "source_domain": "hipaajournal.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}

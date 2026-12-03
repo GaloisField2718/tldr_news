@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-data:2026-12-03",
+  "sector": "TLDR Data",
+  "sector_slug": "tldr-data",
+  "date": "2026-12-03",
+  "source_path": "TLDR Data/article_03-12-2026.md",
+  "source_content_hash": "sha256:ed54dd1e9a83d5d97de51ffc33628b1dd2f113b28384a75cabd52bb979a5c82b",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DATA 2026-12-03",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-03:a04",
+          "order": 1,
+          "title": "INDEED MODERNIZES A PETABYTE-SCALE DATA LAKE USING APACHE ICEBERG AND AWS",
+          "summary": "Learn how Indeed adopted Amazon S3 Tables with Apache Iceberg [5] to eliminate data silos, reduce infrastructure overhead, and unlock data access across the organization so every team can draw better insights and help job seekers and employers find matches.\n\nKEY HIGHLIGHTS:\n\n* 100% migration from hybrid cloud to AWS * 10% annual cost savings on data lake * 1,000+ developer hours saved each year * Improved data interoperability using Apache Iceberg open table format",
+          "url": "https://aws.amazon.com/solutions/case-studies/indeed-s3-tables-case-study/?trk=9b38569f-b3b6-4fb7-ab5d-f658d54099bb&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-data:2026-12-03:a04-02",
+          "order": 2,
+          "title": "Read the Indeed case study.",
+          "summary": "",
+          "url": "https://aws.amazon.com/solutions/case-studies/indeed-s3-tables-case-study/?trk=9b38569f-b3b6-4fb7-ab5d-f658d54099bb&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "deep-dives",
+      "heading": "DEEP DIVES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-03:a06",
+          "order": 1,
+          "title": "DUCKDB SCALES: DUCKDB FOR THE LONG-TAIL OF WORKLOADS",
+          "summary": "DuckDB Scales runs DuckDB across many nodes, which swap results through files on object storage, while one node races the cluster on every query. On 100 TB of TPC-H data, 256 nodes ran the 22 queries at a median of 57.1 seconds, against 1.19 hours on one large server a year ago. It is in preview in AWS Athena.",
+          "url": "https://ducklabs.com/news/2026/12/01/duckdb-scales?utm_source=tldrdata",
+          "reading_time_minutes": 8,
+          "source_domain": "ducklabs.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-03:a07",
+          "order": 2,
+          "title": "SCALING METRICS QUERIES FOR AI WORKLOADS WITH DISTRIBUTED DATAFUSION",
+          "summary": "Datadog built a distributed metrics query engine on DataFusion to keep up with higher-cardinality, AI-era workloads. The biggest wins came not just from scaling out, but from removing unnecessary data movement and using cheaper grouping keys. A local benchmark demonstrated a 10x latency improvement using 4x more CPU cores, translating into a 2.5x per-core performance gain.",
+          "url": "https://www.datadoghq.com/blog/engineering/distributed-datafusion-metrics-queries?utm_source=tldrdata",
+          "reading_time_minutes": 9,
+          "source_domain": "datadoghq.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-03:a08",
+          "order": 3,
+          "title": "INSIDE APACHE DORIS: THE INTERNALS OF COMPUTE-STORAGE DECOUPLING",
+          "summary": "Apache Doris' compute-storage decoupling lets durable data live in shared storage while compute scales independently, which is attractive for real-time analytics with volatile workloads. However, the architecture shifts performance risk into coordination details like compaction, caching, and transaction publication. The main lesson is that elastic scaling comes with meaningful metadata and operational complexity.",
+          "url": "https://ipolyzos.substack.com/p/inside-apache-doris-the-internals?utm_source=tldrdata",
+          "reading_time_minutes": 11,
+          "source_domain": "ipolyzos.substack.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-advice",
+      "heading": "OPINIONS & ADVICE",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-03:a09",
+          "order": 1,
+          "title": "ANALYTICS AGENT BENCH: LESSONS FROM 150+ RUNS",
+          "summary": "Over 150 benchmark runs evaluate the impact of model selection and context quality on analytics agent performance. While schema and documentation provide modest gains, incorporating historical analyst decisions, trusted SQL, and mined metrics boosts accuracy from 32% to 83% while reducing execution time, suggesting that context engineering offers greater returns than model upgrades.",
+          "url": "https://contextandchaos.substack.com/p/analytics-agent-bench-lessons-from?utm_source=tldrdata",
+          "reading_time_minutes": 12,
+          "source_domain": "contextandchaos.substack.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-03:a10",
+          "order": 2,
+          "title": "CENTRALIZED VS. DECENTRALIZED ANALYTICS TEAMS",
+          "summary": "DoorDash's analysts report to a central analytics team that sets hiring standards, methods, and metric definitions, while working directly with business teams that share their goals and shape their roadmaps. This model keeps analysts close to decisions and gives AI-powered analysis a consistent foundation.",
+          "url": "https://blog.jesslachs.com/p/centralized-vs-decentralized-analytics?utm_source=tldrdata",
+          "reading_time_minutes": 12,
+          "source_domain": "blog.jesslachs.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-03:a11",
+          "order": 3,
+          "title": "2027 IS THE YEAR OF DATA PEOPLE",
+          "summary": "AI will make proprietary data and business know-how more valuable as software gets cheaper to build. There is a growing role for data teams in turning past decisions, exceptions, and outcomes into datasets that help AI agents run business workflows reliably.",
+          "url": "https://substack.com/home/post/p-227304378?utm_source=tldrdata",
+          "reading_time_minutes": 4,
+          "source_domain": "substack.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-03:a04-03",
+          "order": 1,
+          "title": "HOW INDEED UNLOCKED ITS DATA LAKE",
+          "summary": "Indeed adopted Amazon S3 Tables with AWS for Apache Iceberg [5] to eliminate data silos, moving 100% from hybrid cloud to AWS with 1,000+",
+          "url": "https://aws.amazon.com/solutions/case-studies/indeed-s3-tables-case-study/?trk=9b38569f-b3b6-4fb7-ab5d-f658d54099bb&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-data:2026-12-03:a04-04",
+          "order": 2,
+          "title": "developer hours saved each year. Read the Indeed case study.",
+          "summary": "",
+          "url": "https://aws.amazon.com/solutions/case-studies/indeed-s3-tables-case-study/?trk=9b38569f-b3b6-4fb7-ab5d-f658d54099bb&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-03:a12",
+          "order": 3,
+          "title": "AMAZON ATHENA ON DUCKDB: FASTER, CHEAPER QUERIES FOR THE AGENTIC ERA",
+          "summary": "Amazon Athena now runs on DuckDB in preview, up to twice as fast as Athena engine version 3 and up to 50% cheaper on queries of 100 GB or more. DuckDB Scales spreads the biggest queries across servers. AWS says DuckDB is also coming to EMR and will be built into Redshift, making DuckDB SQL one dialect across its analytics.",
+          "url": "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries?utm_source=tldrdata",
+          "reading_time_minutes": 6,
+          "source_domain": "aboutamazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-03:a13",
+          "order": 4,
+          "title": "OMNI ACQUIRES COTERA'S AGENT PLATFORM",
+          "summary": "Omni acquired Cotera's agent platform to launch AI agents in beta that act on analytics data, automatically updating Salesforce records or triaging Zendesk tickets.",
+          "url": "https://omni.co/blog/omni-acquires-coteras-agent-platform?utm_source=tldrdata",
+          "reading_time_minutes": 4,
+          "source_domain": "omni.co",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-03:a14",
+          "order": 5,
+          "title": "APACHE DATAFUSION BALLISTA 56.0.0 RELEASED",
+          "summary": "DataFusion Ballista 56.0.0 delivers a substantial jump in distributed SQL performance, with better adaptive execution and runtime filtering driving much of the gain. On TPC-H SF1000, runtime dropped from 502.4s in the prior release to 389.4s, and experimental pipelining cut it further to 252.9s. The release also adds caching, cleaner shutdown, and experimental Iceberg scans.",
+          "url": "https://datafusion.apache.org/blog/2026/11/29/datafusion-ballista-56.0.0?utm_source=tldrdata",
+          "reading_time_minutes": 9,
+          "source_domain": "datafusion.apache.org",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-03:a15",
+          "order": 1,
+          "title": "INTRODUCING AUTOCAST",
+          "summary": "Metaculus launched Autocast, an AI forecasting agent that turns plain-English questions into specific, measurable forecasts. It searches the web and past Metaculus forecasts, then uses multiple AI models to return a prediction and explain its reasoning within minutes.",
+          "url": "https://metaculus.substack.com/p/autocast-ai-forecaster?utm_source=tldrdata",
+          "reading_time_minutes": 6,
+          "source_domain": "metaculus.substack.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-03:a16",
+          "order": 2,
+          "title": "GEMINI-EMBEDDING-2 REACHES ITS 3,072-DIMENSION BEIR SCIFACT PLATEAU AT 768D, AND FLOAT16 CUTS STORAGE IN HALF WITH ZERO LOSS",
+          "summary": "gemini-embedding-2 appears to hit most of its retrieval value well before its maximum size, so you can save on RAM and disk without sacrificing performance. 768 dimensions are nearly as effective as 3,072 on SciFact. Float16 cuts vector and index storage in half with no measured quality loss.",
+          "url": "https://dejan.ai/blog/gemini-embedding-2-matryoshka-halfvec-benchmark?utm_source=tldrdata",
+          "reading_time_minutes": 4,
+          "source_domain": "dejan.ai",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-03:a17",
+          "order": 3,
+          "title": "TEACHING FINANCIAL AI AGENTS TO SAY “I DON'T KNOW”",
+          "summary": "LLM-based financial document extraction can reduce costly human validation by learning when to abstain. Combining independent validation signals, probability calibration, and statistically certified confidence thresholds enables automated acceptance of reliable fields while routing uncertain predictions to human reviewers. Experiments on 288,000 synthetic financial data points demonstrate how selective automation can balance accuracy, operational efficiency, and regulatory compliance.",
+          "url": "https://www.cesarsotovalero.net/blog/teaching-financial-ai-to-say-i-dont-know.html?utm_source=tldrdata",
+          "reading_time_minutes": 24,
+          "source_domain": "cesarsotovalero.net",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-03:a18",
+          "order": 1,
+          "title": "REACH 8 MILLION TECH PROFESSIONALS READING TLDR",
+          "summary": "Ads get ignored on social media but not in TLDR! Reach data engineers, analysts and data leaders where they actually pay attention. Learn more about sponsorship opportunities [18].",
+          "url": "https://advertise.tldr.tech/?utm_source=tldrdata&utm_medium=newsletter&utm_campaign=quicklinks12032026&sp=25hcTFaoq-p3fC42U5wRybET",
+          "reading_time_minutes": null,
+          "source_domain": "advertise.tldr.tech",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-data:2026-12-03:a19",
+          "order": 2,
+          "title": "KAFKA SIMULATOR V2.4 - CONNECT YOUR REAL KAFKA CLIENTS AND ADMIN TOOLS",
+          "summary": "Kafka Simulator can expose its simulated cluster to real Kafka clients and admin tools through a local bridge, making it much more useful for realistic testing.",
+          "url": "https://monedula.dev/blog/kafka-simulator-v2-4-bridge-real-kafka-clients?utm_source=tldrdata",
+          "reading_time_minutes": 8,
+          "source_domain": "monedula.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-03:a20",
+          "order": 3,
+          "title": "ADVENT OF DBT",
+          "summary": "dbt Labs' Advent of dbt is a December puzzle calendar with 12 weekday challenges that teach what's new in dbt v2.",
+          "url": "https://dbt-labs.github.io/advent-of-dbt/index.html?utm_source=tldrdata",
+          "reading_time_minutes": null,
+          "source_domain": "dbt-labs.github.io",
+          "content_type": "tool",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
