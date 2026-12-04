@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-devops:2026-12-04",
+  "sector": "TLDR DevOps",
+  "sector_slug": "tldr-devops",
+  "date": "2026-12-04",
+  "source_path": "TLDR DevOps/article_04-12-2026.md",
+  "source_content_hash": "sha256:bbc6e16140d5648114b8d37eb835400fcfb62d3fe338d7c3d70e047d954b1aed",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DEVOPS 2026-12-04",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-04:a04",
+          "order": 1,
+          "title": "THE BEST OF AWS RE:INVENT FOR PLATFORM TEAMS",
+          "summary": "Best of AWS re:Invent brings what mattered most at AWS re:Invent this week to everyone who couldn't be there. It's free and virtual on Tuesday, December 15.\n\n* TWO TOPICS FOR YOU: Migration and Modernization, and Developer and Modern Apps, curated from 60+ top sessions. * LIVE Q&A: AWS experts answer your questions during the event. * EXCLUSIVE: Dr. Werner Vogels, VP and CTO, Amazon, and Dr. Swami Sivasubramanian, VP Agentic AI, AWS, on the future of the developer.",
+          "url": "https://aws.amazon.com/best-of-reinvent/?trk=871cbffe-ecb5-4455-90d6-22e30a73dfa5&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-devops:2026-12-04:a04-02",
+          "order": 2,
+          "title": "explore Developer and Modern Apps.",
+          "summary": "",
+          "url": "https://aws.amazon.com/best-of-reinvent/?trk=871cbffe-ecb5-4455-90d6-22e30a73dfa5&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "news-trends",
+      "heading": "NEWS & TRENDS",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-04:a05",
+          "order": 1,
+          "title": "OPENAI AND AWS EXPAND PARTNERSHIP AT RE:INVENT",
+          "summary": "OpenAI and AWS expanded their partnership so eligible customers can use GPT-6 Cyber, Sol, and Luna on Amazon Bedrock to find exploitable flaws. OpenAI is offering up to USD 25 million in AWS credits, and JPMorgan Chase already uses the models for red teaming.",
+          "url": "https://links.tldrnewsletter.com/YSe7Of",
+          "reading_time_minutes": 3,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-04:a06",
+          "order": 2,
+          "title": "ANNOUNCING AWS ASSURANCE, AN AI-POWERED COMPLIANCE SERVICE FOR CONTINUOUS MONITORING AND AUDIT READINESS",
+          "summary": "AWS Assurance is now generally available as an AI-powered compliance service that maps evidence to more than 15 frameworks, including SOC 2 and FedRAMP. It scans over 600 resource types and exposes an MCP server for AI agents.",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/?utm_source=tldrdevops",
+          "reading_time_minutes": 1,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-04:a07",
+          "order": 3,
+          "title": "ANNOUNCING DOCKER VMM GA",
+          "summary": "Docker VMM, a new virtualization layer under Docker Desktop, is now generally available. It offers up to 7x faster codebase searches on Windows and automatically reclaims memory when containers finish. Docker VMM will gradually become the default for new installations on macOS, Windows, and Linux.",
+          "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/?utm_source=tldrdevops",
+          "reading_time_minutes": 10,
+          "source_domain": "docker.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-tutorials",
+      "heading": "OPINIONS & TUTORIALS",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-04:a08",
+          "order": 1,
+          "title": "NO, NOT RSA-2048: THE SMALL-ORDER ED25519 BUG THAT MADE SIGSTORE CERTIFICATES LAST FOREVER",
+          "summary": "Chainguard discovered a cryptographic bug in Sigstore that let attackers forge valid signatures indefinitely using a single stolen OIDC token. Sigstore incorrectly accepted the identity point of the Ed25519 curve as a public key, allowing a fixed signature to verify any message even after the short-lived certificate expired. Maintainers shipped fixes across Go, Rust, and Python on November 22 following the report.",
+          "url": "https://www.chainguard.dev/unchained/no-not-rsa-2048-the-small-order-ed25519-bug-that-made-sigstore-certificates-last-forever?utm_source=tldrdevops",
+          "reading_time_minutes": 16,
+          "source_domain": "chainguard.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-04:a09",
+          "order": 2,
+          "title": "DECLARATIVE EVENT STREAMING ON KUBERNETES AT A BILLION EVENTS A DAY",
+          "summary": "Zalando's Fabric Event Streams platform externalizes state to the source system so connector pods remain disposable. This design preserved every event during a three-hour Nakadi outage, though the architecture requires careful monitoring of Postgres write-ahead logs to prevent disk bloat from stalled replication slots.",
+          "url": "https://engineering.zalando.com/posts/2026/12/fabric-event-streams.html?utm_source=tldrdevops",
+          "reading_time_minutes": 18,
+          "source_domain": "engineering.zalando.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "resources-tools",
+      "heading": "RESOURCES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-04:a04-03",
+          "order": 1,
+          "title": "60+ TOP AWS RE:INVENT SESSIONS, FREE",
+          "summary": "Best of AWS re:Invent curates the top sessions into six topics, including Migration and Modernization and Developer and Modern Apps. Free and virtual on December 15. Register for free [4] or see all six",
+          "url": "https://aws.amazon.com/best-of-reinvent/?trk=871cbffe-ecb5-4455-90d6-22e30a73dfa5&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-devops:2026-12-04:a04-04",
+          "order": 2,
+          "title": "topics.",
+          "summary": "",
+          "url": "https://aws.amazon.com/best-of-reinvent/?trk=871cbffe-ecb5-4455-90d6-22e30a73dfa5&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-04:a10",
+          "order": 3,
+          "title": "NOD",
+          "summary": "Nod is an open-source personal agent that runs on your local machine to handle tasks like chasing invoices and canceling trials. It works across Gmail, Calendar, Slack, and Notion, asking for permission before taking actions and keeping files and memory stored locally.",
+          "url": "https://github.com/n8n-io/nod?utm_source=tldrdevops",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-04:a11",
+          "order": 4,
+          "title": "FLAGSMITH",
+          "summary": "Flagsmith is an open-source feature management platform that offers remote configuration and A/B testing. It supports self-hosted, private cloud, and public cloud deployment options. The tool provides SDKs for over 15 languages and integrates with OpenFeature to avoid vendor lock-in.",
+          "url": "https://github.com/Flagsmith/flagsmith?utm_source=tldrdevops",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-04:a12",
+          "order": 1,
+          "title": "STRANDS FACTORY: HOW WE BUILD SOFTWARE WITH AUTONOMOUS AGENTS",
+          "summary": "Strands Factory triages issues, reproduces bugs, opens tested pull requests, and reviews changes through durable agent sessions. Its architecture separates credentials and memory from the sandbox that executes commands. The team's GitHub agent operates through forks with human approval before merge, allowing long-running engineering tasks while limiting its ability to modify protected repositories.",
+          "url": "https://strandsagents.com/blog/introducing-strands-factory/?utm_source=tldrdevops",
+          "reading_time_minutes": 18,
+          "source_domain": "strandsagents.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-04:a13",
+          "order": 2,
+          "title": "NVIDIA NEMOTRON IS NOW AVAILABLE IN ELASTIC INFERENCE SERVICE (EIS)",
+          "summary": "Elastic Inference Service now offers NVIDIA Nemotron 3 Ultra, Nano, 3.5 Lightning, and 3.5 Super VL across all Elastic cloud regions. Users can pick them in Agent Builder or the AI Assistant without managing separate model serving or API keys.",
+          "url": "https://www.elastic.co/blog/nvidia-nemotron-elastic-inference-service?utm_source=tldrdevops",
+          "reading_time_minutes": 2,
+          "source_domain": "elastic.co",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-04:a04-05",
+          "order": 1,
+          "title": "BEST OF AWS RE:INVENT",
+          "summary": "Top AWS re:Invent sessions on Migration and Modernization and Developer and Modern Apps, free and virtual on December 15. Register",
+          "url": "https://aws.amazon.com/best-of-reinvent/?trk=871cbffe-ecb5-4455-90d6-22e30a73dfa5&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-devops:2026-12-04:a04-06",
+          "order": 2,
+          "title": "for free.",
+          "summary": "",
+          "url": "https://aws.amazon.com/best-of-reinvent/?trk=871cbffe-ecb5-4455-90d6-22e30a73dfa5&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-04:a14",
+          "order": 3,
+          "title": "PLAYWRIGHT API TESTING FOR CANARY ROLLOUTS: GATING PROMOTION ON REAL API CHECKS",
+          "summary": "Playwright API tests can gate canary promotion by sending real requests to the canary and checking status codes and key fields, catching behavioral bugs that metrics miss.",
+          "url": "https://cloudnativenow.com/contributed-content/playwright-api-testing-for-canary-rollouts-gating-promotion-on-real-api-checks/?utm_source=tldrdevops",
+          "reading_time_minutes": 5,
+          "source_domain": "cloudnativenow.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-04:a15",
+          "order": 4,
+          "title": "BEYOND CPU UTILIZATION: USING PSI TO DIAGNOSE KUBERNETES RESOURCE CONTENTION",
+          "summary": "Linux Pressure Stall Information shows how long Kubernetes workloads wait for CPU, which CPU utilization alone hides.",
+          "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/?utm_source=tldrdevops",
+          "reading_time_minutes": 6,
+          "source_domain": "kubernetes.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-04:a16",
+          "order": 5,
+          "title": "ANNOUNCING GKE SELF-SERVICE SCALING TO 5,000 NODES, IN FIVE MINUTES OR LESS",
+          "summary": "GKE clusters can now scale to 5,000 nodes in under five minutes without requiring a support ticket.",
+          "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/?utm_source=tldrdevops%5B17%5D%5B18",
+          "reading_time_minutes": 6,
+          "source_domain": "cloud.google.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}

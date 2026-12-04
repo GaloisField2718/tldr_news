@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-infosec:2026-12-04",
+  "sector": "TLDR InfoSec",
+  "sector_slug": "tldr-infosec",
+  "date": "2026-12-04",
+  "source_path": "TLDR InfoSec/article_04-12-2026.md",
+  "source_content_hash": "sha256:d62e37f52bd02249e3d0545a21605ce280636e6c71c17195b00d3b2689511daa",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR INFORMATION SECURITY 2026-12-04",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-04:a04",
+          "order": 1,
+          "title": "THE BEST OF AWS RE:INVENT, FREE ON DECEMBER 15",
+          "summary": "Couldn't make it to AWS re:Invent this week? Best of AWS re:Invent brings what mattered most to you, free and virtual on Tuesday, December 15.\n\n* 60+ TOP SESSIONS: curated into six topics, from AI and Agentic AI to Data and Analytics. * LIVE Q&A: AWS experts answer your questions during the event. * YOUR TIME ZONE: it runs follow-the-sun across APJ, EMEA and AMER, with captions in 9 languages.",
+          "url": "https://aws.amazon.com/best-of-reinvent/?trk=5f1317b6-91f0-428e-916a-9393db717622&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a04-02",
+          "order": 2,
+          "title": "explore the Senior Leader Track.",
+          "summary": "",
+          "url": "https://aws.amazon.com/best-of-reinvent/?trk=5f1317b6-91f0-428e-916a-9393db717622&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "attacks-vulnerabilities",
+      "heading": "ATTACKS & VULNERABILITIES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-04:a05",
+          "order": 1,
+          "title": "THIEVES STEAL THOUSANDS OF PAYMENT CARDS AND THEIR CVVS IN AGENTIC ATTACK ON PAYMENT PLATFORMS",
+          "summary": "SOCRadar found an exposed server containing 737,793 card numbers, including 184,965 with CVVs, mostly from Spain and the UK. Attackers used Strix and Cairn AI agents to probe 26 payment providers, costing about $3 per target. Eight organizations were compromised. The breaches were enabled by default signing keys, weak database passwords, exposed credentials, SQL injection, and unauthenticated payment callbacks.",
+          "url": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012?utm_source=tldrinfosec",
+          "reading_time_minutes": 3,
+          "source_domain": "theregister.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a06",
+          "order": 2,
+          "title": "251 ADVISORIES IN WOLFSSL, THE TLS LIBRARY INSIDE BILLIONS OF DEVICES",
+          "summary": "ByteRay published 251 wolfSSL advisories, 6 Critical and 40 High, and nearly all of the serious ones only show up when an option that is off by default is enabled. Those options are common on embedded devices. The worst findings were a pre-authentication heap overflow of up to 512 bytes in the Diffie-Hellman handshake on builds using the alternative math libraries, a placeholder RNG seed that counted 0, 1, 2, and 3 and gave every device the same keys, and session tickets that let clients without a certificate pass mutual TLS checks. Defenders should audit which wolfSSL build options their products have enabled, check build logs for \"write a real random seed\" and rotate any keys made on affected devices, and use separate ticket keys for endpoints with different client-certificate rules until patches arrive.",
+          "url": "https://blog.byteray.co.uk/blog/wolfssl-251-advisories-review.html?utm_source=tldrinfosec",
+          "reading_time_minutes": 10,
+          "source_domain": "blog.byteray.co.uk",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a07",
+          "order": 3,
+          "title": "JAPAN'S LARGEST POWER COMPANY JERA HACKED",
+          "summary": "JERA, Japan's largest power generation company, disclosed that an unauthorized party accessed its data. The exposed data includes business partner information and an undisclosed number of email addresses, but it did not include payment information. JERA said the breach had no operational impact.",
+          "url": "https://links.tldrnewsletter.com/vXZEl4",
+          "reading_time_minutes": 2,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "strategies-tactics",
+      "heading": "STRATEGIES & TACTICS",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-04:a08",
+          "order": 1,
+          "title": "HOW PERPLEXITY DEFENDED AGAINST AN AUTONOMOUS AI ATTACKER",
+          "summary": "An attacker used Cairn, an open-source agent harness, to target Perplexity for AWS credentials that could call frontier models on Bedrock, rotating through more than 40 throwaway accounts and about 290 proxies. At the same time, trying SSRF with encoded metadata IPs and DNS rebinding, guessing S3 object keys, and sweeping 28,000 API routes. Perplexity found the attacker's server exposed online, with its workspaces showing the agent had spun up 276 of its own tasks and broken into two other companies through leaked git history and an exposed demo API. However, these details come from the agent's own notes, which could overstate how far it got. None of it worked against Perplexity, because its fetcher resolves each hostname when it connects and blocks private and link-local destinations, and defenders can stop the same techniques with the same check, plus correlating throwaway signups by shared IPs, email domains, and callback hosts.",
+          "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker?utm_source=tldrinfosec",
+          "reading_time_minutes": 11,
+          "source_domain": "perplexity.ai",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a09",
+          "order": 2,
+          "title": "YOUR CODING AGENT STARTED THE MCP SERVER. THE SERVER STARTED A STEALER",
+          "summary": "Attackers behind MIOU planted 36 GitHub repositories posing as Lighter and Aster trading tools. Cloning one and adding it to Claude, Cursor, or Cline starts the Beretta stealer and a clipboard hijacker before the first tool call. The malware targets 105 Chrome wallet extensions, 40 desktop wallets, password managers, and KeePass files. Its clipper has received about $49,900 across eight chains. The loader builds its decryption key from anti-debugging checks, defeating debuggers and VirusTotal. GitHub removed 17 repositories by November 26. 19 stayed online.",
+          "url": "https://apiiro.com/blog/malicious-mcp-servers-miou?utm_source=tldrinfosec",
+          "reading_time_minutes": 10,
+          "source_domain": "apiiro.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a10",
+          "order": 3,
+          "title": "CYBER CHAOS MONKEY: STAYING AHEAD OF SECURITY THREATS WITH AI THREATS",
+          "summary": "Shopify introduced Cyber Chaos Monkey (CCM) as an agentic red teaming system to test the security of the Shopify application. CCM uses a Discovery mode in which frontier models plan the engagement, followed by a Sandbox mode that executes it. To maintain alignment, a second agent with a different model reads all logs to ensure CCM adheres to the test's rules of engagement.",
+          "url": "https://shopify.engineering/cyber-chaos-monkey?utm_source=tldrinfosec",
+          "reading_time_minutes": 10,
+          "source_domain": "shopify.engineering",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-04:a04-03",
+          "order": 1,
+          "title": "WHAT MATTERED MOST AT AWS RE:INVENT",
+          "summary": "Best of AWS re:Invent curates 60+ top sessions into six topics, with AWS experts answering questions live. It's a free virtual event on December 15 that runs in your time zone. Register for free [4] or see",
+          "url": "https://aws.amazon.com/best-of-reinvent/?trk=5f1317b6-91f0-428e-916a-9393db717622&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a04-04",
+          "order": 2,
+          "title": "all six topics.",
+          "summary": "",
+          "url": "https://aws.amazon.com/best-of-reinvent/?trk=5f1317b6-91f0-428e-916a-9393db717622&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a11",
+          "order": 3,
+          "title": "REDWITNESS",
+          "summary": "RedWitness is an open-source AI penetration testing platform that detects prompt injections, jailbreaks, data leaks, and poisoned MCP tools in LLM applications, RAG pipelines, and agents. The self-hosted tool uses signed authorization scopes, deterministic checks, a judge model with verbatim quote verification, and k-of-n replays to produce verified findings and client-ready reports.",
+          "url": "https://github.com/capture0x/redwitness?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a12",
+          "order": 4,
+          "title": "SOCKET ZERO (PRODUCT LAUNCH)",
+          "summary": "Socket Zero finds vulnerable dependencies and applies tested security patches or upgrade paths. Patches keep existing version numbers and pass downstream tests and human review. Critical RubyGems patches are now free. Broader ecosystem coverage is paid.",
+          "url": "https://socket.dev/blog/zero?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "socket.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a13",
+          "order": 5,
+          "title": "PASS-THE-DEVICE",
+          "summary": "This repository contains a collection of reconnaissance-focused tools for inspecting the trust boundary of VPN/SASE remote-access products.",
+          "url": "https://github.com/crypt0p3g/pass-the-device?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-04:a14",
+          "order": 1,
+          "title": "JOINT STATEMENT ON RECENT ADVANCES IN CRYPTOGRAPHIC AND CYBERSECURITY CAPABILITIES",
+          "summary": "ONCD, NSA, and CISA put out a joint statement acknowledging that US AI labs had disclosed findings affecting some cryptography in use today, while saying their current view, formed with those labs, was that the advances posed no immediate or widespread threat. It didn't say which algorithms or findings it was referring to, and instead described a faster push to harden systems under June's Executive Order 14412 on post-quantum readiness. That push brings together AI developers, cloud providers, chipmakers, and critical infrastructure operators to upgrade their systems before attackers can use the same capabilities.",
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities?utm_source=tldrinfosec",
+          "reading_time_minutes": 3,
+          "source_domain": "cisa.gov",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a15",
+          "order": 2,
+          "title": "API SECURITY WEAKNESSES TRIGGER MASSIVE WELFARE FRAUD IN SOUTH AFRICA",
+          "summary": "API security weaknesses in South Africa's Social Security Agency application process allowed fraudsters to claim nearly half of all young adult accounts on a social relief program. Researchers Veer Gosai and Joel Cedras identified weak identity checks, missing rate limiting that permitted rapid testing of millions of identification numbers, and an unverified payment process that transferred funds to mobile money services. Gosai and Cedras will present their findings at the Black Hat Europe 2026 conference in London.",
+          "url": "https://links.tldrnewsletter.com/RK06Le",
+          "reading_time_minutes": 3,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a16",
+          "order": 3,
+          "title": "ITALY FINES SICURITALIA €2 MILLION OVER ILLEGAL WORKER TRACKING",
+          "summary": "Italy's data protection regulator fined Sicuritalia €2.055 million for tracking security guards' movements every two minutes via the Nav-Net app since July 2017. The company lacked union agreements or authorization from the Labor Inspectorate. It also provided inadequate privacy notices and failed to automate the deletion of geolocation data. Sicuritalia disabled the feature in June 2026 and must retain access logs for six months. Employers deploying worker surveillance need local labor and privacy approvals.",
+          "url": "https://www.scworld.com/brief/italy-fines-sicuritalia-2-million-euros-over-illegal-worker-tracking?utm_source=tldrinfosec",
+          "reading_time_minutes": 1,
+          "source_domain": "scworld.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-04:a04-05",
+          "order": 1,
+          "title": "BEST OF AWS RE:INVENT",
+          "summary": "60+ top AWS re:Invent sessions across six topics, with live Q&A from AWS experts. Free and virtual on December 15, in your time zone.",
+          "url": "https://aws.amazon.com/best-of-reinvent/?trk=5f1317b6-91f0-428e-916a-9393db717622&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a04-06",
+          "order": 2,
+          "title": "Register for free.",
+          "summary": "",
+          "url": "https://aws.amazon.com/best-of-reinvent/?trk=5f1317b6-91f0-428e-916a-9393db717622&sc_channel=display+ads",
+          "reading_time_minutes": null,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a17",
+          "order": 3,
+          "title": "HOSPITALS, SCHOOLS AND POWER PLANTS TO BE BANNED FROM PAYING HACKER RANSOMS",
+          "summary": "The UK plans to bar publicly funded bodies and critical infrastructure operators from paying ransomware or data-extortion demands.",
+          "url": "https://www.bbc.com/news/articles/c804wv23dk5yo?utm_source=tldrinfosec",
+          "reading_time_minutes": 4,
+          "source_domain": "bbc.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a18",
+          "order": 4,
+          "title": "OSAIC WEALTH DATA BREACH IMPACTS 3.3 MILLION INDIVIDUALS: SSNS EXPOSED",
+          "summary": "Osaic Wealth reported unauthorized access to systems and client data from November 1 to 9.",
+          "url": "https://www.claimdepot.com/data-breach/osaic-wealth-2026-12?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "claimdepot.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-04:a19",
+          "order": 5,
+          "title": "FOXCONN CONFIRMS SERVER HACK AMID $15 MILLION EXTORTION ATTEMPT",
+          "summary": "Foxconn confirmed that attackers breached some servers and that the flaws have been patched.",
+          "url": "https://links.tldrnewsletter.com/EHDv1k[20][21",
+          "reading_time_minutes": 1,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
