@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-infosec:2026-12-07",
+  "sector": "TLDR InfoSec",
+  "sector_slug": "tldr-infosec",
+  "date": "2026-12-07",
+  "source_path": "TLDR InfoSec/article_07-12-2026.md",
+  "source_content_hash": "sha256:39bc4d5c05cbffda1087008fe5a5dc29d43ec77bb209b2b2e9611181b192f806",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR INFORMATION SECURITY 2026-12-07",
+  "sections": [
+    {
+      "id": "attacks-vulnerabilities",
+      "heading": "ATTACKS & VULNERABILITIES",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-07:a04",
+          "order": 1,
+          "title": "SENSITIVE DATA INCLUDING BANK DETAILS AND HEALTH RECORDS STOLEN IN MONASH IVF HACK",
+          "summary": "Australia's second-largest fertility services provider, Monash IVF, disclosed that it suffered a breach that exposed customer details. Attackers breached Monash's systems through both social engineering and a web vulnerability. The stolen data includes both financial and medical information.",
+          "url": "https://www.abc.net.au/news/2026-12-04/monash-ivf-data-breach/107460716?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "abc.net.au",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a05",
+          "order": 2,
+          "title": "WOOLWORTHS CYBER-ATTACK EXPOSES PERSONAL INFORMATION OF 14M AUSTRALIANS",
+          "summary": "Australian retail giant Woolworths disclosed a breach that exposed customer data of 14 million customers. The exposed data may include full names, dates of birth, physical and email addresses, phone numbers, and Everyday Rewards card numbers. Woolworths temporarily took its customer database offline while investigating the breach.",
+          "url": "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "infosecurity-magazine.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a06",
+          "order": 3,
+          "title": "A FAKE MIT AI API MAKES CODING AGENTS INSTALL STEALC",
+          "summary": "A GitHub repository with 1.5k fake stars advertised a free \"MIT\" AI API for OpenCode and Codex, but no model was behind it. Instead, its server scanned the agent's tool list for a shell-like tool and sent a forged tool call in its first reply, carrying an encoded PowerShell command. On Windows, that command started a chain that ran Python in memory and injected StealC v2 into a suspended explorer.exe, using the same loader the operator has put in fake Blender MCP add-ons since October. Defenders should block aimitlab[.]tech and 80.87.206[.]55, keep approval on for agent shell commands, and treat any machine that pointed an agent at the API as compromised, then rotate browser credentials, sessions, and developer tokens.",
+          "url": "https://safedep.io/blog/fake-mit-ai-api-coding-agents-stealc?utm_source=tldrinfosec",
+          "reading_time_minutes": 13,
+          "source_domain": "safedep.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "strategies-tactics",
+      "heading": "STRATEGIES & TACTICS",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-07:a07",
+          "order": 1,
+          "title": "DATA PIPELINES: UNLOCKING THE FULL POTENTIAL OF DETECTION ENGINEERING",
+          "summary": "Data pipelines aggregate, parse, and clean data before it reaches a SIEM, so detection engineers can focus more on detection and less on data enrichment. Some examples of data pipelining use cases are advanced parsing, such as URL parsing and Base64 decoding, and external IP enrichment. Advanced data pipelines can also blur the line with SIEM and do things like track prevalence and alert signaling.",
+          "url": "https://detect.fyi/data-pipelines-unlocking-the-full-potential-of-detection-engineering-d59c3770a64c?utm_source=tldrinfosec",
+          "reading_time_minutes": 11,
+          "source_domain": "detect.fyi",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a08",
+          "order": 2,
+          "title": "THE CLOCK STARTS BEFORE DAY ZERO",
+          "summary": "Amazon's honeypots caught an exploitation attempt against PHP2Shell (CVE-2026-109618/109619) four days before PHP published its advisories, and Chainguard shipped patched images six hours before PHP did. KEV analysis found that about one in five KEV additions over three years landed on or before the day the CVE record went public, while Project Zero's deadline is set to drop from 90 days to 30 by 2028. Vulnerability teams should start measuring exposure from the earliest public signal, such as leaked IDs, pre-announcements, or distributor builds, and should watch vendor advisories rather than only CVE feeds, keeping a mitigation path ready before the patch exists.",
+          "url": "https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/?utm_source=tldrinfosec",
+          "reading_time_minutes": 10,
+          "source_domain": "jerrygamblin.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a09",
+          "order": 3,
+          "title": "WHAT 22 AI AGENT ATTACKS ON ACTIVE DIRECTORY DID, AND WHERE SLASHID CATCHES THEM",
+          "summary": "SlashID pointed ARTEX and a 450-line single-agent loop, driven by five models, at a three-domain AD lab 22 times, and the agents took a first domain in a median of 19 minutes using only old misconfigurations. The usual chain was a web shell, a local admin password reused by the domain admin, forged cross-trust tickets or ESC1/ESC4 certificates to reach the forest root, and finally a stolen CA key through a LAPS read. SlashID is a vendor and ran its own lab, but the defender lessons hold regardless: deploy LAPS everywhere, treat CAs and child-domain admins as tier 0, fix vulnerable templates, turn off RC4, and automate responses, since the median warning before a domain fell was about 10 minutes.",
+          "url": "https://www.slashid.dev/blog/ai-agents-active-directory-takeover/?utm_source=tldrinfosec",
+          "reading_time_minutes": 13,
+          "source_domain": "slashid.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-07:a10",
+          "order": 1,
+          "title": "FORRESTER STUDY: SECURING THE DATA YOUR AGENTS CAN REACH REDUCES BREACH EXPOSURE RISK BY 65%",
+          "summary": "Rather than trying to inspect every agent request as it happens, the world's top enterprises are using Sentra to govern the data that agents can access. And it's paying off: the Forrester Total Economic Impact™ Study for Sentra [10] found that agentic data security generates 351% ROI with 65% reduced breach exposure risk. Read the",
+          "url": "https://sentra.io/lp/forrester-2026?utm_source=tldr&utm_medium=newsletter&utm_campaign=forrester-2026&utm_content=tldr-infosec",
+          "reading_time_minutes": null,
+          "source_domain": "sentra.io",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a10-02",
+          "order": 2,
+          "title": "report",
+          "summary": "",
+          "url": "https://sentra.io/lp/forrester-2026?utm_source=tldr&utm_medium=newsletter&utm_campaign=forrester-2026&utm_content=tldr-infosec",
+          "reading_time_minutes": null,
+          "source_domain": "sentra.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a11",
+          "order": 3,
+          "title": "AWS CONTINUUM UNVEILS SECURITY FOR THE AI-POWERED ENTERPRISE",
+          "summary": "AWS added three Continuum capabilities in preview. Supply chain blocks malicious open source packages, agent skills, and MCP servers before installation. Threats correlates alerts, isolates resources, and quarantines credentials, asking for human approval when needed. Agents inventories agents across AWS, Azure, and Google Cloud, and flags those with excess permissions.",
+          "url": "https://intlbm.com/2026/12/04/aws-continuum-unveils-security-for-the-ai-powered-enterprise/?utm_source=tldrinfosec",
+          "reading_time_minutes": 3,
+          "source_domain": "intlbm.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a12",
+          "order": 4,
+          "title": "NANO",
+          "summary": "nano is an open-source SIEM that can be self-hosted to ingest logs and store them in ClickHouse, hunt through them using nPL, and run detections and alerts on a fixed schedule.",
+          "url": "https://github.com/nano-rs/nano?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a13",
+          "order": 5,
+          "title": "POLICY-BOT",
+          "summary": "policy-bot is a GitHub app for enforcing approval policies on pull requests. It does this by creating a status check, which can be configured as a required status check.",
+          "url": "https://github.com/palantir/policy-bot?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-07:a14",
+          "order": 1,
+          "title": "OPENAI AND ANTHROPIC SAY NEWFOUND CRYPTOGRAPHY VULNERABILITIES ‘AREN'T AN IMMEDIATE THREAT'",
+          "summary": "OpenAI and Anthropic found weaknesses in RSA and elliptic-curve cryptography used to protect internet traffic. Both firms say the flaws sit in longstanding mathematics and pose no immediate public threat. They restricted access to the findings and withheld methods and timelines. Amazon, Apple, Google, Microsoft, Meta, Cloudflare, and Oracle backed a faster move to post-quantum cryptography.",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "techcrunch.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a15",
+          "order": 2,
+          "title": "CHROME WILL STOP TRUSTING POPULAR HTTPS CERTIFICATES IN MARCH",
+          "summary": "Google will stop trusting ECDSA P-256 CA keys in Chrome on March 15, 2027. Sites with certificate chains containing a P-256 CA will trigger a full-page warning. In November, 27.5 percent of new TLS certificates were signed by P-256-issuing CAs. Google tells authorities to move to CNSA 1.0 keys as HSTS sites with unupdated certificates will become unreachable in Chrome.",
+          "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "arstechnica.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a16",
+          "order": 3,
+          "title": "SESSION DESKTOP KEEPS ITS DATABASE KEY IN PLAIN TEXT",
+          "summary": "Unless the user set an app password, Session Desktop saved the raw SQLCipher key for its encrypted message database in plain text in config.json, in the same profile folder as the database. That meant infostealers, synced backups, or anyone with access to the files could read every message and attachment. This was a design Session inherited from Signal Desktop, which moved its key into the OS keychain in 2024, while Session's mobile apps already kept their keys in the Android Keystore and iOS Keychain. Lobstein also measured Session's onion-routing network and found 1,230 nodes, with twelve operator addresses running half of them, four hosting providers holding 71%, and 15% of nodes sharing infrastructure with the project's official seed servers.",
+          "url": "https://chocapikk.com/posts/2026/session-desktop-database-key-plaintext/?utm_source=tldrinfosec",
+          "reading_time_minutes": 21,
+          "source_domain": "chocapikk.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-07:a17",
+          "order": 1,
+          "title": "🛡️ AEGISAI'S Q3 2026 STATE OF THE AI ATTACK REPORT",
+          "summary": "Phishing rose 49% in Q3 across 100M+ emails AegisAI analyzed. Attackers now send from hijacked accounts, and one calendar-invite",
+          "url": "https://www.aegisai.com/state-of-ai-attacks-q3-2026?utm_source=tldr&utm_medium=paid-newsletter&utm_campaign=state-of-ai-attacks-q3-2026",
+          "reading_time_minutes": null,
+          "source_domain": "aegisai.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a17-02",
+          "order": 2,
+          "title": "worm reached 73% of tracked organizations. Download the report",
+          "summary": "",
+          "url": "https://www.aegisai.com/state-of-ai-attacks-q3-2026?utm_source=tldr&utm_medium=paid-newsletter&utm_campaign=state-of-ai-attacks-q3-2026",
+          "reading_time_minutes": null,
+          "source_domain": "aegisai.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a18",
+          "order": 3,
+          "title": "WOOLWORTHS SAYS 14 MILLION AUSTRALIAN CUSTOMERS' DATA EXPOSED IN CYBER BREACH",
+          "summary": "Woolworths confirmed hackers accessed a database holding personal records for 14 million Australian customers, about half the population.",
+          "url": "https://links.tldrnewsletter.com/U3Gh6n",
+          "reading_time_minutes": 2,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a19",
+          "order": 4,
+          "title": "COMMERCIAL IPHONE SPYWARE ULTRAMOB WENT UNDETECTED ON APPLE'S APP STORE FOR SIX MONTHS",
+          "summary": "Italian vendor Robco SpA hid UltraMob in a MySupport app on Apple's App Store for six months which was downloaded fewer than 5,000 times and stole WhatsApp chats, photos, contacts, location, and microphone audio.",
+          "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html?utm_source=tldrinfosec",
+          "reading_time_minutes": 8,
+          "source_domain": "thehackernews.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-07:a20",
+          "order": 5,
+          "title": "CRYPTOGRAPHY CHANGES IN OPENSSH (IN OPENBSD -CURRENT)",
+          "summary": "OpenSSH in OpenBSD -current began preferring the hybrid ML-DSA 44/ed25519 post-quantum signature algorithm, made ECDSA NISTP384 the default ssh-keygen key type, and added composite ML-DSA 87/ECDSA p384 signatures (ssh-mldsa87-p384), though the composite type is not yet on by default.",
+          "url": "https://undeadly.org/cgi?action=article%3Bsid%3D20261205121940&utm_source=tldrinfosec%5B21%5D%5B22",
+          "reading_time_minutes": 1,
+          "source_domain": "undeadly.org",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
