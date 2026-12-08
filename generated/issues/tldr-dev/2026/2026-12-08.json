@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-dev:2026-12-08",
+  "sector": "TLDR Dev",
+  "sector_slug": "tldr-dev",
+  "date": "2026-12-08",
+  "source_path": "TLDR Dev/article_08-12-2026.md",
+  "source_content_hash": "sha256:462aa6c887f03678b944716918afdbba81762710820bdcab5aef64824d06ede6",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DEV 2026-12-08",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-08:a04",
+          "order": 1,
+          "title": "THE SESSION IDENTIFIED AS CLAUDE DUET. BUT CAN YOU TRUST IT? 🤨",
+          "summary": "Anthropic's Claude Duet is a new personal assistant, and it's already browsing your website [5]. It signs in, clicks around, and buys for real users from its own cloud browser.\n\nThe good news: Duet announces itself with a User-Agent header.\n\nThe bad news: Anyone can copy a header, and Duet trips none of the usual automation flags.\n\nFingerprint now detects Claude Duet [6] by name:\n\n* Bot Detection labels it bot_type: “claude_duet”, separate from regular Claude assistant traffic. * Recognized, but unverified. A copied header doesn't inherit the trust you give the real agent. * Allow it, add friction at login and checkout, or block it.",
+          "url": "https://fingerprint.com/blog/how-to-detect-claude-duet/?utm_source=tldrdev&utm_medium=newsletter&utm_campaign=Primary120826&utm_content=header_session_identified_as&utm_term=2026-12-08_tldr_dev",
+          "reading_time_minutes": null,
+          "source_domain": "fingerprint.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a07",
+          "order": 2,
+          "title": "LEARN HOW TO DETECT CLAUDE DUET TRAFFIC IN MINUTES",
+          "summary": "",
+          "url": "https://fingerprint.com/blog/how-to-detect-claude-duet/?utm_source=tldrdev&utm_medium=newsletter&utm_campaign=Primary120826&utm_content=cta_how_detect_claude&utm_term=2026-12-08_tldr_dev",
+          "reading_time_minutes": null,
+          "source_domain": "fingerprint.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "articles-tutorials",
+      "heading": "ARTICLES & TUTORIALS",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-08:a08",
+          "order": 1,
+          "title": "WHAT IF YOUR SVG COULD TAKE ARGUMENTS?",
+          "summary": "An SVG used in an img tag or a CSS background-image can't be styled from the page. Link parameters change that by passing CSS environment variables into the external SVG. Support is early, with Firefox Nightly ahead and WebKit and Chromium still working on it.",
+          "url": "https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments?utm_source=tldrdev",
+          "reading_time_minutes": 8,
+          "source_domain": "patrickbrosset.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a09",
+          "order": 2,
+          "title": "YOU CAN DELETE THAT TRANSITIONEND LISTENER WITH CSS",
+          "summary": "Animating a dialog closed usually takes a transitionend listener, plus a cancel listener because Escape skips it. This post replaces that with CSS: @starting-style for the entry animation, and display and overlay transitions with allow-discrete for the exit. Entry animations work in all current browsers, but the full fade-out only works in Chrome and Edge.",
+          "url": "https://allthingssmitty.com/2026/12/07/you-can-delete-that-transitionend-listener-with-css?utm_source=tldrdev",
+          "reading_time_minutes": 4,
+          "source_domain": "allthingssmitty.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a10",
+          "order": 3,
+          "title": "LAZY LOADING IMAGES TESTED: LOADING=LAZY SAVED 44% OF DATA, A SCRIPT SAVED 78%",
+          "summary": "The author loaded one 24-photo gallery five ways in Chrome. Native loading=\"lazy\" cut first-load image data by 44%, but without width and height it saved nothing and caused a 0.31 layout shift. A small script that loads images 200 px early cut data by 78% and made LCP 2.3 times faster on slow 4G.",
+          "url": "https://tabishapps.com/blog/lazy-loading-images-test?utm_source=tldrdev",
+          "reading_time_minutes": 8,
+          "source_domain": "tabishapps.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-advice",
+      "heading": "OPINIONS & ADVICE",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-08:a11",
+          "order": 1,
+          "title": "IN DEFENCE OF LOCKFILES",
+          "summary": "Andrew Nesbitt agrees that upgrading dependencies regularly is a good idea, but he defends lockfiles as one of the best features package managers have. He says they give you identical installs across servers and CI jobs, safe rollbacks, hotfixes, and a record of every version change. His main point is that he wants to decide when his dependencies change.",
+          "url": "https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html?utm_source=tldrdev",
+          "reading_time_minutes": 5,
+          "source_domain": "nesbitt.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a12",
+          "order": 2,
+          "title": "ARE YOUR TESTS SLOP?",
+          "summary": "Coding agents can push code coverage to 90-95%, but coverage doesn't show whether a test would catch a bug. This team used mutation testing, which injects small code changes and checks whether the tests fail. Agents cut the surviving mutants from 566 to 110, but the extra Go tests took 11,938 lines.",
+          "url": "https://varoa.net/2026/12/07/are-your-tests-slop.html?utm_source=tldrdev",
+          "reading_time_minutes": 6,
+          "source_domain": "varoa.net",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a13",
+          "order": 3,
+          "title": "RELENTLESS POSITIVITY IN BIG TECH COMPANIES",
+          "summary": "The relentless positivity in big tech is a cultural norm, a political tactic, and a survival strategy. Staying positive gives opponents in a political fight nothing to latch onto and looks calm to senior leaders. It doesn't mean giving in, since a positive \"no\" lets you concede less ground.",
+          "url": "https://seangoedecke.com/relentless-positivity-in-big-tech-companies/?utm_source=tldrdev",
+          "reading_time_minutes": 6,
+          "source_domain": "seangoedecke.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-08:a14",
+          "order": 1,
+          "title": "DID YOUR AGENT JUST CLONE THE WHOLE REPO TO READ ONE FILE?",
+          "summary": "Now multiply that by every agent and every retry. Git was built for human-paced work. It was not built for hundreds of concurrent agents burning network, storage, and compute repeating the same transfer. GitLab explains why Git workflows strain at machine scale [14] and the",
+          "url": "https://about.gitlab.com/resources/rethinking-source-code-management/?utm_medium=sponsorship&utm_source=tldr&utm_campaign=20261202_global_cmp_prospecting_devops_x_competitive&utm_content=next-gen-scm_whitepaper_x",
+          "reading_time_minutes": null,
+          "source_domain": "about.gitlab.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a14-02",
+          "order": 2,
+          "title": "six capabilities next-generation SCM needs. Get the whitepaper",
+          "summary": "",
+          "url": "https://about.gitlab.com/resources/rethinking-source-code-management/?utm_medium=sponsorship&utm_source=tldr&utm_campaign=20261202_global_cmp_prospecting_devops_x_competitive&utm_content=next-gen-scm_whitepaper_x",
+          "reading_time_minutes": null,
+          "source_domain": "about.gitlab.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a15",
+          "order": 3,
+          "title": "COPILOT FUSION: #1 AMONG CODING AGENTS, AT ONE-THIRD THE COST",
+          "summary": "GitHub Copilot Fusion is now generally available on all Copilot plans. For every turn of a coding task, it decides which models to use, how they work together, and how hard each one thinks. GitHub says Fusion Max ranks first on the Artificial Analysis Coding Agent Index at about a third of the cost of Claude Code with Claude Opus 5.5.",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost?utm_source=tldrdev",
+          "reading_time_minutes": 8,
+          "source_domain": "blog.github.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a16",
+          "order": 4,
+          "title": "STREAM A VERCEL SANDBOX DESKTOP TO YOUR BROWSER OR CHAT CLIENT",
+          "summary": "Vercel Labs released screen-relay, an open-source tool that streams the desktop of a Vercel Sandbox to your browser or chat client. You can control the remote desktop yourself, watch an agent control it, or work alongside the agent in the sandbox.",
+          "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client?utm_source=tldrdev",
+          "reading_time_minutes": 3,
+          "source_domain": "vercel.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-08:a17",
+          "order": 1,
+          "title": "ATTACKERS AREN'T REMOVING YOUR CSP, THEY'RE EDITING IT",
+          "summary": "A Magecart card-skimmer kit on Magento stores leaves the Content Security Policy in place and adds its own hosts to it. Report URI found 62 infected stores where the attacker had modified the CSP. It advises keeping a known-good copy of your CSP and alerting when a host or directive is added.",
+          "url": "https://blog.report-uri.com/attackers-arent-removing-your-csp-theyre-editing-it?utm_source=tldrdev",
+          "reading_time_minutes": 7,
+          "source_domain": "blog.report-uri.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a18",
+          "order": 2,
+          "title": "GITHUB NEEDS COLLECTIVE MODERATION PRIMITIVES",
+          "summary": "GitHub has a spam problem driven by LLM-mediated pull requests. A ban only covers one account or organization, so a banned spammer can open spam PRs on other organizations he belongs to. GitHub should provide ways for maintainers to share moderation decisions and apply them across repositories at once.",
+          "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives?utm_source=tldrdev",
+          "reading_time_minutes": 6,
+          "source_domain": "blog.yossarian.net",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a19",
+          "order": 3,
+          "title": "THEY ARE VIBECODING IN THE FIELD",
+          "summary": "At the Reef Futures conference, the author found reef conservationists using AI agents to build their own software, like coral health tagging systems. Many have no coding experience and little support. He expects this to spread, and says engineers should go to their users before those users build something good enough themselves.",
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/?utm_source=tldrdev",
+          "reading_time_minutes": 2,
+          "source_domain": "fig.blue",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-08:a20",
+          "order": 1,
+          "title": "POLYAI HANDLES SPEECH, TURN-TAKING AND TELEPHONY, SO YOU JUST WRITE THE TOOLS AND FLOWS IN CODE.",
+          "summary": "Test calls right from your terminal, and merge when you're ready to deploy. New accounts get $20 in credit.",
+          "url": "https://poly.ai/lp/developers?utm_campaign=tldr_1208&utm_source=tldr&utm_medium=newsletter",
+          "reading_time_minutes": null,
+          "source_domain": "poly.ai",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a21",
+          "order": 2,
+          "title": "BOMBADIL",
+          "summary": "Antithesis' open-source property-based testing tool drives Chrome through random clicks, typing, and navigation, and a write-up shows its default checks finding a bug in 32 seconds.",
+          "url": "https://github.com/antithesishq/bombadil?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a22",
+          "order": 3,
+          "title": "UNKERNEL",
+          "summary": "A real Linux kernel compiled to WebAssembly that boots to a shell in under a second, now on Linux 7.3.8 with faster multi-CPU boot in the v0.3.0 release from December 7.",
+          "url": "https://github.com/pithings/unkernel?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a23",
+          "order": 4,
+          "title": "TERMDOM",
+          "summary": "TermDOM renders a real DOM with CSS, including flexbox, grid, and tables, in the terminal using ANSI escape sequences, so you can build terminal apps with plain HTML and CSS.",
+          "url": "https://github.com/bikeshaving/termdom?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a24",
+          "order": 5,
+          "title": "MATERIA-UI: A FINAL FANTASY VII UI COMPONENT LIBRARY",
+          "summary": "A React 19 component library that recreates the 1997 PlayStation Final Fantasy VII UI, with 45 shadcn-style components, 6 classic window themes, and bundled Web Audio menu sound effects.",
+          "url": "https://www.materia-ui.com/?utm_source=tldrdev",
+          "reading_time_minutes": 1,
+          "source_domain": "materia-ui.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a25",
+          "order": 6,
+          "title": "WAKU V1.0.0-RC.6",
+          "summary": "This Waku release candidate improves security, routing, and stability ahead of v1.0, and includes breaking removals of rerenderRoute, notFound, redirect, and the build-ID mismatch callbacks.",
+          "url": "https://github.com/wakujs/waku/releases/tag/v1.0.0-rc.6?utm_source=tldrdev",
+          "reading_time_minutes": 1,
+          "source_domain": "github.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-08:a26",
+          "order": 7,
+          "title": "THE COMMAND ELEMENT",
+          "summary": "Functional menus shouldn't copy desktop application menus, and a labeled list of buttons is better than the ARIA role=\"menu\" pattern or the obsolete command element.",
+          "url": "https://heydonworks.com/article/the-command-element?utm_source=tldrdev%5B27%5D%5B28",
+          "reading_time_minutes": 4,
+          "source_domain": "heydonworks.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}

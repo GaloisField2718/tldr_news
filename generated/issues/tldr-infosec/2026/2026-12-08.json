@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-infosec:2026-12-08",
+  "sector": "TLDR InfoSec",
+  "sector_slug": "tldr-infosec",
+  "date": "2026-12-08",
+  "source_path": "TLDR InfoSec/article_08-12-2026.md",
+  "source_content_hash": "sha256:fa10480eddcf600fe6396f9991025003911cb0c5735ebdf22ba307dda8c48168",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR INFORMATION SECURITY 2026-12-08",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-08:a04",
+          "order": 1,
+          "title": "TALES FROM THE NIGHT SHIFT: 6 REAL MDR INCIDENTS",
+          "summary": "It's 2:14 AM. An alert fires. What happens next decides whether it's a blip or a breach.\n\n_Tales from the Night Shift_ is a free 8-page graphic novel built from real MDR incidents across six industries, from a pre-dawn wake-up call to a live ransomware detonation.\n\nEach case shows what the attacker did, how ThreatDown analysts caught it, and how they contained it. Only the names have been changed.\n\nPlus, THE DEBRIEF: seven moves the analysts would make before the next shift to close the openings these attackers used.",
+          "url": "https://www.threatdown.com/lp-mdr-incident-reports/?utm_source=tldr&utm_medium=content_syndication&utm_campaign=2026-12-08_tldr_infosec_primary_threatdown&utm_content=header_tales_night_shift&utm_term=2026-12-08_tldr_infosec",
+          "reading_time_minutes": null,
+          "source_domain": "threatdown.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a05",
+          "order": 2,
+          "title": "[Get the graphic novel →]",
+          "summary": "",
+          "url": "https://www.threatdown.com/lp-mdr-incident-reports/?utm_source=tldr&utm_medium=content_syndication&utm_campaign=2026-12-08_tldr_infosec_primary_threatdown&utm_content=cta_graphic_novel&utm_term=2026-12-08_tldr_infosec",
+          "reading_time_minutes": null,
+          "source_domain": "threatdown.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "attacks-vulnerabilities",
+      "heading": "ATTACKS & VULNERABILITIES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-08:a06",
+          "order": 1,
+          "title": "LENOVO THINKPAD DOCKING STATION PERSISTENCE",
+          "summary": "InfoGuard found that the Lenovo ThinkPad Hybrid USB-C with USB-A Dock ships with unsigned, unencrypted firmware, and its Infineon CY7C65210 USB-serial bridge has an unauthenticated manufacturing mode that allows arbitrary SRAM write-and-execute. Anyone who can send USB control transfers can turn the dock into a rogue HID keyboard that keeps typing into any laptop plugged in later, without reflashing the firmware. As of the December 5 disclosure, Lenovo and Infineon had not shipped a fix, so defenders should control docks in hot-desking and supply-chain settings, alert on the dock switching to the Cypress IDs 04b4:00fa or 04b4:5218, and use device control to block unexpected HID devices.",
+          "url": "https://labs.infoguard.ch/posts/lenovo_docking_station_persistence/?utm_source=tldrinfosec",
+          "reading_time_minutes": 7,
+          "source_domain": "labs.infoguard.ch",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a07",
+          "order": 2,
+          "title": "MIXPANEL INVESTIGATES SECURITY BREACH AFFECTING A SUBSET OF CUSTOMERS",
+          "summary": "Attackers used a media-upload flaw in third-party open-source software to access Mixpanel systems. The intrusion began November 26, and staff spotted suspicious activity November 30 and blocked a malicious IP. Mixpanel patched the flaw, signed out all users, rotated internal credentials, and revoked OAuth access. A subset of customers was affected, but Mixpanel has not disclosed how many accounts or what data was taken.",
+          "url": "https://cybernews.com/security/mixpanel-security-incident-media-upload-vulnerability/?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "cybernews.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a08",
+          "order": 3,
+          "title": "NEW MICROSOFT EXCHANGE ZERO-DAY CVE-2026-145693 UNDER ACTIVE ATTACK WITH NO PATCH AVAILABLE",
+          "summary": "Attackers are exploiting CVE-2026-145693, a CVSS 9.3 XSS flaw in on-premises Exchange Outlook Web Access. A crafted email runs JavaScript in the victim's browser session and can read or send mail. No patch exists. Microsoft re-enabled a May mitigation, but admins who blocked it after July updates are unprotected. Exchange 2016 and 2019 will not be receiving fixes.",
+          "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html?utm_source=tldrinfosec",
+          "reading_time_minutes": 3,
+          "source_domain": "thehackernews.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "strategies-tactics",
+      "heading": "STRATEGIES & TACTICS",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-08:a09",
+          "order": 1,
+          "title": "HIDDEN INFOSTEALERS IN BROWSER EXTENSIONS: A YOUTUBE CAMPAIGN TARGETING ROBLOX PLAYERS",
+          "summary": "Check Point traced 1,075 YouTube videos on 334 channels, many of them hijacked, that sent Roblox players to rotating lure sites hosting fake \"multi-account\" and shader extensions, which were installed through Chrome Developer mode to get around Web Store review. The extensions stole session cookies for email, Discord, Telegram, and AI services, singling out platform.openai.com and console.anthropic.com. Some also grabbed form data and seed phrases or kept an AES-encrypted WebSocket C2 that turned the browser into a remote HTTP client. Admins should block unpacked extension installs through Chrome enterprise policy, and anyone who installed one should revoke all browser sessions and rotate API keys for any AI platform they were signed in to.",
+          "url": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/?utm_source=tldrinfosec",
+          "reading_time_minutes": 18,
+          "source_domain": "research.checkpoint.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a10",
+          "order": 2,
+          "title": "STOLEN HASHICORP RELEASE KEYS PUT TERRAFORM AND VAULT USERS AT RISK",
+          "summary": "On 5 December, two HashiCorp bot accounts pushed malicious branches to 12 repositories, including Vault, Packer, and the AWS, Google, and Azure Terraform providers. GitHub Actions workflows and Go tests stole CI/CD secrets and cloud identity tokens. Exposed credentials include release keys and Signore signing credentials. They also include an Artifactory token, a Terraform Registry sync token, GitHub tokens, and a Vercel token, but no malicious code reached default branches or releases.",
+          "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk?utm_source=tldrinfosec",
+          "reading_time_minutes": 9,
+          "source_domain": "aikido.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a11",
+          "order": 3,
+          "title": "HOW I FOUND AN RCE ON WWW.GOOGLE.COM",
+          "summary": "Simon Koeck found server-side template injection in Google Formbox, the service behind forms on www.google.com. Formbox compiled form answers as Django templates, letting him read files and reach every loaded Python module. He pulled a Datastore credential from the garbage collector. Write access let him insert a form whose definition ran through eval, achieving remote code execution and exposing a cloud-platform service account with 58 permissions. Google fixed the template rendering on both domains and paid a $75,000 bounty on October 15.",
+          "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce?utm_source=tldrinfosec",
+          "reading_time_minutes": 6,
+          "source_domain": "simonkoeck.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-08:a12",
+          "order": 1,
+          "title": "IS AI PENTESTING AS GOOD AS A HUMAN?",
+          "summary": "A human can get tired and miss something. An agent won't, but it could over-rank a finding because it can't ask for context. Written by a pentester of 12 years [12], this comparison explores differences in methodology, coverage, and where each approach has the edge. Read more",
+          "url": "https://www.intruder.io/blog/ai-pentesting-vs-human-pentesting?utm_source=tldrinfosec&utm_medium=p_referral&utm_campaign=global&ai_vs_human_pentesting=",
+          "reading_time_minutes": null,
+          "source_domain": "intruder.io",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a12-02",
+          "order": 2,
+          "title": "",
+          "summary": "",
+          "url": "https://www.intruder.io/blog/ai-pentesting-vs-human-pentesting?utm_source=tldrinfosec&utm_medium=p_referral&utm_campaign=global&ai_vs_human_pentesting=",
+          "reading_time_minutes": null,
+          "source_domain": "intruder.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a13",
+          "order": 3,
+          "title": "NIGHTFALCON",
+          "summary": "NightFalcon, an open-source harness from Intuit built with OpenAI's cybersecurity team, enforces a nine-phase adversarial code review in Claude Code, Codex, or Cursor, tracing untrusted input to sensitive sinks across several repos. Each P0 to P2 finding goes through a blind Devil's Advocate debate and then gets a generated PoC checked by two blind reviewers, and the tool covers BOLA relationship paths, business-logic invariants, and dependency risk. Its output is per-repo Markdown, JSON, and SARIF plus an HTML executive report and a receipt tied to the analyzed commit, and since it is LLM-driven, the authors themselves suggest three or four runs to weed out false positives.",
+          "url": "https://github.com/intuit/NightFalcon?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a14",
+          "order": 4,
+          "title": "QIZ SECURITY (PRODUCT LAUNCH)",
+          "summary": "QIZ Security provides a Cryptographic Posture Management platform. It maps an organization's encryption systems, tests them for weak spots, and builds a migration plan to federally recommended post-quantum standards.",
+          "url": "https://qizsecurity.com/?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "qizsecurity.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a15",
+          "order": 5,
+          "title": "PERSPECTIVEGRAPH",
+          "summary": "PerspectiveGraph finds the routes an attacker could follow from the internet, through permissions that are too broad, to your sensitive data. It builds them from what you already have, the output of Trivy, Semgrep, Cloud Custodian and Falco plus your AWS accounts and Kubernetes clusters, then shows every hop of each route and writes the change that closes it. In a pull request, the check fails only when that change opens a route or makes one easier.",
+          "url": "https://github.com/luiacuaniello/perspectivegraph?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-08:a16",
+          "order": 1,
+          "title": "PUTTING DPRK INFRASTRUCTURE ON THE MAP",
+          "summary": "veryserious.systems mapped the 63 servers, 106 domains, and 21 networks behind six North Korean campaigns, including WaterPlum, PolinRider, UNC5342, and OverLord, and found that almost all of it was rented from Western commercial cloud providers, led by the US (27 servers) and the UK (18). The Malaysian budget VPS provider Evoxt hosted the most, with 18 servers, mostly for PolinRider and UNC5342. The actors rarely used CDN cover, with only 4 domains behind Cloudflare, and 84 of the 106 domains had already stopped resolving by early December.",
+          "url": "https://research.veryserious.systems/dprk-infrastructure-mapped/?utm_source=tldrinfosec",
+          "reading_time_minutes": 4,
+          "source_domain": "research.veryserious.systems",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a17",
+          "order": 2,
+          "title": "TEAMVIEWER URGES CUSTOMERS TO PATCH MAX SEVERITY RCE CHAIN",
+          "summary": "Remote access software company TeamViewer released an advisory about a max-severity chain of vulnerabilities that can enable remote attackers to execute arbitrary code on TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE. TeamViewer stated that they do not have any evidence of exploitation or that this vulnerability chain was known prior to it being submitted to their bug bounty program. Users that cannot update immediately should disable the software until they can.",
+          "url": "https://links.tldrnewsletter.com/olisMx",
+          "reading_time_minutes": 2,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a18",
+          "order": 3,
+          "title": "GRAND THEFT ACCESS: HOW GTA VI BECAME A LURE IN A CYBERCRIME ECOSYSTEM",
+          "summary": "Researchers from the Flare threat intel company tracked a variety of scams linked to the recently released GTA VI. The report highlights bogus streaming services and crypto presales that steal credit card information or cryptocurrency, as well as fake installers that download malware such as infostealers and RATs. The most extensive project was a GitHub repo that claimed to offer an emulator to play GTA VI, supported by a web of fake accounts that hid malware in the releases while not including it in the repo itself.",
+          "url": "https://links.tldrnewsletter.com/81KMZN",
+          "reading_time_minutes": 2,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-08:a19",
+          "order": 1,
+          "title": "GET A FREE TWO-WEEK GITLAB SECURITY SPRINT WORTH UP TO $10K IN CREDITS",
+          "summary": "Find and fix flaws with AI while your gates decide what ships. GitLab is offering a free sprint with access to GitLab Ultimate, Duo Agent",
+          "url": "https://about.gitlab.com/security-at-machine-speed/?utm_medium=sponsorship&utm_source=tldr+&utm_campaign=20261119_global_cmp_prospecting_security_en_security_sprint_offer",
+          "reading_time_minutes": null,
+          "source_domain": "about.gitlab.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a19-02",
+          "order": 2,
+          "title": "Platform, Orbit, and Secrets Manager. Start here",
+          "summary": "",
+          "url": "https://about.gitlab.com/security-at-machine-speed/?utm_medium=sponsorship&utm_source=tldr+&utm_campaign=20261119_global_cmp_prospecting_security_en_security_sprint_offer",
+          "reading_time_minutes": null,
+          "source_domain": "about.gitlab.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a20",
+          "order": 3,
+          "title": "LG ENERGY SOLUTION HALTS GLOBAL PRODUCTION FOR FIRST TIME FOLLOWING CYBERATTACK",
+          "summary": "LG Energy Solution has stopped production at every battery plant it runs, in Korea and abroad, after spotting a breach early on December 6 and cutting off its networks within about two and a half hours, and it has not yet said when production will restart.",
+          "url": "https://www.thelec.net/news/articleView.html?idxno=16216&utm_source=tldrinfosec",
+          "reading_time_minutes": 1,
+          "source_domain": "thelec.net",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a21",
+          "order": 4,
+          "title": "CRITICAL PINGIDM VULNERABILITIES EXPLOITED IN ATTACKS",
+          "summary": "CISA says attackers are exploiting CVE-2026-80325 and CVE-2026-80326 in PingIDM.",
+          "url": "https://links.tldrnewsletter.com/CVY6GJ",
+          "reading_time_minutes": 1,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-08:a22",
+          "order": 5,
+          "title": "BAIN-BACKED SOFTWARE FIRM WHI PULLS IPO AFTER CYBERATTACK",
+          "summary": "Japanese HR software firm WHI Holdings cancelled a Tokyo IPO that could have valued it at up to $2.38 billion so it could focus on a November breach, in which an attacker downloaded more than 2,000 files containing personal data from a subsidiary's cloud storage.",
+          "url": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html?utm_source=tldrinfosec%5B23%5D%5B24",
+          "reading_time_minutes": 2,
+          "source_domain": "cnbc.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
