@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-dev:2026-12-09",
+  "sector": "TLDR Dev",
+  "sector_slug": "tldr-dev",
+  "date": "2026-12-09",
+  "source_path": "TLDR Dev/article_09-12-2026.md",
+  "source_content_hash": "sha256:62e4e9888ad7e2e1f7849afc00fb1a339421880dd48a03ef3f66f7e06a1bbdd9",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DEV 2026-12-09",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-09:a04",
+          "order": 1,
+          "title": "LIVE SESSION: POST-TRAIN KIMI K3.1 WITH RL, STEP BY STEP",
+          "summary": "On Dec 15, Together AI's research team is running a live reinforcement learning session [5] using the new Together Post-Training service. Join to watch the team post-train a Kimi K3.1 model, with step-by-step guidance [6]:\n\n* Learn how to avoid three known problems that can make your model worse - even when the RL run finishes cleanly. * See the trainer-inference mismatch at every step, and how off-policy correction accounts for it * Run more experiments on the same GPUs, with several LoRA runs per reservation * Keep the quality you trained when adapters are merged and served in FP4",
+          "url": "https://luma.com/together-pwmt?utm_source=tldr-dev&utm_medium=newsletter&utm_campaign=27q4-amer-api-webinar&utm_content=header_live_session_post&utm_term=2026-12-09_tldr_dev",
+          "reading_time_minutes": null,
+          "source_domain": "luma.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-09:a07",
+          "order": 2,
+          "title": "Join for live + on-demand access",
+          "summary": "",
+          "url": "https://luma.com/together-pwmt?utm_source=tldr-dev&utm_medium=newsletter&utm_campaign=27q4-amer-api-webinar&utm_content=cta_live_plus_demand&utm_term=2026-12-09_tldr_dev",
+          "reading_time_minutes": null,
+          "source_domain": "luma.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "articles-tutorials",
+      "heading": "ARTICLES & TUTORIALS",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-09:a08",
+          "order": 1,
+          "title": "90 DAYS TO BLACK FRIDAY: REWRITING SHOPIFY'S STOREFRONT RENDERER IN RUST",
+          "summary": "Shopify rewrote its Ruby Storefront Renderer in Rust in 90 days, using a fleet of AI agents checked against a shared set of saved request and response specs. Nearly 20,000 pull requests merged before Black Friday. Shopify says Rust now serves tens of billions of daily requests at half the CPU use and half the median response time.",
+          "url": "https://shopify.engineering/rust?utm_source=tldrdev",
+          "reading_time_minutes": 27,
+          "source_domain": "shopify.engineering",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-09:a09",
+          "order": 2,
+          "title": "LESSONS FROM 200M SIDEKIQ JOBS A DAY",
+          "summary": "This recap of an SF Ruby 2026 talk covers how Gusto runs more than 200 million Sidekiq jobs a day. Gusto names queues by how long a job can wait, like within_5_minutes, instead of by importance, and faster autoscaling fixed a significant share of its SLA breaches. It also covers making problems observable and letting teams own their queue shards.",
+          "url": "https://www.fastruby.io/blog/lessons-from-200m-sidekiq-jobs-a-day.html?utm_source=tldrdev",
+          "reading_time_minutes": 13,
+          "source_domain": "fastruby.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-09:a10",
+          "order": 3,
+          "title": "OUR PRS DOUBLED EVERY 45 DAYS. HERE'S HOW CODE REVIEW KEPT UP",
+          "summary": "Anthropic explains how it handled PRs doubling roughly every 45 days across the Claude Code CLI and Claude apps. Its Claude Approvals system routes lower-risk changes to land with one human or none. From June to October, reverts fell from 4.9 to 1.6 per 1,000 changes while the team landed more than seven times as many changes.",
+          "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/?utm_source=tldrdev",
+          "reading_time_minutes": 13,
+          "source_domain": "claude.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-advice",
+      "heading": "OPINIONS & ADVICE",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-09:a11",
+          "order": 1,
+          "title": "CONTEMPORARY WEB ARCHITECTURE GUIDANCE",
+          "summary": "Most performance disasters share systemic roots, including frameworkism and leaders who don't understand their own systems. Teams starting fresh should favor HTML and CSS, default to progressive enhancement, and make teams prove with evidence that an SPA fits their users. This is the rule of Least Client-Side Complexity.",
+          "url": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance?utm_source=tldrdev",
+          "reading_time_minutes": 18,
+          "source_domain": "infrequently.org",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-09:a12",
+          "order": 2,
+          "title": "LOCAL LLM DEVELOPMENT IS HERE?",
+          "summary": "This dev compared the local model Qwen4 35B A3B with Copilot's GPT Terra 6.1 on a real frontend and backend task. Qwen4 planned almost as well, but implementation took 89 minutes and 10 corrections, against 58 minutes and 4 for GPT. He says it was worse at guessing unstated requirements, and advises using GPT for planning and Qwen4 for implementation.",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/?utm_source=tldrdev",
+          "reading_time_minutes": 4,
+          "source_domain": "blog.klabbet.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-09:a13",
+          "order": 1,
+          "title": "VIBE-CODE INTERNAL APPS. SHIP WITH COMPANY SSO BUILT IN.",
+          "summary": "Finance built a month-end close dashboard in Claude Code. With WorkOS Atlas [13], it deploys privately by default.\n\n* COMPANY SSO. Apps use company sign-in from the first deploy. * CENTRALIZED ACCESS. IT grants access to the close team and manages permissions in one place. * APPROVED CONNECTIONS. IT approves the dashboard's connection to the accounting system. API keys stay out of app code.",
+          "url": "https://workos.com/atlas?utm_source=tldrdev&utm_medium=newsletter&utm_campaign=q42026",
+          "reading_time_minutes": null,
+          "source_domain": "workos.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-09:a13-02",
+          "order": 2,
+          "title": "Request early access to WorkOS Atlas",
+          "summary": "",
+          "url": "https://workos.com/atlas?utm_source=tldrdev&utm_medium=newsletter&utm_campaign=q42026",
+          "reading_time_minutes": null,
+          "source_domain": "workos.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-09:a14",
+          "order": 3,
+          "title": "CLOUDFLARE CLI (CF) 1.0 IS NOW GENERALLY AVAILABLE",
+          "summary": "Cloudflare's cf CLI is now the recommended default for all Cloudflare projects. It offers more than 2,900 commands generated from the API schema, with JSON output and a --dry-run flag built for coding agents. It also adds typed configuration through cloudflare.config.ts, which can replace wrangler.jsonc.",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability?utm_source=tldrdev",
+          "reading_time_minutes": 8,
+          "source_domain": "developers.cloudflare.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-09:a15",
+          "order": 4,
+          "title": "INTRODUCING NANO BANANA 3",
+          "summary": "Google's Nano Banana 3 image model lets you isolate objects, split an image into editable layers, and make transparent backgrounds. It also supports upscaling to 8K and keeps characters more consistent across multi-turn edits. It is available in the Gemini app, Google AI Studio, and tools like Adobe and Figma.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=tldrdev",
+          "reading_time_minutes": 4,
+          "source_domain": "blog.google",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-09:a16",
+          "order": 1,
+          "title": "STATE OF AI, 2026",
+          "summary": "OpenRouter's yearly report analyzes 3.13 quadrillion tokens processed from December 2025 through November 2026, 25 times the year before. Agentic API keys reached 79% of tokens by November, and open-weight models handled 78%. From January to November, paid tokens grew 52 times but paid spend only 8.4 times, as the average price per token fell 84%.",
+          "url": "https://openrouter.ai/state-of-ai/2026?utm_source=tldrdev",
+          "reading_time_minutes": 35,
+          "source_domain": "openrouter.ai",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-09:a17",
+          "order": 2,
+          "title": "DO AI BOTS ACTUALLY READ LLMS.TXT, MARKDOWN ALTERNATES, SKILL.MD, OR MCP?",
+          "summary": "This dev logged agent traffic on his static host. In a 57-hour window, every llms.txt request came from a live user-triggered agent like ChatGPT-User or Claude-User, and search crawlers ignored it. Of 205 site writes, 196 used plain HTTP and 1 used MCP, so he advises making the plain HTTP API easy to call first.",
+          "url": "https://tornikeo.com/do-ai-bots-read-llms-txt-markdown-mcp?utm_source=tldrdev",
+          "reading_time_minutes": 4,
+          "source_domain": "tornikeo.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-09:a18",
+          "order": 1,
+          "title": "INTRO TO PROPERTY-BASED TESTING FOR WEB APPLICATIONS",
+          "summary": "In this talk, Hillel Wayne, Antithesis Developer Educator and author of _Logic for Programmers_, unpacks the basics of Property-Based Testing - including open source tooling that supports it. Watch the",
+          "url": "https://pages.antithesis.com/on-demand-property-based-testing.html?utm_source=TLDR&utm_medium=newsletter&utm_campaign=tldr_q42026&utm_content=webinar-pbt",
+          "reading_time_minutes": null,
+          "source_domain": "pages.antithesis.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-09:a18-02",
+          "order": 2,
+          "title": "video",
+          "summary": "",
+          "url": "https://pages.antithesis.com/on-demand-property-based-testing.html?utm_source=TLDR&utm_medium=newsletter&utm_campaign=tldr_q42026&utm_content=webinar-pbt",
+          "reading_time_minutes": null,
+          "source_domain": "pages.antithesis.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-09:a19",
+          "order": 3,
+          "title": "OPEN ARTIFACTS",
+          "summary": "An open, agent-agnostic system that lets coding agents produce slides, UI designs, spreadsheets, and dashboards as plain local files you can edit, comment on, and export.",
+          "url": "https://github.com/openartifactsai/open-artifacts?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-09:a20",
+          "order": 4,
+          "title": "GO ANYTHING",
+          "summary": "A tool that rewrites an app in Go piece by piece, checking the new code against the original's behavior at every step.",
+          "url": "https://github.com/boracomet/go-anything?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-09:a21",
+          "order": 5,
+          "title": "IF YOU LIKED IT YOU SHOULDA PUT A LINTER ON IT",
+          "summary": "Custom linters and an auto-approve and merge bot cut this team's time to merge a low-risk PR from 20 hours to 57 minutes, and merged PRs per person rose from about 5 to 13 a week.",
+          "url": "https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it?utm_source=tldrdev",
+          "reading_time_minutes": 4,
+          "source_domain": "swizec.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-09:a22",
+          "order": 6,
+          "title": "THREE ERAS OF MCP",
+          "summary": "MCP is traced from early servers that squeezed tool definitions to save context, through today's server-side code mode, to a coming client-side code mode where agents script tools across many servers at once.",
+          "url": "https://www.reillywood.com/blog/three-eras-of-mcp/?utm_source=tldrdev%5B23%5D%5B24",
+          "reading_time_minutes": 3,
+          "source_domain": "reillywood.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-infosec:2026-12-09",
+  "sector": "TLDR InfoSec",
+  "sector_slug": "tldr-infosec",
+  "date": "2026-12-09",
+  "source_path": "TLDR InfoSec/article_09-12-2026.md",
+  "source_content_hash": "sha256:ab2ce7fd883a7829280692933b4936731c1cf8a2d54863f1f4e4405ad5d2a3f9",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR INFORMATION SECURITY 2026-12-09",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-09:a04",
+          "order": 1,
+          "title": "HOW TO KEEP ONE EXPOSED CREDENTIAL FROM EXPOSING EVERY CREDENTIAL",
+          "summary": "Recent events have shown how a single unrevoked key after a breach can snowball into a compromised release and reputational damage. AI exacerbates these vulnerabilities and the potential blast radius of such incidents.\n\n1Password [5] helps teams reduce risk without disrupting workflows by:\n\n* Finding exposed credentials in local development locations * Replacing plaintext copies with credentials delivered only when a command needs them * Limiting automation to runtime access instead of storing a reusable token in its configuration",
+          "url": "https://1password.com/blog/ai-credential-harvesting?utm_source=tldr&utm_medium=paid_newsletter&utm_campaign=2026q4_epm_bl_ai-credential-harvesting_sa&utm_content=newsletter_infosec_120926_header_how_keep_one&utm_term=2026-12-09_tldr_infosec",
+          "reading_time_minutes": null,
+          "source_domain": "1password.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a06",
+          "order": 2,
+          "title": "Read the blog",
+          "summary": "",
+          "url": "https://1password.com/blog/ai-credential-harvesting?utm_source=tldr&utm_medium=paid_newsletter&utm_campaign=2026q4_epm_bl_ai-credential-harvesting_sa&utm_content=newsletter_infosec_120926_cta_blog&utm_term=2026-12-09_tldr_infosec",
+          "reading_time_minutes": null,
+          "source_domain": "1password.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "attacks-vulnerabilities",
+      "heading": "ATTACKS & VULNERABILITIES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-09:a07",
+          "order": 1,
+          "title": "OVER 3,500 GITHUB REPOSITORIES DISTRIBUTE MOPS STEALER THROUGH FAKE SOFTWARE DOWNLOADS",
+          "summary": "Socket tracked at least 3,560 malicious GitHub repositories run from 350+ accounts registered months earlier and launched within about 22 hours, using XOR-encrypted Pages sites to push Roblox scripts, game cheats, and cracked tools as password-protected ZIPs (\"2026\") built to evade scanners. Inside was a Rust stub that requested admin rights, added Defender exclusions, bypassed UAC and AMSI, and dropped a Mops Stealer loader that downloaded its theft plugins from moooooooooooops[.]cv. The plugins stole browser credentials, crypto wallets, game and chat sessions, VPN and server logins, and AI coding tool configs, so defenders should block moooooooooooops[.]cv and 192.162.199[.]167 (exfil on TCP 1488), and treat any download that ships with its own password as hostile.",
+          "url": "https://socket.dev/blog/github-mops-stealer?utm_source=tldrinfosec",
+          "reading_time_minutes": 29,
+          "source_domain": "socket.dev",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a08",
+          "order": 2,
+          "title": "TEAMVIEWER WARNS OF CRITICAL CVSS 10.0 FLAW THAT COULD ALLOW REMOTE CODE EXECUTION",
+          "summary": "TeamViewer patched CVE-2026-125690, a CVSS 10.0 flaw allowing remote code execution. The bug affects TeamViewer Remote, Tensor, and ONE across supported platforms. An independent researcher reported it on December 4 through the bug bounty program, and no in-the-wild exploitation is known. TeamViewer added server-side protection limiting affected clients to previously connected partners. Users should update immediately or stop the service.",
+          "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html?utm_source=tldrinfosec",
+          "reading_time_minutes": 3,
+          "source_domain": "thehackernews.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a09",
+          "order": 3,
+          "title": "DOORDASH DATA BREACH LEAKS OVER 273M USERS' ADDRESSES",
+          "summary": "DoorDash says hackers used AI tools to exploit an unspecified vulnerability and steal data on over 273 million customers. Names, email addresses, phone numbers, and delivery addresses leaked. DoorDash patched the systems and notified affected users. Have I Been Pwned obtained the stolen data from the November breach, but DoorDash did not confirm how many people it notified or dispute the 273 million figure.",
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "techcrunch.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "strategies-tactics",
+      "heading": "STRATEGIES & TACTICS",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-09:a10",
+          "order": 1,
+          "title": "RAISING THE (TOKEN) COST OF MEMORY-SAFETY EXPLOITATION",
+          "summary": "Aarno Labs set an uncensored DeepSeek model loose on four n-days in Redis, rsync, ImageMagick, and NGINX, and the model wrote verified PoCs for every unprotected build in 8.9 to 78 million tokens. Against the same binaries rebuilt with PTSan, Aarno's open-source LLVM sanitizer that ties each pointer to its own allocation's live bounds, the model found no bypass after 2 billion tokens per target, even with full source and design docs. However, it did try ID-ring reuse tricks against Redis. Aarno built PTSan itself and tested only four targets with one model, but teams with exposed C/C++ services that patch slowly could rebuild one workload with PTSan and measure the overhead as a stopgap until fixes ship.",
+          "url": "https://www.aarno-labs.com/blog/post/raising-the-token-cost-of-memory-safety-exploitation/?utm_source=tldrinfosec",
+          "reading_time_minutes": 12,
+          "source_domain": "aarno-labs.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a11",
+          "order": 2,
+          "title": "HOW TO START A POST-QUANTUM MIGRATION: FIVE QUESTIONS WE ASKED OURSELVES AT TOLMO",
+          "summary": "When Tolmo probed live TLS handshakes across its own stack, it found that 79% of its 112 endpoints already negotiated hybrid X25519MLKEM768 key exchange, mostly by default through Cloudflare, CloudFront, Node 24, and Go 1.27. The gaps included an AWS load balancer policy it chose itself, system git and curl still linked to OpenSSL 3.0, none of its 8 signing key families being post-quantum, and GitHub HTTPS, Slack, Stripe, and Azure sign-in all stayed classical. Teams should check real handshakes with openssl s_client -groups X25519MLKEM768 and fix key exchange first because it needs no new certificates, then audit subprocess TLS libraries, press vendors for PQ timelines in procurement, and make signing keys easy to rotate while they wait on CAs.",
+          "url": "https://tolmo.com/blog/post-quantum-migration-pre-flight/?utm_source=tldrinfosec",
+          "reading_time_minutes": 11,
+          "source_domain": "tolmo.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a12",
+          "order": 3,
+          "title": "TWO PARAGRAPHS IS ALL IT TAKES TO STEAL A WATERMARK'S SECRET KEY FROM 🤗 TRANSFORMERS",
+          "summary": "Luigi Coniglio found that Hugging Face transformers' SynthID-Text port leaks its watermark keys. The hash uses only the low 16 bits of each 64-bit key, and nine default keys leave 144 bits of entropy. About 500 tokens of watermarked output let an attacker rank all 65,536 candidates per layer and recover the full key set in 0.02 seconds. Recovered keys let anyone forge text the victim's detector marks as watermarked, and a second attack needs no key or seed: roughly 1,200 tokens of published text build a bucket preference that also clears detection.",
+          "url": "https://www.ret2libc.com/posts/SynthID-Text-Key-Recovery/?utm_source=tldrinfosec",
+          "reading_time_minutes": 7,
+          "source_domain": "ret2libc.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-09:a13",
+          "order": 1,
+          "title": "PUT YOUR PRODUCT IN FRONT OF 8 MILLION TECH PROFESSIONALS. PREVIEW YOUR AD FIRST.",
+          "summary": "Enter your website, pick who you want to reach and choose your goal,",
+          "url": "https://advertise.tldr.tech/ad-builder/?utm_source=tldrinfosec&utm_medium=newsletter&utm_campaign=secondary12092026&sp=98AOqfEMB2TgDcFi_oKK0lEK",
+          "reading_time_minutes": null,
+          "source_domain": "advertise.tldr.tech",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a13-02",
+          "order": 2,
+          "title": "from pipeline to event sign-ups. Our Ad Builder writes your ad",
+          "summary": "and shows it in a real TLDR issue, so you see it as readers will. Get pricing and book your campaign [13] there too.",
+          "url": "https://advertise.tldr.tech/ad-builder/?utm_source=tldrinfosec&utm_medium=newsletter&utm_campaign=secondary12092026&sp=98AOqfEMB2TgDcFi_oKK0lEK",
+          "reading_time_minutes": null,
+          "source_domain": "advertise.tldr.tech",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a14",
+          "order": 3,
+          "title": "INTRODUCING SCAM ALERT ON WHATSAPP",
+          "summary": "WhatsApp added Scam Alert, an opt-in feature that pauses a chat when a message from an unknown sender matches common scam patterns, then shows where the sender is messaging from and any shared groups before the user chooses to block, report, or keep chatting. Detection runs entirely on the phone, so messages stay end-to-end encrypted, and users can mark false positives as trusted and send them to WhatsApp to improve the model. It is turned on under Settings > Account > Scam Alert and is rolling out first in countries where English is widely spoken, with more languages due next year.",
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "about.fb.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a15",
+          "order": 4,
+          "title": "INTRODUCING DEVIN RED TEAMING: ATTACK YOURSELF FIRST",
+          "summary": "Cognition launched Devin Red Teaming, a swarm of agents that attacks ownership-verified live systems as an anonymous user, as an authenticated user at each privilege level, or from an internal foothold such as an IoT device or a dev laptop. Each finding includes a proof video and repro steps, is traced back to the source repo behind the host, and is closed with a ready-to-merge PR that Devin then retests against the live target. Scope is enforced at the network layer rather than by the model, so even a prompt-injected agent can't reach unverified hosts, and every organization gets one free full assessment through January.",
+          "url": "https://devin.ai/blog/red-teaming?utm_source=tldrinfosec",
+          "reading_time_minutes": 4,
+          "source_domain": "devin.ai",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a16",
+          "order": 5,
+          "title": "KEEPER COMMANDER",
+          "summary": "Keeper Commander is a command-line and terminal UI interface to Keeper Password Manager and KeeperPAM. Commander can be used to access and control your Keeper vault, perform administrative actions (managing users, teams, roles, SSO, privileged access resources, device approvals, and data import/export), launch sessions, rotate passwords, integrate with developer tools, eliminate hardcoded passwords, run as a REST service, and more.",
+          "url": "https://github.com/Keeper-Security/Commander?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-09:a17",
+          "order": 1,
+          "title": "KIMSUKY ATTACKS TARGETING JAPANESE ORGANIZATIONS IN 2026",
+          "summary": "In October, JPCERT/CC saw Kimsuky send spear-phishing emails with spoofed senders to Japanese organizations, linking to a cloud-hosted archive that held an LNK file disguised as a PDF about a US-China summit. Running the LNK set off a chain of VBS and batch downloaders that displayed a decoy PDF, gained persistence through the Startup folder, and then waited for a later batch-file swap before installing AnyDesk via a scheduled task for remote control. JPCERT/CC tied the activity to similar AnyDesk and Chrome Remote Desktop campaigns in South Korea, which suggests the group now leans on legitimate remote access tools rather than custom implants.",
+          "url": "https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "blogs.jpcert.or.jp",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a18",
+          "order": 2,
+          "title": "SOUTH KOREA'S HYUNDAI CARD SAYS DATA BREACH AFFECTS ABOUT 800K MERCHANTS",
+          "summary": "South Korean credit card company Hyundai Card has disclosed a data breach that exposed the personal information of around 800k merchant owners. The breached data includes merchant owners' names, phone numbers, physical and email addresses, and encrypted bank numbers. Hyundai Card said no national identification numbers or payment details were stolen, but it has committed to compensating merchants for any financial losses.",
+          "url": "https://links.tldrnewsletter.com/yhPxmw",
+          "reading_time_minutes": 2,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a19",
+          "order": 3,
+          "title": "NEW MACOS MALWARE HIDES REMOTE ACCESS BEHIND VIRTUAL DISPLAYS",
+          "summary": "Researchers at Jamf discovered a new macOS malware, dubbed LawfulRAT, that uses a virtual display to hide its activity from the user. The malware disguises itself as a TradingView tool, which copies itself to ~/Library/Applications/com.apple.updateservice/core and sets up persistence. Once running, it includes infostealer functionality to steal stored cookies, passwords, API keys, etc., and allows attackers to remotely access and control the compromised machine.",
+          "url": "https://links.tldrnewsletter.com/3hTUxs",
+          "reading_time_minutes": 2,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-09:a20",
+          "order": 1,
+          "title": "RETHINK HOW YOU MONITOR SECURITY DATA: SCANNER INTRODUCES ANOMALY DETECTION AT SCALE",
+          "summary": "See how streaming anomaly detection checks baselines without rescanning raw logs, making continuous detection across massive telemetry datasets practical.",
+          "url": "https://fandf.co/4917mfK",
+          "reading_time_minutes": null,
+          "source_domain": "fandf.co",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a21",
+          "order": 2,
+          "title": "MEGAPORT PAUSES TRADING AS A SECURITY INCIDENT HITS ITS CLOUD UNIT",
+          "summary": "Megaport has asked the ASX to halt trading in its shares after a security incident at its bare-metal cloud subsidiary Latitude.sh.",
+          "url": "https://thenextweb.com/news/megaport-trading-halt-latitude-security-incident?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "thenextweb.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a22",
+          "order": 3,
+          "title": "NOW WE'RE STARTING TO SEE AI BOTS FAKE SIGN-IN CREDENTIALS AFTER LEARNING FROM PAST ATTACKS",
+          "summary": "CrowdStrike linked three intrusions into Apereo CAS systems at a logistics firm and two insurers between October 4 and 9.",
+          "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "theregister.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-09:a23",
+          "order": 4,
+          "title": "ENCRYPTION CRISIS SPARKS WARNING OVER EUROPE'S DIGITAL ID",
+          "summary": "Estonia has asked the European Commission to reconsider its EU digital identity wallet plans.",
+          "url": "https://www.politico.eu/article/encryption-crisis-blows-hole-in-europes-digital-id-plans/?utm_source=tldrinfosec%5B24%5D%5B25",
+          "reading_time_minutes": 1,
+          "source_domain": "politico.eu",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
