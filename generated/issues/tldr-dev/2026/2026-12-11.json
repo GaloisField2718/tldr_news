@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-dev:2026-12-11",
+  "sector": "TLDR Dev",
+  "sector_slug": "tldr-dev",
+  "date": "2026-12-11",
+  "source_path": "TLDR Dev/article_11-12-2026.md",
+  "source_content_hash": "sha256:76f232ab38488379bf333c8ef14a7fc5489bd0c1680cb7eb6a41bf909ffa7212",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DEV 2026-12-11",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-11:a04",
+          "order": 1,
+          "title": "ONE IDENTITY LAYER FOR PEOPLE, AGENTS, AND API KEYS",
+          "summary": "Your customers send employees, AI agents, and scripts to your product.\n\nWith PropelAuth, each one gets auth that fits:\n\n* People: enterprise login [5] where each customer connects their own identity provider and sets their own security rules, with unlimited SAML and OIDC connections and SCIM provisioning. * AI agents: scoped access for MCP clients [6] like Claude, ChatGPT and Cursor, with CIMD and DCR built in and scopes capped by the user's role. * API keys: every key belongs to a user or an organization [7], with rate limits, expiry, and usage broken down per key.\n\nIntegration takes one prompt. Trusted by thousands of B2B companies.",
+          "url": "https://www.propelauth.com/?utm_source=tldr&utm_campaign=dec11&utm_medium=newsletter",
+          "reading_time_minutes": null,
+          "source_domain": "propelauth.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        }
+      ]
+    },
+    {
+      "id": "articles-tutorials",
+      "heading": "ARTICLES & TUTORIALS",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-11:a08",
+          "order": 1,
+          "title": "WHAT WE LEARNED FROM SCALING GIT TO 40 MILLION REPOS IN 3 MONTHS",
+          "summary": "Cloudflare Artifacts grew to more than 40 million Git repositories in three months, with over 500,000 created per day and a median repo size of about 120 KB. Each repository gets its own Durable Object with an embedded SQLite database, which isolates repositories and processes their writes one at a time. The TypeScript Git engine streams pushes into SQLite in batches and exposes them only after validation, keeping large pushes within the 128 MB memory limit.",
+          "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos?utm_source=tldrdev",
+          "reading_time_minutes": 10,
+          "source_domain": "blog.cloudflare.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-11:a09",
+          "order": 2,
+          "title": "HOW TO DESIGN AI REJECTIONS USERS CAN UNDERSTAND AND CHALLENGE",
+          "summary": "An AI fraud check can block a legitimate payment without giving the user a clear way to fix it. A better rejection flow discloses that AI was involved, explains the outcome in plain language, lets the user correct or add information, and offers a human review with a timeline and status updates.",
+          "url": "https://blog.logrocket.com/ux-design/designing-ai-rejections/?utm_source=tldrdev",
+          "reading_time_minutes": 11,
+          "source_domain": "blog.logrocket.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-11:a10",
+          "order": 3,
+          "title": "HOW WE BUILT THE TLDRAW MCP SERVER AROUND THE BROWSER",
+          "summary": "The tldraw editor relies on browser APIs to measure text, render rich text, and export images. A cloud browser worked for reading files and taking screenshots, but the latency added up when an agent made a series of edits. The MCP server now uses a tab where the user already has the file open, and tldraw changed its sync logic so edits can apply even when that tab is in the background.",
+          "url": "https://tldraw.dev/blog/building-the-tldraw-mcp-changed-how-we-think-about-the-browser?utm_source=tldrdev",
+          "reading_time_minutes": 5,
+          "source_domain": "tldraw.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-advice",
+      "heading": "OPINIONS & ADVICE",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-11:a11",
+          "order": 1,
+          "title": "TESTS AS DATA",
+          "summary": "When a coding agent writes both the code and its tests, those tests can end up checking how the code works internally, making them brittle during refactoring. Write each scenario as an input and an expected output in a table or a small test language, then use a separate runner to check the result. That gives reviewers a clear record of what the software should do even as the implementation changes.",
+          "url": "https://martinfowler.com/articles/tests-as-data.html?utm_source=tldrdev",
+          "reading_time_minutes": 34,
+          "source_domain": "martinfowler.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-11:a12",
+          "order": 2,
+          "title": "ATTENTION (REALLY) IS ALL YOU NEED",
+          "summary": "Smartphones combine surveillance with a steady stream of entertainment, making it harder to give any one thing sustained attention.",
+          "url": "https://nickalexander.org/attention-really-is-all-you-need.html?utm_source=tldrdev",
+          "reading_time_minutes": 4,
+          "source_domain": "nickalexander.org",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-11:a13",
+          "order": 3,
+          "title": "VISUALIZING CODE HELPS A LOT",
+          "summary": "Atlas turns a codebase into an interactive map of components and their relationships, with recent commits you can explore in context. A walkthrough of the Pi repository shows where that overview helps and where questions about the main agent loop still require inspecting the code.",
+          "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot?utm_source=tldrdev",
+          "reading_time_minutes": 3,
+          "source_domain": "robimoller.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-11:a14",
+          "order": 1,
+          "title": "WHAT HAPPENS WHEN YOU JUST GIVE PEOPLE IN EXTREME POVERTY CASH, WITH NO STRINGS ATTACHED?",
+          "summary": "You get better results, according to 200+ independent studies. Nonprofit GiveDirectly [14] is pioneering the approach of sending cash directly to the people who need it, rather than middlemen. With just a basic phone and a SIM card, Over 2M of the world's poorest people have",
+          "url": "https://www.givedirectly.org/",
+          "reading_time_minutes": null,
+          "source_domain": "givedirectly.org",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-11:a14-02",
+          "order": 2,
+          "title": "received more than $1B. See how the tech works",
+          "summary": "",
+          "url": "https://www.givedirectly.org/",
+          "reading_time_minutes": null,
+          "source_domain": "givedirectly.org",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-11:a15",
+          "order": 3,
+          "title": "MINIMAX CODE",
+          "summary": "MiniMax Code runs the same open-source coding agent in an interactive terminal, in CI, or through TypeScript and Python SDKs. It can connect to editors through the Agent Client Protocol and supports API keys from OpenAI, Anthropic, and Google Gemini. In MiniMax's benchmark, its harness used 57% fewer tokens than Claude Code at comparable quality when both used the same MiniMax M4 checkpoint.",
+          "url": "https://github.com/MiniMax-AI/minimax-code?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-11:a16",
+          "order": 4,
+          "title": "ACCURATE, ROBUST TRANSCRIPTION FOR REAL-WORLD AUDIO",
+          "summary": "Google launched Gemini Transcribe Live 1 for streaming speech in 88 languages and Gemini Transcribe 1 for recordings up to eight hours, with word-level timestamps. Both models accept up to 1,000 custom vocabulary terms and are available through the Gemini API and Google AI Studio.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/?utm_source=tldrdev",
+          "reading_time_minutes": 5,
+          "source_domain": "blog.google",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-11:a17",
+          "order": 5,
+          "title": "FOUNDEROS",
+          "summary": "FounderOS is a dashboard for a one-person business, with views for client pipelines, messages, finances, social campaigns, and work handed back by AI agents. It runs locally as a single Next.js app backed by SQLite, with optional integrations for tools such as Slack, Notion, and Stripe. A demo company lets you try the workflows without API keys or external accounts.",
+          "url": "https://github.com/Bennettxai/FounderOS?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-11:a18",
+          "order": 1,
+          "title": "UNDERSTANDING THE ACCELERATION IN AI CAPABILITIES",
+          "summary": "A research model explores whether automating AI research can accelerate progress even as new ideas get harder to find and some tasks still require human judgment. In most of the 219 scenarios shown, Anthropic's capability index rose by more than 110 points by the end of 2028, roughly twice the pace of the previous two years. The result depends on how well the index captures abilities beyond coding and math.",
+          "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities?utm_source=tldrdev",
+          "reading_time_minutes": 7,
+          "source_domain": "anthropic.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-11:a19",
+          "order": 2,
+          "title": "WHY WE'RE DOUBLING DOWN ON ONE CODEBASE: ZALANDO'S MOBILE APPS ON REACT NATIVE",
+          "summary": "More than 90% of Zalando's roughly 100 screens per mobile platform now run on React Native, and over-the-air JavaScript updates reach devices on the latest version every one to two weeks. Migrating while continuing feature work required temporary bridges to native code. Profiling cut the product page's p90 meaningful render time by about 10% on iOS and 36% on Android.",
+          "url": "https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html?utm_source=tldrdev",
+          "reading_time_minutes": 18,
+          "source_domain": "engineering.zalando.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-11:a20",
+          "order": 3,
+          "title": "INSIDE RAZORPAY'S AD NETWORK: FROM OFFLINE CAMPAIGNS TO REAL-TIME AD SERVING",
+          "summary": "Razorpay replaced manual ad campaigns with a platform that uses anonymised payment signals to make real-time ad decisions without sharing the underlying data with publishers. Warmed caches, hashed audience checks, and a single Redis round trip for caps and budgets help it serve over 4,000 requests per second in under 50 ms.",
+          "url": "https://engineering.razorpay.com/inside-razorpays-ad-network-from-offline-campaigns-to-real-time-ad-serving-ad64dcb8599c?utm_source=tldrdev",
+          "reading_time_minutes": 15,
+          "source_domain": "engineering.razorpay.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-11:a21",
+          "order": 1,
+          "title": "TUTORIAL: CREATE A CLAUDE ROUTINE TO TRIAGE YOUR AI AGENT'S OVERNIGHT ERRORS",
+          "summary": "See how to set up a daily routine that reads your agent's traces through the Sentry MCP, flags tool failures and loops, and files Linear tickets. COPY THE PROMPT [21] from the Sentry recipe.",
+          "url": "https://sentry.io/cookbook/automate-ai-agent-triage-claude-routines/?utm_source=tldr&utm_medium=paid-community&utm_campaign=automateddebugging-fy27q4-cookbook&utm_content=newsletter-quick-links-claude-routines-trysentry",
+          "reading_time_minutes": null,
+          "source_domain": "sentry.io",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-11:a22",
+          "order": 2,
+          "title": "DOES YOUR NEXT.JS APP REALLY 'USE CACHE'?",
+          "summary": "Sentry found that Vercel's CDN could serve a cached Next.js page shell while the server still queried the database, and using 'use cache: remote' let instances share those request-time results.",
+          "url": "https://blog.sentry.io/nextjs-use-cache/?utm_source=tldrdev",
+          "reading_time_minutes": 5,
+          "source_domain": "blog.sentry.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-11:a23",
+          "order": 3,
+          "title": "CSS WRAPPED 2026",
+          "summary": "Chrome's annual roundup highlights 33 web platform features that shipped in 2026.",
+          "url": "https://developer.chrome.com/blog/css-wrapped-2026?utm_source=tldrdev",
+          "reading_time_minutes": 2,
+          "source_domain": "developer.chrome.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-11:a24",
+          "order": 4,
+          "title": "THE MEANING OF REPLACING SOFTWARE",
+          "summary": "Software can take over through adoption even when it makes some everyday tasks harder.",
+          "url": "https://etbe.coker.com.au/2026/12/09/meaning-replacing-software/?utm_source=tldrdev%5B25%5D%5B26",
+          "reading_time_minutes": 7,
+          "source_domain": "etbe.coker.com.au",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}

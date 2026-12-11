@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-devops:2026-12-11",
+  "sector": "TLDR DevOps",
+  "sector_slug": "tldr-devops",
+  "date": "2026-12-11",
+  "source_path": "TLDR DevOps/article_11-12-2026.md",
+  "source_content_hash": "sha256:7d59f7f2f991b9583de0b8d49db5446b6fe0876053e6c2c1592e66b6dfc1929d",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DEVOPS 2026-12-11",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-11:a04",
+          "order": 1,
+          "title": "WHAT DO CURSOR, OPENAI, ANTHROPIC, SPACEX, ENTIRE, AIRBNB, NVIDIA, UBER, AND META SI HAVE IN COMMON?",
+          "summary": "Buildkite, the CI orchestration platform for AI.\n\nWe provide programmable primitives you co-ordinate, running only what changes, across any cloud, any chip, your secrets, your infra. Control without compromise.\n\nBuild faster, more securely, more reliably, with the CI engineered for frontier scale, used by the teams setting the pace.",
+          "url": "https://buildkite.com/home/?utm_source=TLDR&utm_medium=newsletter&utm_campaign=2026-09-02_Primary_Buildkite&utm_content=header_what_cursor_openai&sp=rUOVskMSFkhCHt5MkLFodD0q",
+          "reading_time_minutes": null,
+          "source_domain": "buildkite.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-devops:2026-12-11:a05",
+          "order": 2,
+          "title": "",
+          "summary": "",
+          "url": "https://buildkite.com/pricing/?bk_pid=20260522-TLD-PRI-primary-trial&utm_source=tldr&utm_medium=newsletter&utm_campaign=tldr-2026-05-22&utm_content=primary-trial_cta_building_cta_kick_tires_cta_kick_tires&utm_id=20260522-TLD-PRI-primary-trial&sp=rUOVskMSFkhCHt5MkLFodD0q",
+          "reading_time_minutes": null,
+          "source_domain": "buildkite.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "news-trends",
+      "heading": "NEWS & TRENDS",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-11:a06",
+          "order": 1,
+          "title": "MAKING SITES USING CLOUDFLARE EASIER TO FIND",
+          "summary": "Cloudflare now shares page-level insights from its customers' sites to help AI systems discover content. A pilot on about 1 percent of its network helped OpenAI index hundreds of millions of new pages. The setting is on by default, and site owners can opt out.",
+          "url": "https://blog.cloudflare.com/ai-discovery/?utm_source=tldrdevops",
+          "reading_time_minutes": 8,
+          "source_domain": "blog.cloudflare.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-11:a07",
+          "order": 2,
+          "title": "SCALE CODING AGENTS WITH AMAZON ERGO ON NVIDIA VERA RUBIN AND NVIDIA BLACKWELL",
+          "summary": "NVIDIA reports initial benchmarks of Amazon's Ergo model reaching up to 89,500 tokens per second per GPU on Vera Rubin NVL72. It claims 6x the tokens per dollar of GB300 NVL72, and developers can serve Ergo with SGLang or vLLM.",
+          "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/?utm_source=tldrdevops",
+          "reading_time_minutes": 7,
+          "source_domain": "developer.nvidia.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-11:a08",
+          "order": 3,
+          "title": "WHAT WE LEARNED FROM SCALING GIT TO 40 MILLION REPOS IN 3 MONTHS",
+          "summary": "Cloudflare Artifacts handles more than 40 million repositories by assigning each repository its own Durable Object and embedded SQLite database. The architecture serializes writes and isolates repositories without keeping dedicated containers running. Cloudflare explains the operational demands of rapid repository creation, direct file APIs, and short-lived credentials scoped to individual repositories.",
+          "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/?utm_source=tldrdevops",
+          "reading_time_minutes": 10,
+          "source_domain": "blog.cloudflare.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-tutorials",
+      "heading": "OPINIONS & TUTORIALS",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-11:a09",
+          "order": 1,
+          "title": "SURVIVING THE RAMPOCALYPSE: SWAP, ZRAM AND ZSWAP ON LINUX",
+          "summary": "Swap gives Linux tools to manage memory optimally rather than acting as emergency storage. zram compresses pages in RAM for faster access than disk, while zswap acts as a compressed cache in front of a regular swap partition.",
+          "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/?utm_source=tldrdevops",
+          "reading_time_minutes": 9,
+          "source_domain": "blog.bosscher.ch",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-11:a10",
+          "order": 2,
+          "title": "HOW UBER VALIDATES FAILOVER RESILIENCE IN PRODUCTION",
+          "summary": "Uber's Muttloader tests failover readiness by redirecting live traffic onto fewer service instances. A feedback controller adjusts traffic toward a target CPU load while a health monitor watches for degradation and automatically aborts unsafe tests. The system validates individual services continuously without requiring a company-wide failover drill.",
+          "url": "https://www.uber.com/us/en/blog/validating-production-failovers/?utm_source=tldrdevops",
+          "reading_time_minutes": 12,
+          "source_domain": "uber.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-11:a11",
+          "order": 3,
+          "title": "IS YOUR LANGUAGE RUNTIME PART OF THE APP OR PART OF THE PLATFORM?",
+          "summary": "Packaging a language runtime inside every application image ties security patches to each service's rebuild pipeline. This article compares conventional images, separate runtime and application images using Kubernetes image volumes, and node-resident runtimes through containerd shims. Working examples explain the tradeoffs in patching, portability, governance, and node administration.",
+          "url": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/?utm_source=tldrdevops",
+          "reading_time_minutes": 6,
+          "source_domain": "cncf.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "resources-tools",
+      "heading": "RESOURCES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-11:a12",
+          "order": 1,
+          "title": "CITED DECISIONS FROM THE LIVE WEB IN UNDER ONE SECOND.",
+          "summary": "",
+          "url": "https://parallel.ai/tldrdev?utm_source=creator&utm_medium=newsletter-paid",
+          "reading_time_minutes": null,
+          "source_domain": "parallel.ai",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-devops:2026-12-11:a12-02",
+          "order": 2,
+          "title": "in production. Start with up to $80 in free credits.",
+          "summary": "",
+          "url": "https://parallel.ai/tldrdev?utm_source=creator&utm_medium=newsletter-paid",
+          "reading_time_minutes": null,
+          "source_domain": "parallel.ai",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-11:a13",
+          "order": 3,
+          "title": "EPHYRA",
+          "summary": "Ephyra is a property-based testing library designed for agentic workflows that uses code coverage to optimize test case generators. It has found over 70 bugs in SQLite, 20 in PostgreSQL, and 25 in Lean. The tool also identified issues in FoundationDB and TigerBeetle.",
+          "url": "https://github.com/datadog-labs/ephyra?utm_source=tldrdevops",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-11:a14",
+          "order": 4,
+          "title": "CLOUDFLARE SECURITY AUDIT SKILL",
+          "summary": "Cloudflare's updated security audit tool splits repositories into focused reviews, checks findings against source code, and investigates vulnerabilities that span multiple components. It supports full audits, incremental scans, and change reviews in CI. The tool works with coding agents including Claude Code, Codex, and OpenCode, using modern frontier models.",
+          "url": "https://github.com/cloudflare/security-audit-skill?utm_source=tldrdevops",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-11:a15",
+          "order": 1,
+          "title": "GITHUB AVAILABILITY REPORT: NOVEMBER 2026",
+          "summary": "GitHub details five service incidents alongside its migration to Azure, where 46 of 51 production MySQL primaries now run. The report covers expanding nine Kubernetes clusters, introducing priority-based load shedding, and bringing a second Azure region online. A database disaster-recovery exercise restored service in four minutes and 40 seconds with no data loss.",
+          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/?utm_source=tldrdevops",
+          "reading_time_minutes": 12,
+          "source_domain": "blog.github.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-11:a16",
+          "order": 2,
+          "title": "HIGHLIGHTS FROM AWS RE:INVENT 2026: RUNNING AI AGENTS IN PRODUCTION",
+          "summary": "Datadog recaps AWS re:Invent 2026 and announces Bits Autonomous Operations as generally available. Its Scout 1.0 model cut average investigation cost to one-tenth of a year earlier, and AI Guard can block unsafe agent actions at runtime.",
+          "url": "https://www.datadoghq.com/blog/aws-reinvent-2026-recap/?utm_source=tldrdevops",
+          "reading_time_minutes": 9,
+          "source_domain": "datadoghq.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-11:a17",
+          "order": 1,
+          "title": "DEPENDABOT STILL COSTS EACH DEVELOPER ABOUT 30 MINUTES A WEEK",
+          "summary": "That's Mend.io's estimate from customer interviews and internal surveys. Mend Renovate Enterprise, from the creators of Renovate, cuts",
+          "url": "https://www.mend.io/mend-renovate-roi/?utm_source=tldr&utm_medium=3rd-party&utm_campaign=2026q4-product-renovate-enterprise&utm_product=renovate&utm_origin=3rd&utm_from=tldr",
+          "reading_time_minutes": null,
+          "source_domain": "mend.io",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-devops:2026-12-11:a17-02",
+          "order": 2,
+          "title": "it to about five minutes. See what your team could save",
+          "summary": "",
+          "url": "https://www.mend.io/mend-renovate-roi/?utm_source=tldr&utm_medium=3rd-party&utm_campaign=2026q4-product-renovate-enterprise&utm_product=renovate&utm_origin=3rd&utm_from=tldr",
+          "reading_time_minutes": null,
+          "source_domain": "mend.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-11:a18",
+          "order": 3,
+          "title": "NEMESIIS - CRITICAL ASP.NET REMOTE CODE EXECUTION VULNERABILITY (CVE-2026-142748): EVERYTHING YOU NEED TO KNOW",
+          "summary": "Microsoft released security updates on December 8 for CVE-2026-142748, a critical remote code execution vulnerability in the ASP.NET runtime compilation pipeline.",
+          "url": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability?utm_source=tldrdevops",
+          "reading_time_minutes": 7,
+          "source_domain": "wiz.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-11:a19",
+          "order": 4,
+          "title": "GRAFANA 13.4 RELEASE: EASIER DASHBOARD EDITING, NEW WAYS TO WORK WITH GRAFANA ASSISTANT, AND MORE",
+          "summary": "Grafana 13.4 adds undo and redo icons to the dashboard toolbar, allowing users to revert up to 100 changes even after saving.",
+          "url": "https://grafana.com/blog/grafana-13-4-release-all-the-latest-features/?utm_source=tldrdevops%5B20%5D%5B21",
+          "reading_time_minutes": 6,
+          "source_domain": "grafana.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
