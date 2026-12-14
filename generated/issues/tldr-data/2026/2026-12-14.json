@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-data:2026-12-14",
+  "sector": "TLDR Data",
+  "sector_slug": "tldr-data",
+  "date": "2026-12-14",
+  "source_path": "TLDR Data/article_14-12-2026.md",
+  "source_content_hash": "sha256:bbace713f95fdcb08d75c503a6b3204aac87c41f6aa94827cd08617cb38ae666",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DATA 2026-12-14",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-14:a04",
+          "order": 1,
+          "title": "📊 AI AGENTS FAIL FAST WHEN YOUR DATA PLATFORM ISN'T BUILT FOR THEM",
+          "summary": "Autonomous agents stall on slow queries, brittle pipelines, and siloed permissions. Watch Google Cloud's BigQuery session and explore the Gemini agent rollout [5] to see how to run agents in place without moving your data:\n\n* Ground agents in SQL across vector embeddings, unstructured data, and knowledge graphs * Query Iceberg, BigQuery, Databricks, and Snowflake in place with built-in governance * Ground agents with Knowledge Catalog: ~4x accuracy and up to 75% fewer tokens * Build and trace custom agents with MCP, ADK, and DAK",
+          "url": "https://cloudonair.withgoogle.com/events/building-agent-ready-data-platform-bigquery?utm_source=tldr&utm_medium=email&utm_campaign=FY26-Q4-northam-NOR10000012-email-oi-na-named-tldr-newsletter-data-14dec2026&utm_content=tldr-data-14dec2026&utm_term=-",
+          "reading_time_minutes": null,
+          "source_domain": "cloudonair.withgoogle.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-data:2026-12-14:a04-02",
+          "order": 2,
+          "title": "➡️ Watch the BigQuery session on-demand",
+          "summary": "",
+          "url": "https://cloudonair.withgoogle.com/events/building-agent-ready-data-platform-bigquery?utm_source=tldr&utm_medium=email&utm_campaign=FY26-Q4-northam-NOR10000012-email-oi-na-named-tldr-newsletter-data-14dec2026&utm_content=tldr-data-14dec2026&utm_term=-",
+          "reading_time_minutes": null,
+          "source_domain": "cloudonair.withgoogle.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-14:a05",
+          "order": 3,
+          "title": "➡️ Read the Gemini agent launch blog",
+          "summary": "",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent?e=48754805&utm_source=tldr&utm_medium=email&utm_campaign=FY26-Q4-northam-NOR10000012-email-oi-na-named-tldr-newsletter-data-14dec2026&utm_content=tldr-data-14dec2026&utm_term=-",
+          "reading_time_minutes": null,
+          "source_domain": "cloud.google.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "deep-dives",
+      "heading": "DEEP DIVES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-14:a06",
+          "order": 1,
+          "title": "BUILDING AN INTERNAL DATA SCIENCE AGENT AT PINTEREST",
+          "summary": "Pinterest built a data science agent that gathers business context before querying, then makes each SQL and Python step visible for review. It enforces partition filters and result limits, and requires a different strategy after a failed query instead of blind retries. Pinterest reports 88% first-pass accuracy on end-to-end data tasks.",
+          "url": "https://links.tldrnewsletter.com/QfDnZb",
+          "reading_time_minutes": 9,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-14:a07",
+          "order": 2,
+          "title": "DUCKDB SCALES VS. ATHENA V3 ON 316 GB OF TPC-DS PARQUET, TESTED",
+          "summary": "In an AWS Athena test, the DuckDB Scales preview ran an aggregation over 316 GB of Parquet data in 14.6 seconds on average, compared with 19.2 seconds for Athena v3. DuckDB used up to 16 DPUs on the large query, indicating it ran across multiple workers, while both engines finished the 250,000-row test in about a second.",
+          "url": "https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/?utm_source=tldrdata",
+          "reading_time_minutes": 18,
+          "source_domain": "towardsdatascience.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-14:a08",
+          "order": 3,
+          "title": "INFERENCE IN NETFLIX'S MODEL SERVING: FROM CLASSICAL ML TO LLMS",
+          "summary": "Netflix ran model inference inside the same JVM as its serving workflow, and has moved it to a unified service built on Triton and the Open Inference Protocol. On one recommendation workload, the old in-process setup handled only 89 of the 120 incoming requests per second. Network overhead accounted for just 2 ms of the 681 ms median latency.",
+          "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?utm_source=tldrdata",
+          "reading_time_minutes": 16,
+          "source_domain": "netflixtechblog.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-14:a09",
+          "order": 4,
+          "title": "ACCURATE, TRUSTWORTHY AGENTS VIA OKF CONCEPTS AND APACHE OSSIE MODELS",
+          "summary": "Google's Open Knowledge Format (OKF), an open specification for representing business knowledge and metadata in structured Markdown files, can complement Apache Ossie (formerly OSI). While Ossie defines how metrics are calculated, OKF captures the surrounding business context, approved dimensions, and usage constraints. Together, they help AI agents understand not only how to compute business metrics, but also when and how to use them appropriately.",
+          "url": "https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/?utm_source=tldrdata",
+          "reading_time_minutes": 4,
+          "source_domain": "cloud.google.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-advice",
+      "heading": "OPINIONS & ADVICE",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-14:a10",
+          "order": 1,
+          "title": "WHAT HAPPENS TO DATA ANALYTICS AFTER AGI?",
+          "summary": "AI agents could move from running analyses to testing hypotheses, making decisions, and eventually choosing which questions to investigate. Humans would set goals and resolve trade-offs, with shared data definitions, evals, and oversight keeping the work reliable.",
+          "url": "https://fsdatalab.github.io/blog/analytics-after-agi/?utm_source=tldrdata",
+          "reading_time_minutes": 13,
+          "source_domain": "fsdatalab.github.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-14:a11",
+          "order": 2,
+          "title": "WHEN DISASTER RECOVERY MEETS EVENT STREAMING: LESSONS LEARNED FROM OUR FIRST KAFKA BUSINESS CONTINUITY EXERCISE 🤯",
+          "summary": "Michelin's first Kafka disaster recovery exercise exposed a subtle consistency problem: restoring the event log, consumer offsets, and downstream application state does not necessarily restore them to the same logical point in time. Replaying previously processed events can therefore corrupt otherwise healthy downstream systems. A more meaningful recovery test involves reconciling consumer offsets with persisted business state, verifying that replay neither silently skips events nor duplicates business transactions.",
+          "url": "https://blogit.michelin.io/simulating-an-kafka-cloud-drp?utm_source=tldrdata",
+          "reading_time_minutes": 8,
+          "source_domain": "blogit.michelin.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-14:a12",
+          "order": 1,
+          "title": "SCRAPING AMAZON AND GOOGLE: RAW HTML OR READY-TO-USE DATA? SEE WHICH APPROACH WORKS BEST.",
+          "summary": "Parsing raw HTML gives full control, but scrapers break whenever a",
+          "url": "https://www.scraperapi.com/webinars/raw-html-vs-structured-data/?utm_source=tldr&utm_medium=referral&utm_campaign=webinar-q4-2026&utm_content=edition-02-send-02",
+          "reading_time_minutes": null,
+          "source_domain": "scraperapi.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-data:2026-12-14:a13",
+          "order": 2,
+          "title": "page layout changes. ScraperAPI's structured data endpoints",
+          "summary": "return ready made data as JSON. In this free webinar on Dec 15, see both approaches run on Amazon and Google search results and compare output, effort and upkeep. Register here [12].",
+          "url": "https://www.scraperapi.com/solutions/structured-data/?utm_source=tldr&utm_medium=referral&utm_campaign=webinar-q4-2026&utm_content=edition-02-send-02",
+          "reading_time_minutes": null,
+          "source_domain": "scraperapi.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-14:a14",
+          "order": 3,
+          "title": "ONTOLOGY ANYTHING",
+          "summary": "Ontology Anything is an open-source Rust tool that turns documents, images, audio, and video into a knowledge graph, linking each extracted fact to its source. It parses structured data without AI and checks model-generated claims against the original material, though it missed many relationships in custom-schema tests.",
+          "url": "https://github.com/gogoymh/ontology-anything?utm_source=tldrdata",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-14:a15",
+          "order": 4,
+          "title": "INTRODUCING FOCUS 1.5: AI MODEL BILLING, REQUESTER ATTRIBUTION, AND A PRICE CATALOG PREVIEW",
+          "summary": "FOCUS (FinOps Open Cost and Usage Specification) is an open standard that normalizes billing and usage data across cloud, SaaS, and AI providers. Version 1.5 introduces granular AI model billing, requester attribution, improved shared infrastructure cost allocation, and a preview of a standardized price catalog, simplifying cross-provider cost analysis, forecasting, and invoice reconciliation.",
+          "url": "https://www.finops.org/insights/introducing-focus-1-5?utm_source=tldrdata",
+          "reading_time_minutes": 6,
+          "source_domain": "finops.org",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-14:a16",
+          "order": 5,
+          "title": "A SMALLER AND SAFER TRANSACTION BUFFER FOR THE ORACLE CONNECTOR HAS ARRIVED!",
+          "summary": "Memory optimizations in CDC pipelines can also be an opportunity to simplify logic and improve correctness. Debezium 3.8 redesigns the Oracle LogMiner transaction buffer to use much less heap while keeping throughput roughly intact. More importantly, delaying parsing until commit fixes several correctness problems, including rolled-back rows and duplicate or missed emissions around log switches and LOB handling.",
+          "url": "https://debezium.io/blog/2026/12/09/oracle-transaction-buffer?utm_source=tldrdata",
+          "reading_time_minutes": 17,
+          "source_domain": "debezium.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-14:a17",
+          "order": 1,
+          "title": "INTRODUCING SPREADSHEETBENCH 2 VERIFIED",
+          "summary": "SpreadsheetBench 2 Verified tests AI agents on 247 financial spreadsheet tasks, with clearer instructions, consistent formula recalculation, and fewer clues that give away answers. Fable 5.2 led with a 70% pass rate.",
+          "url": "https://spreadsheetbench.github.io/blog/spreadsheetbench-2-verified/?utm_source=tldrdata",
+          "reading_time_minutes": 12,
+          "source_domain": "spreadsheetbench.github.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-14:a18",
+          "order": 2,
+          "title": "HAVE YOUR CAKE AND FETCH IT TOO: MAKING READS 43% CHEAPER IN WARPSTREAM",
+          "summary": "WarpStream made Kafka reads much cheaper by storing record batches in a format it can serve directly, removing most decode and re-encode work from the fetch path. That core change delivered the biggest CPU savings, and follow-on cache and networking improvements pushed gains further without hurting latency. The key engineering lesson is to attack hot-path format conversions before chasing smaller downstream optimizations.",
+          "url": "https://www.warpstream.com/blog/have-your-cake-and-fetch-it-too?utm_source=tldrdata",
+          "reading_time_minutes": 17,
+          "source_domain": "warpstream.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-14:a19",
+          "order": 3,
+          "title": "HOW TO ENABLE ENTRA-ONLY AUTHENTICATION ON AZURE SQL WITHOUT LOCKING ANYONE OUT",
+          "summary": "Switching Azure SQL Database to Entra-only authentication is less about flipping a security setting than planning a safe cutover, because SQL logins disappear for the whole logical server at once. The key operational pattern is to establish an Entra admin group, break-glass access, and managed identities before migration. Expect identity changes to propagate slowly, so rollout timing and recovery paths matter.",
+          "url": "https://www.red-gate.com/simple-talk/databases/azure-sql-entra-only-authentication-defender?utm_source=tldrdata",
+          "reading_time_minutes": 19,
+          "source_domain": "red-gate.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-14:a20",
+          "order": 1,
+          "title": "HANDS-ON WITH FLINK: OPTIMIZING LOOKUP JOINS WITH REDIS",
+          "summary": "Using Redis as a shared reference store lets Flink serve lookup joins without repeatedly hitting PostgreSQL, while a separate CDC pipeline keeps the cache nearly current.",
+          "url": "https://links.tldrnewsletter.com/3vqAY1",
+          "reading_time_minutes": 6,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-14:a21",
+          "order": 2,
+          "title": "NEURIPS 2026 KEYNOTE - EVALS: THE REST OF THE ICEBERG AND HORIZONS TO EXPLORE",
+          "summary": "A single eval score hides grader errors, infra noise, and unreliability.",
+          "url": "https://eugeneyan.com/speaking/neurips-2026?utm_source=tldrdata",
+          "reading_time_minutes": 18,
+          "source_domain": "eugeneyan.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}

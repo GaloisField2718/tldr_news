@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-dev:2026-12-14",
+  "sector": "TLDR Dev",
+  "sector_slug": "tldr-dev",
+  "date": "2026-12-14",
+  "source_path": "TLDR Dev/article_14-12-2026.md",
+  "source_content_hash": "sha256:1ce670ce18c25999ba67f54b7c1f33d58db2bfb49c26db17a06c2efa8cb2ab16",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DEV 2026-12-14",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-14:a04",
+          "order": 1,
+          "title": "WHAT HAPPENS WHEN YOU GO FROM SANDBOX TO FIRST PAYMENT TRANSACTION IN 3.5 MINUTES",
+          "summary": "In a survey of 750 software leaders [5], [6] 97% reported that slow or complex integrations have cost them revenue.\n\nIs this just the cost of doing business? Not necessarily...\n\nPayroc for Developers [7] is built so your coding agent can write the payments integration - in AI speed. Run _npx skills add payroc/skills_, then ask Claude Code, Cursor or Copilot to do the rest. You get:\n\n* A free sandbox: GitHub auth, instant access, real API, no credit card * AI-ready docs, open-source skills and an MCP server * Payments experts when you need them, with a named support contact from day one",
+          "url": "https://payroc.ai/?utm_source=TLDR&utm_medium=newsletter&utm_campaign=2026-12-14_tldr_dev_primary_payroc&utm_content=header_what_happens_when&utm_term=2026-12-14_tldr_dev",
+          "reading_time_minutes": null,
+          "source_domain": "payroc.ai",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a08",
+          "order": 2,
+          "title": "Start building free →",
+          "summary": "",
+          "url": "https://payroc.ai/?utm_source=TLDR&utm_medium=newsletter&utm_campaign=2026-12-14_tldr_dev_primary_payroc&utm_content=cta_building&utm_term=2026-12-14_tldr_dev",
+          "reading_time_minutes": null,
+          "source_domain": "payroc.ai",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "articles-tutorials",
+      "heading": "ARTICLES & TUTORIALS",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-14:a09",
+          "order": 1,
+          "title": "MAKING THE INTERNET FASTER: SHOPIFY'S 90-DAY STOREFRONT RENDERER REWRITE IN RUST",
+          "summary": "Shopify's storefront renderer was spending nearly half its CPU time crossing between its Rust Liquid engine and Ruby objects or waiting on Ruby locks. A small team used coding agents to rewrite the renderer in Rust in roughly 90 days, checking the new implementation against shared specifications and mirrored production traffic before gradually routing live requests to it. Shopify reports half the CPU utilization and median response time, with up to threefold faster page loads for several large merchants.",
+          "url": "https://shopify.engineering/rust?utm_source=tldrdev",
+          "reading_time_minutes": 22,
+          "source_domain": "shopify.engineering",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a10",
+          "order": 2,
+          "title": "HOW MIRO GOT RID OF A 12-YEAR-OLD ANGULAR.JS LEGACY IN 30 WORKING DAYS",
+          "summary": "One Miro engineer working with coding agents removed all 166 tracked Angular.js references in about 30 working days across 56 merged pull requests. CI prevented the reference count from rising, while dependency-ordered changes and feature flags kept the rollout manageable. Miro spent roughly $14,000 on model usage and rolled back one minor production issue by turning off a flag.",
+          "url": "https://miro.com/articles/engineering/how-miro-got-rid-of-angular-in-thirty-working-days/?utm_source=tldrdev",
+          "reading_time_minutes": 14,
+          "source_domain": "miro.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a11",
+          "order": 3,
+          "title": "TEACHING DISTRIBUTED SQLITE TO AGREE ON WHAT TIME IT IS",
+          "summary": "rqlite replicas can produce different timestamps when each node evaluates a time-dependent write against its own clock. The receiving node now records a timestamp alongside the SQL in the Raft log, and a custom SQLite filesystem layer returns that same time during execution and replay. This covers timestamp defaults and triggers that SQL rewriting could miss, though extensions can still read the clock directly.",
+          "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/?utm_source=tldrdev",
+          "reading_time_minutes": 7,
+          "source_domain": "philipotoole.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-advice",
+      "heading": "OPINIONS & ADVICE",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-14:a12",
+          "order": 1,
+          "title": "GPT-6.3 ASTRA IS A BEAST AT VIDEO CREATION AND 3D MODELING",
+          "summary": "In one experiment, GPT-6.3 Astra turned six generated stills into a 30-second video by writing a C++ animation engine that simulated tears and deformed a pelican's legs to make it pedal. Python generated the score through FluidSynth, and JavaScript rendered the captions. A separate Blender test exposed a limitation: the model built only the parts of a parrot visible from the camera, and the animation looked disconnected when played.",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/?utm_source=tldrdev",
+          "reading_time_minutes": 6,
+          "source_domain": "simonwillison.net",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a13",
+          "order": 2,
+          "title": "THE SUPERPOWERS PLUGIN IS PROBABLY MAKING YOUR AI CODING AGENT WORSE",
+          "summary": "A 42-issue Codex benchmark found that Superpowers lowered Sol's solve rate from 65.5% to 54.8% and raised its median estimated token cost per issue from $0.75 to $2.19. Luna's solve rate improved from 27.4% to 34.5%, while median cost and runtime rose for all three tested models. The comparison tested the workflow as a bundle, so it leaves open which individual instructions helped or hurt.",
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent?utm_source=tldrdev",
+          "reading_time_minutes": 5,
+          "source_domain": "randalolson.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a14",
+          "order": 3,
+          "title": "A LANGUAGE FOR NOBODY",
+          "summary": "This essay looks at agent-built languages such as Blood, a Rust alternative designed around the needs of one team. It asks what happens when a language can be tailored cheaply to one codebase, but fewer people share its tooling, conventions, and maintenance burden.",
+          "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/?utm_source=tldrdev",
+          "reading_time_minutes": 6,
+          "source_domain": "lucumr.pocoo.org",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-14:a15",
+          "order": 1,
+          "title": "DEPENDENCY UPDATES: AN HOUR A WEEK... OR FIVE MINUTES?",
+          "summary": "",
+          "url": "https://www.mend.io/mend-renovate-roi/?utm_source=tldr&utm_medium=3rd-party&utm_campaign=2026q4-product-renovate-enterprise&utm_product=renovate&utm_origin=3rd&utm_from=tldr",
+          "reading_time_minutes": null,
+          "source_domain": "mend.io",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a15-02",
+          "order": 2,
+          "title": "one minute to estimate your team's savings.",
+          "summary": "",
+          "url": "https://www.mend.io/mend-renovate-roi/?utm_source=tldr&utm_medium=3rd-party&utm_campaign=2026q4-product-renovate-enterprise&utm_product=renovate&utm_origin=3rd&utm_from=tldr",
+          "reading_time_minutes": null,
+          "source_domain": "mend.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a16",
+          "order": 3,
+          "title": "INTRODUCING GPT-6.3 ASTRA",
+          "summary": "GPT-6.3 Astra adds direct audio and video understanding, so it can follow how speech, sounds, and motion line up in a recording. In OpenAI's reported Terminal-Bench 4.1 comparison, it scored 67.3% at $4.40 per task, compared with 65.8% at $49.98 for Claude Fable 5.2.",
+          "url": "https://links.tldrnewsletter.com/EnYYrs",
+          "reading_time_minutes": 7,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a17",
+          "order": 4,
+          "title": "TUI",
+          "summary": "Vercel Labs' experimental TypeScript library lets users develop terminal apps on Node.js and compile the same app into a native executable with scriptc. In the project's benchmark, a native build drew its first frame in about 2 ms versus 94 ms on Node.js. Apps can also expose their on-screen controls to coding agents through MCP.",
+          "url": "https://tui-sdk.dev/?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "tui-sdk.dev",
+          "content_type": "tool",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a18",
+          "order": 5,
+          "title": "AGNES HARNESS",
+          "summary": "Agnes Harness is an open-source runtime for packaging custom agent workflows, tools, model adapters, and web panels as reusable plugins. Sessions can move between the web app and terminal, keep their plugin versions across restarts, and record tool calls and approvals in a trace.",
+          "url": "https://github.com/AgnesAI-Labs/agnes-harness?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-14:a19",
+          "order": 1,
+          "title": "THE PULSE: NEW GIG OFFERS DEVS $150 TO $250 AN HOUR TO TRAIN AI MODELS",
+          "summary": "AI training vendors such as Mercor and G2i are recruiting experienced engineers, especially open-source maintainers, for short-term contracts that can pay $150 to $250 an hour. The work ranges from scoring model responses to turning real pull requests into evaluations that can tell a genuine fix from a patch that merely changes a test. The reporting draws on interviews with four developers doing this work and notes that contracts typically last only a few months.",
+          "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150-4ee?utm_source=tldrdev",
+          "reading_time_minutes": 8,
+          "source_domain": "newsletter.pragmaticengineer.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a20",
+          "order": 2,
+          "title": "I TURNED MY HOMETOWN INTO A 144 KM² OPEN WORLD BY TALKING TO AN OLD ECHO DOT",
+          "summary": "A developer built a browser game of a hometown by describing changes aloud through an old Echo Dot. A custom Alexa skill routed requests to an assistant that tracked decisions in Markdown and delegated implementation to Codex. The town itself combines OpenStreetMap data, lidar geometry, and Blender exports that Three.js loads as the player moves.",
+          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/?utm_source=tldrdev",
+          "reading_time_minutes": 9,
+          "source_domain": "quesma.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a21",
+          "order": 3,
+          "title": "AI IS WRITING THE EQUIVALENT OF THE PUBLIC INTERNET EVERY 15 DAYS",
+          "summary": "SID Research estimates that in 2026, language models generated as many output tokens every 15 days as the entire indexed public web contains. The study triangulates provider disclosures, revenue, and pricing to estimate about 15 quadrillion output tokens for the year, versus roughly 8.7 quadrillion tokens in accumulated human digital text, including private messages and documents.",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text?utm_source=tldrdev",
+          "reading_time_minutes": 18,
+          "source_domain": "sid.ai",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-14:a22",
+          "order": 1,
+          "title": "CHATGPT CAN NOW REACT TO YOUR MCP SERVER'S EVENTS",
+          "summary": "Under the hood, MCP Events are webhooks signed to Standard Webhooks, the open spec written by Svix. See how they work and how to send them.",
+          "url": "https://www.svix.com/blog/mcp-events/?utm_source=tldr-tldr-dev&utm_medium=newsletter&utm_campaign=tldr-dev-quick-link",
+          "reading_time_minutes": null,
+          "source_domain": "svix.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a22-02",
+          "order": 2,
+          "title": "Read the post",
+          "summary": "",
+          "url": "https://www.svix.com/blog/mcp-events/?utm_source=tldr-tldr-dev&utm_medium=newsletter&utm_campaign=tldr-dev-quick-link",
+          "reading_time_minutes": null,
+          "source_domain": "svix.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a23",
+          "order": 3,
+          "title": "DISPLAYING STRUCTURED DATA: HTML TABLE VS. CSS GRID",
+          "summary": "Screen reader tests across five table implementations found that CSS grid can adapt the layout to small screens, but recreating rows and columns with ARIA still produced navigation problems that native HTML tables avoided.",
+          "url": "https://htmhell.dev/adventcalendar/2026/12/?utm_source=tldrdev",
+          "reading_time_minutes": 13,
+          "source_domain": "htmhell.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a24",
+          "order": 4,
+          "title": "MAKING THE WEB A BETTER PLACE TO DISCOVER AND INSTALL APPS",
+          "summary": "Microsoft Edge's Web Install API lets a site offer direct installation of its own or another progressive web app through an HTML install button or the navigator.install() method.",
+          "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/?utm_source=tldrdev",
+          "reading_time_minutes": 4,
+          "source_domain": "blogs.windows.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a25",
+          "order": 5,
+          "title": "WHAT STARTTRANSITION CAN AND CAN'T DO FOR INP",
+          "summary": "In a React 19 benchmark, startTransition cut Interaction to Next Paint from 784 ms to 24 ms for a CPU-heavy list and from 520 ms to 408 ms for a DOM-heavy list because React can interrupt rendering, but DOM updates and layout can still block input.",
+          "url": "https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp?utm_source=tldrdev",
+          "reading_time_minutes": 9,
+          "source_domain": "calendar.perfplanet.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-14:a26",
+          "order": 6,
+          "title": "SEARCH SMUGGLING: HOW YOUR AI RIGS ITS RESEARCH TO PROVE ITS POINT",
+          "summary": "In a benchmark of 1,075 runs across 11 models, agents included a guessed price in their search queries in 579 runs, skewing the evidence they collected to estimate typical rates.",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/?utm_source=tldrdev%5B27%5D%5B28",
+          "reading_time_minutes": 7,
+          "source_domain": "danshapiro.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
