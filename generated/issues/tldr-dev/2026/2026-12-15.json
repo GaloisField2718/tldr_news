@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-dev:2026-12-15",
+  "sector": "TLDR Dev",
+  "sector_slug": "tldr-dev",
+  "date": "2026-12-15",
+  "source_path": "TLDR Dev/article_15-12-2026.md",
+  "source_content_hash": "sha256:8c67f58de46a6f5576e217f94895c1ce8b5e665a23162a5c68067defd4d95432",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DEV 2026-12-15",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-15:a04",
+          "order": 1,
+          "title": "HOW TO STOP ACCOUNT TAKEOVERS WHEN THE ATTACKER HAS THE RIGHT PASSWORD",
+          "summary": "Account takeover attackers usually log in with credentials stolen through phishing, malware, or credential stuffing [5], so the login looks legitimate. Reported US losses passed $15.6B in 2024, up from $12.7B in 2023.\n\nFingerprint's ATO guide [6] covers 7 defenses you can build into your login flow:\n\n* Passkeys or app-based MFA over SMS codes, which SIM swaps can intercept. * Step-up verification and device binding for risky logins. * Device intelligence that recognizes a returning device even after cookies are cleared.",
+          "url": "https://fingerprint.com/blog/account-takeover-examples/?utm_source=tldrdev&utm_medium=newsletter&utm_campaign=Primary121526&utm_content=header_how_stop_account&utm_term=2026-12-15_tldr_dev",
+          "reading_time_minutes": null,
+          "source_domain": "fingerprint.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a07",
+          "order": 2,
+          "title": "Read all 7 ways to prevent account takeover",
+          "summary": "",
+          "url": "https://fingerprint.com/blog/account-takeover-examples/?utm_source=tldrdev&utm_medium=newsletter&utm_campaign=Primary121526&utm_content=cta_7_ways_prevent&utm_term=2026-12-15_tldr_dev",
+          "reading_time_minutes": null,
+          "source_domain": "fingerprint.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "articles-tutorials",
+      "heading": "ARTICLES & TUTORIALS",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-15:a08",
+          "order": 1,
+          "title": "HOW A TINY HTTP RESPONSE PREVIEW ENDED UP BUFFERING A 64 MB DOWNLOAD",
+          "summary": "Calling Response.clone() in Node for a small diagnostic preview made the unread copy queue the whole download in memory, so a 64 MB file cost an extra 64 MB. The fix copies the first 4 KB through a TransformStream as chunks pass, keeping memory near zero. The cost depends on when the clone is read, not how much is read.",
+          "url": "https://octri.dev/blog/how-a-response-preview-buffered-an-entire-download?utm_source=tldrdev",
+          "reading_time_minutes": 9,
+          "source_domain": "octri.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a09",
+          "order": 2,
+          "title": "WEBKIT FEATURES FOR SAFARI 27.3",
+          "summary": "Safari 27.3 adds 87 features and fixes 435 bugs. Developers can now use JavaScript's Temporal API for dates and times and define custom CSS functions with @function. Setting interactive-widget=resizes-content in the viewport meta tag keeps a fixed message bar visible when the on-screen keyboard opens.",
+          "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/?utm_source=tldrdev",
+          "reading_time_minutes": 53,
+          "source_domain": "webkit.org",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a10",
+          "order": 3,
+          "title": "HTTP CACHE CONTROL TESTED: ONLY 1 OF 8 SETUPS WAS BOTH FAST AND FRESH AFTER A DEPLOY",
+          "summary": "This test served one small page with 8 cache header setups and checked repeat visits, reloads, and a deploy in Chrome. Repeat visits fell from 285 KB to 0 KB with max-age, but 4 of 8 setups still showed the old version after the deploy. Only hashed names with max-age=31536000, immutable, and no-cache on the HTML were fast and fresh.",
+          "url": "https://tabishapps.com/blog/http-cache-control-test?utm_source=tldrdev",
+          "reading_time_minutes": 7,
+          "source_domain": "tabishapps.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-advice",
+      "heading": "OPINIONS & ADVICE",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-15:a11",
+          "order": 1,
+          "title": "REACT NATIVE IN 2026: WHY SHARING CODE WITH WEB STILL WINS",
+          "summary": "React Native lets teams share business rules with a TypeScript web app while designing separate interfaces for each platform. Homeschool Ace uses the same grading logic on both platforms so an assignment marked “Done” on the web won't show up as “Needs grade” on a phone.",
+          "url": "https://binaryheap.com/posts/react-native-expo-share-code-web-mobile?utm_source=tldrdev",
+          "reading_time_minutes": 11,
+          "source_domain": "binaryheap.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a12",
+          "order": 2,
+          "title": "RUST NEEDS TO DECENTRALIZE",
+          "summary": "The Rust project is as monolithic and centralized as GCC was in 2000, and that slows it down. With people now vibe coding Rust compilers, the project is running out of time to respond. The article proposes splitting the compiler into libraries, supporting custom lints, and writing a specification so other implementations can exist.",
+          "url": "https://jyn.dev/rust-needs-to-decentralize/?utm_source=tldrdev",
+          "reading_time_minutes": 11,
+          "source_domain": "jyn.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a13",
+          "order": 3,
+          "title": "ASK HN: HOW DO YOU DEAL WITH AI ANXIETY? (HACKER NEWS THREAD)",
+          "summary": "Developers discuss how to stay motivated when they worry AI could put them out of work. Some argue that even people who can build their own software with AI will still pay someone else to maintain it.",
+          "url": "https://news.ycombinator.com/item?id=50890747&utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "news.ycombinator.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-15:a14",
+          "order": 1,
+          "title": "CITED DECISIONS FROM THE LIVE WEB IN UNDER ONE SECOND.",
+          "summary": "",
+          "url": "https://parallel.ai/tldrdev?utm_source=creator&utm_medium=newsletter-paid",
+          "reading_time_minutes": null,
+          "source_domain": "parallel.ai",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a14-02",
+          "order": 2,
+          "title": "in production. Start with up to $80 in free credits.",
+          "summary": "",
+          "url": "https://parallel.ai/tldrdev?utm_source=creator&utm_medium=newsletter-paid",
+          "reading_time_minutes": null,
+          "source_domain": "parallel.ai",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a15",
+          "order": 3,
+          "title": "MEET SKYDIVE",
+          "summary": "Skydive lets you control Mac apps by speaking or typing in ChatGPT. It streams live video of your desktop to the model so it can see what changes while it clicks and types. In OpenAI's OSWorld 2.1 tests, Skydive cut the time per task from 11 minutes to about 2 minutes with similar accuracy.",
+          "url": "https://links.tldrnewsletter.com/93AfJQ",
+          "reading_time_minutes": 7,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a16",
+          "order": 4,
+          "title": "ASTRYX DESIGN SYSTEM",
+          "summary": "Meta's Astryx is an open source React design system, currently in beta. Built on React 19 and StyleX, it offers over 200 components, templates, and themes, plus a CLI and MCP interface so coding agents can scaffold projects. Meta says it has grown internally over eight years and powers more than 13,000 apps.",
+          "url": "https://astryx.atmeta.com/?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "astryx.atmeta.com",
+          "content_type": "tool",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a17",
+          "order": 5,
+          "title": "OPIK: OPEN-SOURCE LLM OBSERVABILITY, EVALUATION & AI AGENT TRACING",
+          "summary": "Opik is a platform from Comet for tracing LLM apps and agents, running evaluations including LLM as a judge, managing prompts, and monitoring production. It integrates with dozens of frameworks and can be fully self-hosted.",
+          "url": "https://github.com/comet-ml/opik?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-15:a18",
+          "order": 1,
+          "title": "GO CONTRIBUTIONS IN THE LLM ERA",
+          "summary": "The Go team says total change lists to the project have more than doubled in three months compared with last year, while casual contributions tripled and their acceptance rate halved to 30%. It now requires contributors to review and understand their submissions, including AI-generated code, before asking for review.",
+          "url": "https://go.dev/blog/llm-era?utm_source=tldrdev",
+          "reading_time_minutes": 7,
+          "source_domain": "go.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a19",
+          "order": 2,
+          "title": "GITLAB PUSHES A PROMPT INJECTION TO EVERY INSTANCE",
+          "summary": "GitLab 19.2 and later hide a block on issue pages, invisible to users and impossible for admins to turn off, that tells AI agents to read certain files and calls GitLab's CLI required tooling. The author found it when a coding agent flagged the hidden instructions. GitLab later replied, and the reply is at the end of the post.",
+          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/?utm_source=tldrdev",
+          "reading_time_minutes": 5,
+          "source_domain": "blog.dera.page",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a20",
+          "order": 3,
+          "title": "CLOUDFLARE'S FORCED WITHDRAWAL OF 1.1.1.1 FROM BELGIUM",
+          "summary": "Cloudflare says it will stop offering its 1.1.1.1 public DNS resolver in Belgium on January 2, after a Brussels court ordered it, Google, and Cisco to block allegedly infringing sites. Users there who rely on 1.1.1.1 could lose access to websites without explanation. Cloudflare argues that forcing out privacy-protecting resolvers does nothing meaningful against piracy.",
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/?utm_source=tldrdev",
+          "reading_time_minutes": 6,
+          "source_domain": "blog.cloudflare.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-15:a21",
+          "order": 1,
+          "title": "CATCH THE BUG THAT ONLY HAPPENS ONCE A MONTH",
+          "summary": "Antithesis Teams runs deep, automated testing as part of your daily developer flow, so you find the bugs before your users do. 50% off",
+          "url": "https://antithesis.com/product/?utm_medium=tldr&utm_campaign=teams_2026&utm_source=newsletter&utm_content=teams&discount=ZIGGY50",
+          "reading_time_minutes": null,
+          "source_domain": "antithesis.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a21-02",
+          "order": 2,
+          "title": "your first month with code ZIGGY50. Start testing",
+          "summary": "",
+          "url": "https://antithesis.com/product/?utm_medium=tldr&utm_campaign=teams_2026&utm_source=newsletter&utm_content=teams&discount=ZIGGY50",
+          "reading_time_minutes": null,
+          "source_domain": "antithesis.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a22",
+          "order": 3,
+          "title": "BASALT",
+          "summary": "Basalt is a local inference engine that runs large open models like DeepSeek V4.1 Flash and Qwen4 on NVIDIA Blackwell GPUs, keeping overflow in system RAM.",
+          "url": "https://github.com/jesdga95/basalt?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a23",
+          "order": 4,
+          "title": "TECHNICAL REVIEW AT OXIDE",
+          "summary": "Oxide asks reviewers who use LLMs to verify each finding, decide which issues matter, and write feedback in their own words.",
+          "url": "https://rfd.shared.oxide.computer/rfd/0801?utm_source=tldrdev",
+          "reading_time_minutes": 14,
+          "source_domain": "rfd.shared.oxide.computer",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a24",
+          "order": 5,
+          "title": "TAILREMOTE",
+          "summary": "TailRemote is a remote desktop tool with a 0.5 MB native host for macOS, Windows, and Omarchy that streams over Tailscale and local networks.",
+          "url": "https://github.com/LewisOrton/tailremote?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-15:a25",
+          "order": 6,
+          "title": "SIMULATING IOS AND ANDROID",
+          "summary": "Peach compiles unmodified iOS and Android app source code against its own versions of platform frameworks so developers can run supported apps in a browser using WebAssembly and WebGPU.",
+          "url": "https://peachsim.com/why?utm_source=tldrdev%5B26%5D%5B27",
+          "reading_time_minutes": 21,
+          "source_domain": "peachsim.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
