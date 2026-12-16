@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-infosec:2026-12-16",
+  "sector": "TLDR InfoSec",
+  "sector_slug": "tldr-infosec",
+  "date": "2026-12-16",
+  "source_path": "TLDR InfoSec/article_16-12-2026.md",
+  "source_content_hash": "sha256:e4127188eb5365007020cd9472c205ac67ed7ac36e3dc1d9cd67e804a30ad041",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR INFORMATION SECURITY 2026-12-16",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-16:a04",
+          "order": 1,
+          "title": "TOLD TO GO POST-QUANTUM AND NOT SURE WHERE TO START? READ THIS",
+          "summary": "The NSA now advises an immediate transition to post-quantum cryptography. If you're wondering where to begin, Cisco's Post-Quantum Cryptography For Dummies [4] (PDF, no form) is written for security leaders and network and security architects. Inside:\n\n* Why Harvest Now, Decrypt Later raises the stakes * Why the key exchange behind IPsec, TLS 1.3, MACsec, and SSH is vulnerable * Cisco's PQC roadmap for planning your transition * 10 important PQC mandates from around the world\n\nShort on time? Cisco's one-page tip sheet [5] runs from cryptographic inventory to transition strategy.\n\nWant to dive deeper? Browse the full PQC hub [6].",
+          "url": "https://links.tldrnewsletter.com/xQPAX9",
+          "reading_time_minutes": null,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        }
+      ]
+    },
+    {
+      "id": "attacks-vulnerabilities",
+      "heading": "ATTACKS & VULNERABILITIES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-16:a07",
+          "order": 1,
+          "title": "SELF-SPREADING WORM EXPLOITS CRITICAL ASP.NET RCE FLAW TO INFECT MICROSOFT IIS SERVERS",
+          "summary": "NemesIIS Autohunt is a worm that exploits CVE-2026-142748 (CVSS 9.8), a flaw that allows unauthenticated RCE on IIS and ASP.NET servers. The worm scans random /16 blocks on ports 80 and 443. Huntress reported 3,395 affected servers, and Acronis reported eight exploit operations within 48 hours of the patch, with payloads including Cobalt Strike, Mallox, and Sorry ransomware.",
+          "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html?utm_source=tldrinfosec",
+          "reading_time_minutes": 3,
+          "source_domain": "thehackernews.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a08",
+          "order": 2,
+          "title": "BARNES & NOBLE DISCLOSES DATA BREACH EXPOSING CUSTOMER INFO",
+          "summary": "Retail bookstore Barnes & Noble disclosed that it suffered a data breach via the e-commerce marketing platform Yotpo. The exposed data includes full names, email addresses, and phone numbers.",
+          "url": "https://links.tldrnewsletter.com/3ndmtl",
+          "reading_time_minutes": 2,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a09",
+          "order": 3,
+          "title": "KIRKLAND WARNS COMPANIES TO BEWARE ANYONE ‘CLAIMING TO BE FROM KIRKLAND & ELISS'",
+          "summary": "Legal giant Kirkland & Ellis filed a breach notice with the California Attorney General. Kirkland stated that “an unauthorized third party deceived Firm personnel by misrepresenting their identity,” implying the breach resulted from social engineering. The report redacts the exposed information, so it isn't clear what was breached.",
+          "url": "https://abovethelaw.com/2026/12/kirkland-warns-companies-to-beware-anyone-claiming-to-be-from-kirkland-ellis-good-advice/?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "abovethelaw.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a10",
+          "order": 4,
+          "title": "5 STEPS TO PQC READINESS",
+          "summary": "Audit your cryptography, catalog critical data and build a transition",
+          "url": "https://links.tldrnewsletter.com/bCBsSL",
+          "reading_time_minutes": null,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a10-02",
+          "order": 5,
+          "title": "strategy. Don't pause. Accelerate. See where to begin.",
+          "summary": "Sponsor",
+          "url": "https://links.tldrnewsletter.com/bCBsSL",
+          "reading_time_minutes": null,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "strategies-tactics",
+      "heading": "STRATEGIES & TACTICS",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-16:a11",
+          "order": 1,
+          "title": "BREAKING HDCP 2.X -- PART 1: KEYS IN THE FIRMWARE",
+          "summary": "Xusheng Li's AI agent found HDCP 2.x receiver private keys in public monitor firmware. Across 814 images, 303 models from 31 brands leaked 12 receiver identities with live handshake captures showing Pixio and Samsung monitors using leaked identities. Li recovered the global constant LC128 from a OnePlus 7 Pro TEE app by testing the VerifyFile command one byte at a time. The same constant then appeared in 627 firmware files. An FPGA receiver on a ZCU104 board decrypts protected HDMI video.",
+          "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html?utm_source=tldrinfosec",
+          "reading_time_minutes": 14,
+          "source_domain": "binary.ninja",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a12",
+          "order": 2,
+          "title": "ANOTHER LOOK AT ARISTA NEXT GENERATION FIREWALL",
+          "summary": "Bishop Fox chained five Arista NGFW 17.5.0 flaws so a low-privileged Reports user gets root. The Reports JSON-RPC endpoint returns a ResultSetReader whose getConnection() exposes a PostgreSQL superuser connection (CVE-2026-136812) that writes a custom.py to /dev/shm. A path traversal in the Captive Portal custom_handler (CVE-2026-136815) loads it as the web user, and the payload abuses DaemonManager (CVE-2026-136813) to run a command as root. Arista fixed everything in 17.5.1, which was released on November 11.",
+          "url": "https://bishopfox.com/blog/another-look-at-arista-next-generation-firewall?utm_source=tldrinfosec",
+          "reading_time_minutes": 14,
+          "source_domain": "bishopfox.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a13",
+          "order": 3,
+          "title": "A TERMINALFIX LURE TO HANDS-ON-KEYBOARD INTRUSION",
+          "summary": "A fake Cloudflare check on a compromised website talked a victim into pasting a command into Windows Terminal, which ran through wt.exe and so slipped past the usual ClickFix detection for explorer.exe spawning PowerShell, then sideloaded a DLL into a signed commercial binary. About two hours later, a human operator had pushed through repeated UAC prompts until one was approved, stolen the SAM, SYSTEM, and SECURITY hives, added a Python WebSocket tunnel, reused a local admin hash to reach a server, and turned off Defender, which Huntress called classic pre-ransomware staging. Defenders should alert on conhost.exe --headless launching PowerShell download cradles and on attrib +h +s in ProgramData, consider blocking wt.exe for standard users, and treat any hive theft as a compromise of every local credential, resetting shared local admin passwords and the host's service accounts.",
+          "url": "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion?utm_source=tldrinfosec",
+          "reading_time_minutes": 14,
+          "source_domain": "huntress.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-16:a14",
+          "order": 1,
+          "title": "REACH 8 MILLION TECH PROFESSIONALS READING TLDR",
+          "summary": "Ads get ignored on social media but not in TLDR! Across 14 newsletters [14], from AI and security to marketing and design, reach security engineers and CISOs where they actually pay attention. Whether you want pipeline, leads or event sign-ups, learn more about sponsorship opportunities [14].",
+          "url": "https://advertise.tldr.tech/?utm_source=tldrinfosec&utm_medium=newsletter&utm_campaign=secondary12162026&sp=zYBHxuLBNPclrLHW07UpSWzN",
+          "reading_time_minutes": null,
+          "source_domain": "advertise.tldr.tech",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a15",
+          "order": 2,
+          "title": "RIVAL SECURITY (PRODUCT LAUNCH)",
+          "summary": "Rival provides over 100 AI security agents that handle SOC alert investigations, access reviews, vulnerability investigation, exploitability validation, root cause analysis, and remediation. Customers pay only when an agent run succeeds and carries high confidence.",
+          "url": "https://rival.security?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "rival.security",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a16",
+          "order": 3,
+          "title": "ARCHITECTURA",
+          "summary": "Architectura is a standalone, IR-agnostic instruction-semantics framework for lifting, optimizing, executing, and verifying machine code and VM bytecode.",
+          "url": "https://github.com/valeria-org/architectura?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a17",
+          "order": 4,
+          "title": "VALYSTRUM NEMESIIS HUNT",
+          "summary": "A read-only PowerShell hunt script for CVE-2026-142748 (NemesIIS). The script checks a Windows IIS server for signs of exploitation, persistence, data exfiltration, and stolen ASP.NET machine keys.",
+          "url": "https://github.com/valystrum/Valystrum-NemesIIS-Hunt?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-16:a18",
+          "order": 1,
+          "title": "IF MISALIGNMENT IS AI SAFETY'S MAIN PROBLEM, WHY ARE MILLIONS OF SUPERINTELLIGENT AGENTS DOING SO LITTLE DAMAGE?",
+          "summary": "Many AI safety experts treat agent misalignment as an existential threat, but these concerns are overblown. Agent misuse is the primary AI safety concern. An analysis of 217 public agent incidents concluded that agents cause roughly one-fifth as much damage as regular people.",
+          "url": "https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?utm_source=tldrinfosec",
+          "reading_time_minutes": 6,
+          "source_domain": "joshuasaxe181906.substack.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a19",
+          "order": 2,
+          "title": "CAN WE STOP WITH THE VULNERABILITY FEAR, UNCERTAINTY, AND DOUBT",
+          "summary": "Frontier models have been revealing numerous vulnerabilities that receive widespread media attention, regardless of how exploitable they are. Despite potentially low impact, organizational leadership urges defenders to drop everything and patch systems because these vulnerabilities receive mainstream attention. The author of this article expresses concern that this can lead to defender burnout and urges researchers to consider this before sensationalizing their findings.",
+          "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/?utm_source=tldrinfosec",
+          "reading_time_minutes": 4,
+          "source_domain": "shubs.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a20",
+          "order": 3,
+          "title": "OS RANDOMNESS & SIGNATURES: A TECHNICAL REPORT",
+          "summary": "Ledger said a padding bug in its OS cx_bn_rng() function, which filled only 40 of a 64-byte buffer and reduced the result modulo the even n-1, made the six lowest bits of every value 000001. Any app that used that output directly as a Schnorr nonce therefore leaked part of the private key in each signature. With enough on-chain signatures from one address, an attacker could recover the key behind Bitcoin Taproot accounts (Bitcoin app before 2.6.0) and accounts in Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, and Solar. Ledger fixed the bias on December 11, one day after Robert Clarke's bug bounty report, but addresses that had already signed stay exposed, so Ledger is asking affected users to move their funds to a new seed and is working with on-chain investigators to trace and freeze stolen funds.",
+          "url": "https://www.ledger.com/blog-os-randomness-signatures-technical-report?utm_source=tldrinfosec",
+          "reading_time_minutes": 8,
+          "source_domain": "ledger.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-16:a21",
+          "order": 1,
+          "title": "WEBINAR: ENFORCING SECURE MOBILE APP VERSION DEPRECATION",
+          "summary": "Shipping a patched mobile app and pulling the old build from the store doesn't mean the vulnerable version is gone. Join Guardsquare to",
+          "url": "https://www.guardsquare.com/webinar-enforcing-secure-mobile-app-version-deprecation?utm_campaign=61256591-Every+Release+Resets+the+Attacker&utm_source=TLDR-InfoSec&utm_medium=newsletter&utm_content=Jan-2027-Webinar-TLDR-InfoSec-Newsletter",
+          "reading_time_minutes": null,
+          "source_domain": "guardsquare.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a21-02",
+          "order": 2,
+          "title": "learn how to lock out modified clients.",
+          "summary": "",
+          "url": "https://www.guardsquare.com/webinar-enforcing-secure-mobile-app-version-deprecation?utm_campaign=61256591-Every+Release+Resets+the+Attacker&utm_source=TLDR-InfoSec&utm_medium=newsletter&utm_content=Jan-2027-Webinar-TLDR-InfoSec-Newsletter",
+          "reading_time_minutes": null,
+          "source_domain": "guardsquare.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a22",
+          "order": 3,
+          "title": "INVESTMENT FIRM AJ BELL LATEST TO BE HIT BY SUSPECTED CYBER-ATTACK",
+          "summary": "AJ Bell reported a security incident that began Friday when an unauthorized third party accessed data on a small number of customers.",
+          "url": "https://www.bbc.com/news/articles/c63rgez27zp9o?utm_source=tldrinfosec",
+          "reading_time_minutes": 3,
+          "source_domain": "bbc.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a23",
+          "order": 4,
+          "title": "EMAILS AND PASSWORDS ACCESSED IN GUMTREE CYBER DATA BREACH",
+          "summary": "On December 11, Gumtree told affected users that attackers accessed part of its systems without authorization and copied data, including names, contact details, and hashed account passwords.",
+          "url": "https://www.independent.co.uk/news/uk/home-news/emails-passwords-accessed-gumtree-cyber-security-incident-b3101326.html?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "independent.co.uk",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-16:a24",
+          "order": 5,
+          "title": "METLIFE CONFIRMS DATA BREACH AFTER NOVEMBER CYBERATTACK",
+          "summary": "MetLife told the SEC that a November 18 cyberattack exposed its US group benefits portal, which held benefits, personal, and payment details.",
+          "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/?utm_source=tldrinfosec%5B25%5D%5B26",
+          "reading_time_minutes": 2,
+          "source_domain": "techcrunch.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
