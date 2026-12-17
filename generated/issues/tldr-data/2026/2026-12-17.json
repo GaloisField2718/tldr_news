@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-data:2026-12-17",
+  "sector": "TLDR Data",
+  "sector_slug": "tldr-data",
+  "date": "2026-12-17",
+  "source_path": "TLDR Data/article_17-12-2026.md",
+  "source_content_hash": "sha256:b9b8e23b97c6b17f4f2128e460781d0cc39b1d6e3abbb6d6e7fe737e7c89c449",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DATA 2026-12-17",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-17:a04",
+          "order": 1,
+          "title": "ONE POSTGRES FOR TRANSACTIONS, ANALYTICS, AND REAL-TIME DATA",
+          "summary": "When data volumes grow, teams reflexively add specialized databases to handle different workloads. They end up with more infrastructure, complex data pipelines, and rising operational costs.\n\nWhat if all you needed was better Postgres? TIGER CLOUD, by the creators of TimescaleDB, keeps everything in one high-performance PostgreSQL database [5]:\n\n* HYPERTABLES: Automatically partition data for fast ingestion. * HYBRID ROW-COLUMNAR STORAGE: Transactional + analytical workloads in the same database. * COMPRESSION: Reduce storage by up to 95% [6] on historical data. * CONTINUOUS AGGREGATES: Keep dashboards fast and up to date without complex batch jobs.\n\nSame SQL. Same tools. Simpler, faster, and more scalable.",
+          "url": "https://www.tigerdata.com/go/trial?sp=agEXGa69Myy8cvSosKHu962H&utm_source=content-syndication&utm_medium=referral&utm_campaign=tldr&utm_content=primary-agenttraces-1217_header_one_postgres_transactions&utm_term=2026-12-17_tldr_data",
+          "reading_time_minutes": null,
+          "source_domain": "tigerdata.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-data:2026-12-17:a07",
+          "order": 2,
+          "title": "Start with $1,000 in free credits",
+          "summary": "",
+          "url": "https://www.tigerdata.com/go/trial?sp=agEXGa69Myy8cvSosKHu962H&utm_source=content-syndication&utm_medium=referral&utm_campaign=tldr&utm_content=primary-agenttraces-1217_cta_dollar_1_000_credits&utm_term=2026-12-17_tldr_data",
+          "reading_time_minutes": null,
+          "source_domain": "tigerdata.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "deep-dives",
+      "heading": "DEEP DIVES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-17:a08",
+          "order": 1,
+          "title": "A FRAMEWORK FOR ANONYMIZING UNSTRUCTURED DATA",
+          "summary": "Meta developed a framework for anonymizing unstructured AI training data that detects personal information and assesses whether combinations of details could narrow someone's identity to fewer than 100 people. It replaces high-risk details with synthetic data designed to preserve linguistic patterns, cultural context, and factual consistency.",
+          "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/?utm_source=tldrdata",
+          "reading_time_minutes": 14,
+          "source_domain": "engineering.fb.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-17:a09",
+          "order": 2,
+          "title": "MODULAR DATA STACKS: FROM DATA MONOLITH TO DATA MESH",
+          "summary": "Whatnot split its monolithic data platform into modular stacks, giving teams independent control over compute, orchestration, and deployments while maintaining shared standards. The change reduced time from merge to production by 45% and increased on-time execution of high-frequency pipelines from 57% to 99.87%.",
+          "url": "https://www.whatnot.com/engineering/modular-data-stacks-from-data-monolith-to-data-mesh?utm_source=tldrdata",
+          "reading_time_minutes": 7,
+          "source_domain": "whatnot.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-17:a10",
+          "order": 3,
+          "title": "FROM BATCH TO STREAMING: REUSING A MIGRATION METHODOLOGY AT META SCALE",
+          "summary": "Migrating live streaming pipelines requires more than matching batch outputs. Meta ran old and new pipelines side by side, compared nearly simultaneous results, and used event-time cutovers while retaining a warm rollback path. Boundary writes intentionally overlap, and a delayed write from the old pipeline can briefly leave a stale value until the next update.",
+          "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/?utm_source=tldrdata",
+          "reading_time_minutes": 18,
+          "source_domain": "engineering.fb.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-advice",
+      "heading": "OPINIONS & ADVICE",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-17:a11",
+          "order": 1,
+          "title": "YOUR DATA STRATEGY IS NOT A SINGLE PERSON",
+          "summary": "Business-critical data workflows often depend on one engineer because official channels cannot meet demand quickly enough. Rather than banning small automations, teams should promote them into shared infrastructure when others begin to rely on them: put the code in a repository, assign a business owner, add monitoring, and capture the business logic that otherwise lives only in someone's head.",
+          "url": "https://seattledataguy.substack.com/p/your-data-strategy-is-not-a-single?utm_source=tldrdata",
+          "reading_time_minutes": 8,
+          "source_domain": "seattledataguy.substack.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-17:a12",
+          "order": 2,
+          "title": "REVIEWING THE 2026 “TOP CHALLENGES IN ONLINE EXPERIMENTATION” PAPER: A PRACTITIONER'S PERSPECTIVE",
+          "summary": "A review of Booking.com's 2026 experimentation report highlights five recurring tensions, including speed versus statistical validity, short-term results versus long-term value, and automation versus accountability. Drawing on experience at eBay, it shows how mandatory power calculations and clearer scorecards can improve experiment design and decision-making.",
+          "url": "https://www.statsig.com/blog/review-top-challenges-2026?utm_source=tldrdata",
+          "reading_time_minutes": 6,
+          "source_domain": "statsig.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-17:a13",
+          "order": 3,
+          "title": "WHEN TO USE APACHE FLINK AGENTS FOR AGENTIC AI ON DATA STREAMS",
+          "summary": "Apache Flink Agents continuously correlates events across data streams, calling AI models only when patterns such as suspicious transactions or drifting sensor readings emerge. The framework is best suited to scenarios requiring real-time analysis across multiple events, while simpler APIs and event triggers suffice for standalone tasks.",
+          "url": "https://www.kai-waehner.de/blog/2026/12/08/apache-flink-agents-ai-agents-data-streams/?utm_source=tldrdata",
+          "reading_time_minutes": 8,
+          "source_domain": "kai-waehner.de",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-17:a14",
+          "order": 4,
+          "title": "YOUR WAREHOUSE EGRESS IS AN UNREVIEWED PRODUCTION API",
+          "summary": "Warehouse exports can break live services or leak sensitive data even when dashboards and warehouse tests remain green. Treat each operational consumer as a production API: project explicit columns, enforce a destination sensitivity ceiling, register outbound lineage, and version the contract.",
+          "url": "https://robertsahlin.substack.com/p/your-warehouse-egress-is-an-unreviewed?utm_source=tldrdata",
+          "reading_time_minutes": 5,
+          "source_domain": "robertsahlin.substack.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-17:a15",
+          "order": 1,
+          "title": "A BETTER WAY TO MANAGE CONCENTRATED WEALTH",
+          "summary": "When a large share of your wealth is tied to one source, the question becomes what should complement that exposure.\n\nJ.P. Morgan Private Bank helps you set risk guardrails, build a diversified approach, and keep liquidity for opportunities—so your strategy supports both today and what's next.",
+          "url": "https://privatebank.jpmorgan.com/nam/en/who-we-serve/ipo-planning-for-employees?utm_source=jpmwm-email-tldr&utm_medium=con-tldrdata1217-dir-site&utm_campaign=us-en-pbcore-acq&utm_content=email-ipo-tldrdata1217-v1",
+          "reading_time_minutes": null,
+          "source_domain": "privatebank.jpmorgan.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-data:2026-12-17:a15-02",
+          "order": 2,
+          "title": "_START A CONVERSATION WITH J.P. MORGAN PRIVATE BANK_",
+          "summary": "",
+          "url": "https://privatebank.jpmorgan.com/nam/en/who-we-serve/ipo-planning-for-employees?utm_source=jpmwm-email-tldr&utm_medium=con-tldrdata1217-dir-site&utm_campaign=us-en-pbcore-acq&utm_content=email-ipo-tldrdata1217-v1",
+          "reading_time_minutes": null,
+          "source_domain": "privatebank.jpmorgan.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-17:a16",
+          "order": 3,
+          "title": "FORECASTING WEATHER WITH HUGGING FACE TRANSFORMERS",
+          "summary": "Google DeepMind's WeatherNext 2 is now available in Hugging Face Transformers, enabling users to generate global weather forecasts and quantify uncertainty using multiple simulations. The tutorial demonstrates how to estimate extreme wind probabilities and fine-tune the model to predict ocean wave heights.",
+          "url": "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers?utm_source=tldrdata",
+          "reading_time_minutes": 6,
+          "source_domain": "huggingface.co",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-17:a17",
+          "order": 4,
+          "title": "POSTGRESQL NEW CONTRIBUTOR GUIDEBOOK",
+          "summary": "This guide walks new PostgreSQL contributors through reporting reproducible bugs, reviewing and testing patches, and submitting their first code changes. It includes a 90-day learning plan covering the project's mailing-list workflow, development environment, and source code, even for those with limited C experience.",
+          "url": "https://joeconway.com/posts/2026/12/postgresql-new-contributor-guidebook/?utm_source=tldrdata",
+          "reading_time_minutes": 20,
+          "source_domain": "joeconway.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-17:a18",
+          "order": 1,
+          "title": "CLEANBENCH: A REAL-WORLD BENCHMARK FOR UNSUPERVISED DATA CLEANING",
+          "summary": "CleanBench evaluates automated data cleaning using 1,409 human-verified errors across 1,000 real-world tables. Frontier LLMs outperformed traditional cleaning methods, Excel and Google Sheets, but still struggled to distinguish genuine errors from unusual yet valid values.",
+          "url": "https://arxiv.org/html/2612.17791v1?utm_source=tldrdata",
+          "reading_time_minutes": 16,
+          "source_domain": "arxiv.org",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-17:a19",
+          "order": 2,
+          "title": "THE SUPERPOWERS PLUGIN IS PROBABLY MAKING YOUR AI CODING AGENT WORSE",
+          "summary": "A structured coding-agent workflow does not reliably improve results. In tests across 42 coding issues and three models, the Superpowers plugin reduced the number of issues solved by two models while improving the third. Estimated median token costs rose for all three. The experiment did not isolate which workflow steps caused the differences, so the results are model- and setup-specific.",
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/?utm_source=tldrdata",
+          "reading_time_minutes": 3,
+          "source_domain": "randalolson.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-17:a20",
+          "order": 1,
+          "title": "43% OF ORGANIZATIONS RUN AI AGENTS ON SHARED SERVICE ACCOUNTS",
+          "summary": "Another 31% let agents sign in as human users. Immuta's Autonomous Authorization gives each agent a temporary role scoped to one person and one task. See it in action [20].",
+          "url": "https://www.immuta.com/resources/autonomous-authorization?utm_source=tldr&utm_medium=newsletter&utm_campaign=autonomous-authorization-na-tldr-newsletter-q4fy27-1217&utm_content=autonomous-authorization-launch",
+          "reading_time_minutes": null,
+          "source_domain": "immuta.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-data:2026-12-17:a21",
+          "order": 2,
+          "title": "THOUGHTS FROM THE 2027 DATA PROFESSIONAL SALARY SURVEY SO FAR",
+          "summary": "Of the 400 responses to the 2027 Data Professional Salary Survey, 95% used AI at work in the last 30 days.",
+          "url": "https://www.brentozar.com/archive/2026/12/thoughts-from-the-2027-data-professional-salary-survey-so-far/?utm_source=tldrdata",
+          "reading_time_minutes": 2,
+          "source_domain": "brentozar.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-17:a22",
+          "order": 3,
+          "title": "BUILDING A GRAPH-RAG ASSISTANT WITH DEBEZIUM AND NEO4J",
+          "summary": "A runnable example streams PostgreSQL changes into a Neo4j graph, combining relationship traversal and vector search to keep a Graph-RAG assistant's context current.",
+          "url": "https://debezium.io/blog/2026/12/14/neo4j-graph-rag/?utm_source=tldrdata",
+          "reading_time_minutes": 25,
+          "source_domain": "debezium.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-17:a23",
+          "order": 4,
+          "title": "BUILDING PRIVACY-AWARE MCP SERVERS: AN ENGINEERING RUNBOOK",
+          "summary": "Purpose-scoped tools, response limits, and canary-PII tests can help prevent MCP servers from exposing unnecessary personal data in agent context and logs.",
+          "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_source=tldrdata",
+          "reading_time_minutes": 25,
+          "source_domain": "infoq.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-dev:2026-12-17",
+  "sector": "TLDR Dev",
+  "sector_slug": "tldr-dev",
+  "date": "2026-12-17",
+  "source_path": "TLDR Dev/article_17-12-2026.md",
+  "source_content_hash": "sha256:1c7ca1b7ee8f718c8010a4fe548b1713d99cdc0e9b791551f7b0f88fe4e61213",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DEV 2026-12-17",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-17:a04",
+          "order": 1,
+          "title": "WHY EVERY FRONTIER LAB SIGNS WEBHOOKS THE SAME WAY",
+          "summary": "Deep research, batch jobs, and agent sessions are incredibly inefficient to run with polling. Because of this, we have seen a large transition to webhooks and event-driven systems across AI vendors. OpenAI, Anthropic, Google, and xAI all sign their webhooks with Standard Webhooks, the open spec written by Svix.\n\nIt goes past signing a payload, as replay attacks, idempotency issues, and secret rotation are common failure points, which are covered by the spec.\n\nIf agents call your API, you're next. Svix is the webhooks service by the team that wrote the standard.",
+          "url": "https://link.svix.com/tldr-tld-02?utm_source=TLDR&utm_medium=newsletter&utm_campaign=2026-12-17_tldr_dev_primary_svix&utm_content=header_why_every_frontier&utm_term=2026-12-17_tldr_dev",
+          "reading_time_minutes": null,
+          "source_domain": "link.svix.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a05",
+          "order": 2,
+          "title": "Read why the labs chose it →",
+          "summary": "",
+          "url": "https://link.svix.com/tldr-tld-02?utm_source=TLDR&utm_medium=newsletter&utm_campaign=2026-12-17_tldr_dev_primary_svix&utm_content=cta_why_labs_chose&utm_term=2026-12-17_tldr_dev",
+          "reading_time_minutes": null,
+          "source_domain": "link.svix.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "articles-tutorials",
+      "heading": "ARTICLES & TUTORIALS",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-17:a06",
+          "order": 1,
+          "title": "WHAT BUILDING SNYK'S SOFTWARE FACTORY TAUGHT US",
+          "summary": "Snyk found that pull requests with an AI-signed commit failed its dependency check 2.7% of the time, compared with 1.7% for the rest. With checks in place, the two groups had the same 30-day revert rate. The team makes the case for checking an agent's work independently.",
+          "url": "https://snyk.io/blog/building-snyk-software-factory-ai-agents?utm_source=tldrdev",
+          "reading_time_minutes": 10,
+          "source_domain": "snyk.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a07",
+          "order": 2,
+          "title": "GO VS. RUST UNDER THE HOOD",
+          "summary": "Two goroutines increment the same field without a lock. Go compiles the code, and its race detector can flag the conflicting writes at runtime. Rust's borrow checker rejects the equivalent code before it runs because both threads need exclusive access to the same field.",
+          "url": "https://planetscale.com/blog/go-vs-rust?utm_source=tldrdev",
+          "reading_time_minutes": 15,
+          "source_domain": "planetscale.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a08",
+          "order": 3,
+          "title": "OVERSHOOTING 1.0 IN CSS LINEAR()",
+          "summary": "A CSS transition can move an element 120 pixels on its way to a 100-pixel destination. With linear(0, 1.2 60%, 1), it reaches that peak 60% of the way through, then settles back. A few more points on either side of 1 give it a springy bounce.",
+          "url": "https://blog.master.dev/overshooting-linear?utm_source=tldrdev",
+          "reading_time_minutes": 10,
+          "source_domain": "blog.master.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-advice",
+      "heading": "OPINIONS & ADVICE",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-17:a09",
+          "order": 1,
+          "title": "YOU HAVE TO BE DISAGREEABLE TO USE AI WELL",
+          "summary": "Repeatedly asking a coding agent to improve a patch can turn a reasonable change into something too unwieldy to merge. Developers should decide for themselves which problems are worth fixing, even when the agent makes a persuasive case.",
+          "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/?utm_source=tldrdev",
+          "reading_time_minutes": 5,
+          "source_domain": "seangoedecke.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a10",
+          "order": 2,
+          "title": "LESSONS FROM A GRADUATE PROGRAMMING LANGUAGES CLASS",
+          "summary": "When a program behaves in a way you can't explain, try building a tiny language that reproduces just that behavior. A graduate course uses these stripped-down models to explore how state, names, and types interact.",
+          "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/?utm_source=tldrdev",
+          "reading_time_minutes": 7,
+          "source_domain": "decomposition.al",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a11",
+          "order": 3,
+          "title": "I DON'T WANT YOUR GODDAMN CLAUDE OUTPUT (HACKER NEWS THREAD)",
+          "summary": "It takes seconds to forward a long Claude response, but the recipient has to work out which parts matter and whether they're right. Some commenters want a colleague's own judgment. Others would settle for a clear label when an agent replies on someone's behalf.",
+          "url": "https://news.ycombinator.com/item?id=50927814&utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "news.ycombinator.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-17:a12",
+          "order": 1,
+          "title": "BUILD FOR USERS AND THEIR AI AGENTS",
+          "summary": "A user asks an agent to pull a report instead of opening your app. With Clerk, they can review what the agent wants to access, approve or deny the request, and revoke access later.",
+          "url": "https://go.clerk.com/QhL8xxl",
+          "reading_time_minutes": null,
+          "source_domain": "go.clerk.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a12-02",
+          "order": 2,
+          "title": "See the setup",
+          "summary": "",
+          "url": "https://go.clerk.com/QhL8xxl",
+          "reading_time_minutes": null,
+          "source_domain": "go.clerk.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a13",
+          "order": 3,
+          "title": "MUSE EMBER 1.1",
+          "summary": "Meta's Muse Ember 1.1 accepts text, images, audio, and video in the same workflow. Developers can use it to run small tasks in parallel, such as extracting fields from documents or making targeted code changes, while a larger model handles planning.",
+          "url": "https://dev.meta.ai/models/muse-ember?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "dev.meta.ai",
+          "content_type": "tool",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a14",
+          "order": 4,
+          "title": "GEMINI LIVE 1 AND GEMINI LIVE DUPLEX 1",
+          "summary": "Gemini Live Duplex 1 can listen and watch live video while it speaks, so you can interrupt it or show it something mid-answer. Gemini Live 1 supports more than 70 languages. Both models are available through Google's Live Interactions API.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/?utm_source=tldrdev",
+          "reading_time_minutes": 8,
+          "source_domain": "blog.google",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a15",
+          "order": 5,
+          "title": "SHARPFLARE",
+          "summary": "SharpFlare compiles C# into standalone WebAssembly modules for Cloudflare Workers. You can define an HTTP API or scheduled job in a single Worker.cs file and deploy it with Wrangler.",
+          "url": "https://sebastienros.github.io/SharpFlare?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "sebastienros.github.io",
+          "content_type": "tool",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-17:a16",
+          "order": 1,
+          "title": "AI'S FAVORITE FAKE CUSTOMERS ARE TWELVE REAL PEOPLE",
+          "summary": "Asked to create testimonials and team pages without searching the web, four models picked the same 12 Unsplash portraits for 63 of 68 photo slots. One face turned up on the homepages of 20 financial businesses in a single day.",
+          "url": "https://blog.peng.ly/ai-fake-customers-are-real-people?utm_source=tldrdev",
+          "reading_time_minutes": 6,
+          "source_domain": "blog.peng.ly",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a17",
+          "order": 2,
+          "title": "WHAT'S USING ALL MY SYSTEM DATA ON IOS?",
+          "summary": "On one iPhone, 435 copies of a discarded Google Photos cache took up 34 GB. This walkthrough shows how to group files in an iOS storage report by folder and trace the space back to an app.",
+          "url": "https://sebastian.io/blog/tracking-ios-storage-system-data?utm_source=tldrdev",
+          "reading_time_minutes": 5,
+          "source_domain": "sebastian.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a18",
+          "order": 3,
+          "title": "WHAT AI MISSES ABOUT PROBLEM SOLVING",
+          "summary": "In a study of art students, critics rated the drawings of students who spent longer rearranging objects as more original. AI tools encourage us to start solving a problem before we've explored other ways to frame it.",
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/?utm_source=tldrdev",
+          "reading_time_minutes": 8,
+          "source_domain": "fast.ai",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-17:a19",
+          "order": 1,
+          "title": "DOMAINS, HOSTING, AND EMAIL. ONE PROGRAMMABLE WORKFLOW.",
+          "summary": "Deploy Node.js apps, register domains, and set up professional email through GoDaddy's APIs, directly from your code or AI agent.",
+          "url": "https://developer.godaddy.com/en/docs/api-users?utm_source=tldrdev&utm_medium=newsletter&utm_campaign=explore&utm_id=quicklinks",
+          "reading_time_minutes": null,
+          "source_domain": "developer.godaddy.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a19-02",
+          "order": 2,
+          "title": "→ Explore the APIs",
+          "summary": "",
+          "url": "https://developer.godaddy.com/en/docs/api-users?utm_source=tldrdev&utm_medium=newsletter&utm_campaign=explore&utm_id=quicklinks",
+          "reading_time_minutes": null,
+          "source_domain": "developer.godaddy.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a20",
+          "order": 3,
+          "title": "THE CLAUDE API GETS A RUST SDK",
+          "summary": "Anthropic's public beta supports typed requests, streaming responses, and OpenTelemetry tracing.",
+          "url": "https://claude.com/changelog/rust-sdk-for-claude-api?utm_source=tldrdev",
+          "reading_time_minutes": 1,
+          "source_domain": "claude.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a21",
+          "order": 4,
+          "title": "TRACING A SLOW CLICK IN PYDANTIC LOGFIRE",
+          "summary": "Logfire connects browser interactions to backend traces so you can see how much of a delay happened before the request even left the browser.",
+          "url": "https://pydantic.dev/articles/frontend-observability-launch?utm_source=tldrdev",
+          "reading_time_minutes": 7,
+          "source_domain": "pydantic.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a22",
+          "order": 5,
+          "title": "TANSTACK HOTKEYS 1.0",
+          "summary": "The team behind TanStack Hotkeys explains why matching shortcuts by character alone can break Ctrl+K on a Korean keyboard.",
+          "url": "https://tanstack.com/blog/announcing-tanstack-hotkeys-v1?utm_source=tldrdev",
+          "reading_time_minutes": 14,
+          "source_domain": "tanstack.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-17:a23",
+          "order": 6,
+          "title": "ADVANCING FRONTIER CYBER DEFENSE WITH GEMINI TITANIUM",
+          "summary": "Google is making Gemini Titanium available to approved partners through Fairwind Beacon, a new program tier for critical infrastructure defense and specialized security testing.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/?utm_source=tldrdev%5B24%5D%5B25",
+          "reading_time_minutes": 9,
+          "source_domain": "blog.google",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
