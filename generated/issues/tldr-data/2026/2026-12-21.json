@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-data:2026-12-21",
+  "sector": "TLDR Data",
+  "sector_slug": "tldr-data",
+  "date": "2026-12-21",
+  "source_path": "TLDR Data/article_21-12-2026.md",
+  "source_content_hash": "sha256:c31f22a85aab199278b19417b3bc0bbb19d8ae0e2e74951657050fd691d3f840",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DATA 2026-12-21",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-21:a04",
+          "order": 1,
+          "title": "YOUR DASHBOARD DOESN'T NEED A WAREHOUSE",
+          "summary": "You're building a dashboard on Postgres. It was fast at launch. Now every refresh scans millions of rows, so you can add a cache. The cache goes stale, so you add a warehouse and a sync job to feed it. Now you're running three systems to show one chart. Sound familiar?\n\nYou don't need any of them. TimescaleDB keeps dashboards fast inside Postgres: continuous aggregates update results on their own, and compression cuts historical storage by up to 95%. Same SQL. Same tools.",
+          "url": "https://www.tigerdata.com/go/trial?utm_source=content-syndication&utm_medium=referral&utm_campaign=tldr&utm_content=primary-agentmemory-1221&sp=JWxrPq38wyDZVVOr6c6suo0G",
+          "reading_time_minutes": null,
+          "source_domain": "tigerdata.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-data:2026-12-21:a04-02",
+          "order": 2,
+          "title": "Get $1,000 in Credits",
+          "summary": "",
+          "url": "https://www.tigerdata.com/go/trial?utm_source=content-syndication&utm_medium=referral&utm_campaign=tldr&utm_content=primary-agentmemory-1221&sp=JWxrPq38wyDZVVOr6c6suo0G",
+          "reading_time_minutes": null,
+          "source_domain": "tigerdata.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "deep-dives",
+      "heading": "DEEP DIVES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-21:a05",
+          "order": 1,
+          "title": "HOW WE BUILT A DATA ECOSYSTEM FOR AI AGENTS",
+          "summary": "Figma's data team built Data OS, a Git repository of business context, skills, and workflows that its AI agents check in order: personal, team, then org directories. Shared context is checked first by an agent, then approved by a team member. Its charting skill uses an actor-critic approach built on over 500 examples of good and bad design.",
+          "url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/?utm_source=tldrdata",
+          "reading_time_minutes": 10,
+          "source_domain": "figma.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-21:a06",
+          "order": 2,
+          "title": "WHAT REMOVING A VECTOR DATABASE TAUGHT ME ABOUT AI",
+          "summary": "A document assistant swapped vector search and its retry loop for model-guided navigation through document outlines. In one test on structured documents, P99 latency fell from 11.2 to 6.7 seconds, while median latency rose and answer quality held steady.",
+          "url": "https://www.techtarget.com/news/what-removing-a-vector-database-taught-me-about-ai/886073/?utm_source=tldrdata",
+          "reading_time_minutes": 6,
+          "source_domain": "techtarget.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-21:a07",
+          "order": 3,
+          "title": "VARIANT IN HUDI-RS: SEMI-STRUCTURED DATA WITHOUT A JVM",
+          "summary": "Event fields change faster than table schemas, but storing every payload as JSON makes selective queries parse it repeatedly. Hudi's Rust implementation preserves the original payload and writes selected fields into typed Parquet columns. That lets readers skip row groups using column statistics, though the gains depend on row ordering and whether those statistics cover the queried values.",
+          "url": "https://hudi.apache.org/blog/2026/12/17/variant-in-hudi-rs?utm_source=tldrdata",
+          "reading_time_minutes": 7,
+          "source_domain": "hudi.apache.org",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-21:a08",
+          "order": 4,
+          "title": "WHERE APACHE SPARK LOSES TIME, AND HOW APACHE DATAFUSION COMET GETS IT BACK",
+          "summary": "Apache DataFusion Comet can accelerate existing Spark jobs by executing supported parts of their physical plans in native, columnar code. In an Iceberg-to-Iceberg ETL benchmark, it ran 3.7x faster and used 74% less CPU than plain Spark, with much of the gain coming from decimal arithmetic and aggregation. One unsupported expression erased most of the speedup, so inspect the plan before rollout.",
+          "url": "https://datafusion.apache.org/blog/2026/12/14/comet-spark-comparison/?utm_source=tldrdata",
+          "reading_time_minutes": 11,
+          "source_domain": "datafusion.apache.org",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-advice",
+      "heading": "OPINIONS & ADVICE",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-21:a09",
+          "order": 1,
+          "title": "BECOME A CERTIFIED AIRFLOW EXPERT!",
+          "summary": "Airflow expert Marc Lamberti is hosting a fast-track Airflow Fundamentals Certification Crash Course on January 14, 2027 at 12pm ET / 5pm GMT. Learn core concepts, get sample exam questions and test-taking tips, and receive a free discount code for the Airflow 3",
+          "url": "https://www.astronomer.io/events/webinars/airflow-certification-crash-course-video/?utm_campaign=20270114-webinar-airflow-certification-crash-course&utm_medium=paidmedia&utm_source=tldr-data",
+          "reading_time_minutes": null,
+          "source_domain": "astronomer.io",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-data:2026-12-21:a09-02",
+          "order": 2,
+          "title": "Fundamentals exam ($150 value). Save Your Spot",
+          "summary": "",
+          "url": "https://www.astronomer.io/events/webinars/airflow-certification-crash-course-video/?utm_campaign=20270114-webinar-airflow-certification-crash-course&utm_medium=paidmedia&utm_source=tldr-data",
+          "reading_time_minutes": null,
+          "source_domain": "astronomer.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-21:a10",
+          "order": 3,
+          "title": "A PRACTICAL PLAYBOOK FOR BIGQUERY COST FORENSICS — PART 1: WHAT'S IN YOUR PROJECT?",
+          "summary": "Walmart shares five SQL queries that use BigQuery's built-in metadata to audit storage, identify unused tables, and estimate potential savings. Comparing read and write activity distinguishes abandoned tables from static data still used by dashboards, while automatic expiration policies prevent temporary tables from accumulating.",
+          "url": "https://links.tldrnewsletter.com/9PoBDi",
+          "reading_time_minutes": 11,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-21:a11",
+          "order": 4,
+          "title": "LLM EVALS IN PRODUCTION FOR AI AGENTS: SCORES TO SLOS",
+          "summary": "An agent can pass every preproduction evaluation and still fail when an intermediate tool call goes wrong. Put quality scores on sampled production traces, calibrate a pass threshold against reviewed runs, and alert when failures consume the error budget too quickly. Comparing passing and failing traces then shows whether retrieval, tool use, or answer generation needs attention.",
+          "url": "https://www.honeycomb.io/blog/turn-llm-evals-in-production-into-slos?utm_source=tldrdata",
+          "reading_time_minutes": 9,
+          "source_domain": "honeycomb.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-21:a12",
+          "order": 5,
+          "title": "WHAT SOFTWARE ENGINEERS GET WRONG ABOUT FACTORY FLOOR DATA",
+          "summary": "A factory controller can record when a line stopped without knowing why. Make operator-entered reason codes part of the data model, agree which stops count as planned downtime, and preserve event time rather than ingestion time. Sampling too slowly can turn short stops into apparent slow running, shifting the reported loss from availability to performance.",
+          "url": "https://hackernoon.com/what-software-engineers-get-wrong-about-factory-floor-data?utm_source=tldrdata",
+          "reading_time_minutes": 3,
+          "source_domain": "hackernoon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-21:a13",
+          "order": 1,
+          "title": "INTRODUCING UNITY ONTOLOGY: THE OPEN, GOVERNED CONTEXT LAYER FOR ENTERPRISE AI",
+          "summary": "Databricks introduced Unity Ontology, an open-source context layer that combines automatically learned business knowledge with verified definitions under existing Unity Catalog permissions. Any MCP-compatible AI agent can retrieve this shared context and contribute new knowledge for experts to review.",
+          "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai?utm_source=tldrdata",
+          "reading_time_minutes": 9,
+          "source_domain": "databricks.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-21:a14",
+          "order": 2,
+          "title": "EVAN CZAPLICKI: DRAGGING SQL INTO THE '90S (28 MINUTE VIDEO)",
+          "summary": "Acadia modernises SQL with type inference, reusable functions and modules while preserving its relational model. It catches type errors before execution, prevents accidental joins and N+1 queries, and flags breaking schema and API changes before deployment.",
+          "url": "https://links.tldrnewsletter.com/sCfZJS",
+          "reading_time_minutes": null,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-21:a15",
+          "order": 3,
+          "title": "GEOPOLARS",
+          "summary": "GeoPolars adds spatial data types and operations to Polars, so analysts can filter and transform geometries in the same dataframe pipeline as ordinary columns. Geometry columns carry their coordinate systems, and incompatible operations fail during query planning. The plugin runs locally, supports Polars' streaming engine, and can read and write GeoParquet.",
+          "url": "https://github.com/pola-rs/geopolars?utm_source=tldrdata",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-21:a16",
+          "order": 1,
+          "title": "BEYOND THE MLP: SEQUENCE MODELING FOR SEARCH FILTER RANKING AT AIRBNB",
+          "summary": "The filter a traveller is most likely to click is not necessarily the one that helps them book. Airbnb replaced daily feature aggregates with a model that reads the sequence of searches and bookings, then ranks filters using both predicted engagement and booking probability. In two markets, adding booking probability improved bookings where engagement-only ranking had not.",
+          "url": "https://airbnb.tech/ai-ml/beyond-the-mlp-sequence-modeling-for-search-filter-ranking/?utm_source=tldrdata",
+          "reading_time_minutes": 7,
+          "source_domain": "airbnb.tech",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-21:a17",
+          "order": 2,
+          "title": "GENERATIVE RECOMMENDATION AT NETFLIX WITH SEMANTIC IDS",
+          "summary": "Netflix is testing semantic IDs that encode content similarities, enabling LLMs to recommend new titles without viewing history. In offline experiments, the new system improved recommendation accuracy for new titles by 77.3%, while combined model and infrastructure optimisations reduced training costs by 73%.",
+          "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?utm_source=tldrdata",
+          "reading_time_minutes": 7,
+          "source_domain": "netflixtechblog.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-data:2026-12-21:a18",
+          "order": 1,
+          "title": "SHIP A TESTABLE BUILD IN 2-4 WEEKS, NOT QUARTERS",
+          "summary": "pubGENIUS is a full-stack studio building React, Node.js and AI products for startups. Wellspoken's CRM, with AI call analysis,",
+          "url": "https://www.pubgenius.io/?utm_campaign=QuickLink12192026&utm_source=tldrdata&utm_medium=newsletter",
+          "reading_time_minutes": null,
+          "source_domain": "pubgenius.io",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-data:2026-12-21:a19",
+          "order": 2,
+          "title": "shipped in 5 weeks. See the case studies",
+          "summary": "",
+          "url": "https://www.pubgenius.io/case-studies?utm_campaign=QuickLink12192026&utm_source=tldrdata&utm_medium=newsletter",
+          "reading_time_minutes": null,
+          "source_domain": "pubgenius.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-21:a20",
+          "order": 3,
+          "title": "POSTGRESQL AS PID 1: WHY A PROCESS IT NEVER STARTED CAN RESET EVERY CONNECTION",
+          "summary": "Run a lightweight init process in PostgreSQL containers so orphaned health checks or scripts cannot be adopted by the postmaster and trigger crash recovery when they fail.",
+          "url": "https://stormatics.tech/blogs/postgresql-pid-1-container-signals-part-2?utm_source=tldrdata",
+          "reading_time_minutes": 9,
+          "source_domain": "stormatics.tech",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-data:2026-12-21:a21",
+          "order": 4,
+          "title": "TRACING POSTGRESQL PRODUCTION BUILDS WITH EBPF AND DWARF",
+          "summary": "Matching a stripped PostgreSQL binary to its separate debug symbols lets eBPF trace lock activity on the production build without swapping in an unoptimized one.",
+          "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html?utm_source=tldrdata",
+          "reading_time_minutes": 35,
+          "source_domain": "jnidzwetzki.github.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}

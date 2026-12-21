@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-infosec:2026-12-21",
+  "sector": "TLDR InfoSec",
+  "sector_slug": "tldr-infosec",
+  "date": "2026-12-21",
+  "source_path": "TLDR InfoSec/article_21-12-2026.md",
+  "source_content_hash": "sha256:11b931b8b3daa7ef01146d4b34d8bbbabaf2224bf560ddb3a1856ae8e92652c0",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR INFORMATION SECURITY 2026-12-21",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-21:a04",
+          "order": 1,
+          "title": "INSIDE AN IDENTITY ATTACK: NO MALWARE, JUST A LOGIN 🔐",
+          "summary": "Stolen credentials are a gold mine for attackers. They don't have to write malware or find an exploit. All they need is a username and password for a clear path to the data behind them.\n\nSo what does that attack look like in real life? ThreatDown staged one across Microsoft Entra ID and Okta, from initial credential access to attempted data exfiltration. The guide breaks down:\n\n* What happens at each stage * How attackers move between systems * Why it matters for your team",
+          "url": "https://www.threatdown.com/dl-identity-attack-guide-itdr-across-entra-id-and-okta/?utm_source=tldr&utm_medium=content_syndication&utm_campaign=2026-12-21_tldr_infosec_primary_threatdown&utm_content=header_inside_identity_attack&utm_term=2026-12-21_tldr_infosec",
+          "reading_time_minutes": null,
+          "source_domain": "threatdown.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a05",
+          "order": 2,
+          "title": "[GET THE FREE GUIDE]",
+          "summary": "",
+          "url": "https://www.threatdown.com/dl-identity-attack-guide-itdr-across-entra-id-and-okta/?utm_source=tldr&utm_medium=content_syndication&utm_campaign=2026-12-21_tldr_infosec_primary_threatdown&utm_content=cta_guide&utm_term=2026-12-21_tldr_infosec",
+          "reading_time_minutes": null,
+          "source_domain": "threatdown.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "attacks-vulnerabilities",
+      "heading": "ATTACKS & VULNERABILITIES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-21:a06",
+          "order": 1,
+          "title": "NESTLÉ DATA BREACH",
+          "summary": "Extortion group The Cabal published Nestlé's Microsoft Entra ID directory in December, exposing almost 1 million employee and guest accounts plus over 1 million email addresses. Nestlé said the data also included some consumer and partner information.",
+          "url": "https://haveibeenpwned.com/Breach/Nestle?utm_source=tldrinfosec",
+          "reading_time_minutes": 1,
+          "source_domain": "haveibeenpwned.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a07",
+          "order": 2,
+          "title": "CYBERCROOKS GO SHOPPING AT THE RANGE, HOMEBASE, AND WILKO",
+          "summary": "CDS Superstores, which operates The Range, Homebase, and Wilko, disclosed a cyberattack that exposed customer data. Customers of The Range may have had names, email addresses, telephone numbers, order details, and limited payment information, such as cardholder name, expiry dates, card types, and masked card numbers. Homebase and Wilko customers only had names, email addresses, delivery addresses, telephone numbers, and order numbers potentially exposed.",
+          "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "theregister.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a08",
+          "order": 3,
+          "title": "LUXURY WATCHMAKER OMEGA DISCLOSES DATA BREACH IMPACTING CUSTOMERS",
+          "summary": "Luxury Swiss watchmaker OMEGA disclosed a cyberattack that exposed customer data. The exposed data includes full names, email addresses, telephone numbers, and purchase amounts. OMEGA said the breach occurred through a third-party component that connected the brand's online stores to payment providers.",
+          "url": "https://links.tldrnewsletter.com/1UFN0A",
+          "reading_time_minutes": 2,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "strategies-tactics",
+      "heading": "STRATEGIES & TACTICS",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-21:a09",
+          "order": 1,
+          "title": "THREAT RESEARCHER'S NOTEBOOK: WHAT 24,000 COMPILED EXPLOITATION DLLS REVEAL ABOUT NEMESIIS ATTACKS",
+          "summary": "ReversingLabs analyzed 24,657 DLLs compiled from NemesIIS (CVE-2026-142748) exploit requests between December 9 and 17. ASP.NET writes the attacker's injected VB.NET code into the class name of each DLL in the Temporary ASP.NET Files folder, and those DLLs showed that 76% of requests went beyond probing to command execution, theft of cloud and API secrets, and delivery of webshells, the TDGate miner, and the Sorry ransomware deployer. Since default IIS logs miss both the stolen data and the rotating command headers (X-C appeared more than twice as often as X-Cmd), defenders should hunt for App_Web_default.aspx DLLs compiled since December 8 with the included YARA rules, turn on IIS Enhanced Logging, and alert when w3wp.exe spawns cmd, PowerShell, wscript, or MSBuild.",
+          "url": "https://www.reversinglabs.com/blog/threat-researchers-notebook-what-24000-compiled-exploitation-dlls-reveal-about-nemesiis-attacks?utm_source=tldrinfosec",
+          "reading_time_minutes": 9,
+          "source_domain": "reversinglabs.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a10",
+          "order": 2,
+          "title": "WHEN THE PAYLOAD IS A PROMPT WHOSE ORDERS IS YOUR AI AGENT FOLLOWING?",
+          "summary": "Microsoft's December 8 ClickFix campaign used a PowerShell task runner to fetch opencode.exe, give it an attacker-written prompt.md tasking and a permissive config, and have it copy Chrome and Edge cookie databases into a ZIP for upload. The author turned the chain into six Defender KQL hunts that cover both attacker routes, bringing a new agent or reusing an installed one. The hunts look for new agent binaries run with automation flags, existing agents with new script-host parents or mode flags, downloaded text files passed to agents, rare install locations, collection commands up to five process generations below the agent, and archives named in later network connections. Since each signal has benign explanations, defenders should correlate findings by process and file identity, check the agent's actual permissions, and preserve the recovered task file before claiming exfiltration.",
+          "url": "https://detect.fyi/when-the-payload-is-a-prompt-whose-orders-is-your-ai-agent-following-53b3040fe7ca?utm_source=tldrinfosec",
+          "reading_time_minutes": 13,
+          "source_domain": "detect.fyi",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a11",
+          "order": 3,
+          "title": "I UNPACKED A FAKE YOUTUBE APK",
+          "summary": "A fake YouTube download page served a 3.8 MB APK that hid its payload behind five layers: a padded manifest, a dropper, a fake-store installer, a CyberArmor wrapper, and a custom cipher. The final app, EasyEarn, targets Bangladesh and phishes bKash and Nagad details, stealing device PINs and incoming SMS. It sends everything over unauthenticated HTTP to 108.186.112.34:3000, which also serves the C2 panel. The dropper config names a Tailscale Funnel server and a Cloudflare Workers backup.",
+          "url": "https://brodieorefice.substack.com/p/i-unpacked-a-fake-youtube-apk?utm_source=tldrinfosec",
+          "reading_time_minutes": 5,
+          "source_domain": "brodieorefice.substack.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-21:a12",
+          "order": 1,
+          "title": "APPSEC SUMMIT: WHERE DO LLMS BEAT TRADITIONAL SECURITY TESTING?",
+          "summary": "AI is accelerating vulnerability discovery, remediation - and attacks. Join security leaders from Atlassian, Google, McKinsey, and more [12] at Harness's virtual AppSec Summit on January 7. In six content-packed sessions, you'll discover the most urgent-to-know developments in AI-powered testing, automated remediation, autonomous",
+          "url": "https://www.harness.io/event/security-summit-2027?campaign_id=701jB0000091PNdQAM&utm_source=tldr&utm_medium=email-paid&utm_term=infosec-secondary",
+          "reading_time_minutes": null,
+          "source_domain": "harness.io",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a12-02",
+          "order": 2,
+          "title": "threats, and agent security. See the agenda and register",
+          "summary": "",
+          "url": "https://www.harness.io/event/security-summit-2027?campaign_id=701jB0000091PNdQAM&utm_source=tldr&utm_medium=email-paid&utm_term=infosec-secondary",
+          "reading_time_minutes": null,
+          "source_domain": "harness.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a13",
+          "order": 3,
+          "title": "BETTERLEAKS",
+          "summary": "Betterleaks is a secret exposure validation and remediation tool whose strength comes from its expressive configuration. Filtering, validation, analysis, and revocation logic are defined as Expr. Prefilters run before any regex matching occurs and only have access to the attributes map. Attributes describe a resource like a git patch.",
+          "url": "https://github.com/betterleaks/betterleaks?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a14",
+          "order": 4,
+          "title": "OPEN SUITE",
+          "summary": "Open Suite is a desktop application for testing the security of web applications. It sits between your browser and the application as an intercepting proxy, so you can capture, inspect, change, and replay every request. It then crawls and audits the application with the ZAP engine to find real vulnerabilities.",
+          "url": "https://github.com/open-web-security/open-suite?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a15",
+          "order": 5,
+          "title": "PII DETECTOR: MIT-LICENSED ALTERNATIVE TO PIIRANHA-V1 FOR PII REDACTION",
+          "summary": "PII Detector is an English-only, 71-million-parameter model that detects 17 personal-data types for redaction, with code and weights released under MIT terms as a commercial-use alternative to Piiranha-v1. The repository reports 49.3 texts per second on an 8-thread CPU against Piiranha-v1's 12.7, plus character-level F1 of 0.723 versus OpenMed PII Small's 0.675 on ai4privacy's 5,000-text validation set, where Piiranha-v1 scored 0.955 after training on that dataset.",
+          "url": "https://github.com/arsentev-ai/piiranha-alternative-detect-personal-information?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-21:a16",
+          "order": 1,
+          "title": "GET $20 FOR 2 MINUTES OF YOUR TIME (TLDR SURVEY)",
+          "summary": "The first 100 readers to complete our quick survey about this week's sponsored feature in TLDR InfoSec will receive a $20 gift card. Help",
+          "url": "https://danni763618.typeform.com/to/l0hwaLmk?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "danni763618.typeform.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a17",
+          "order": 2,
+          "title": "us shape what we feature next!",
+          "summary": "",
+          "url": "https://danni763618.typeform.com/to/l0hwaLmk",
+          "reading_time_minutes": null,
+          "source_domain": "danni763618.typeform.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a18",
+          "order": 3,
+          "title": "POSTMORTEM ON COMPILER EXPLORER HACKS 2026-12-17 THROUGH 2026-12-19",
+          "summary": "An automated attacker, very likely aided by AI, used a new kernel exploit to gain root access on Compiler Explorer and its admin machine. From there, it read stored secrets and spun up a $700 AWS GPU node, which it apparently used to run DeepSeek through a tunnel. After being locked out, the attacker returned with an older, still-unpatched Ubuntu kernel exploit and a chain of bugs in Compiler Explorer's Conan setup that leaked credentials, taking the library service offline for a few hours. Integrity checks found no changes to compilers, libraries, or site code, and the whole incident cost about $1,200 plus two days of Matt Godbolt's time.",
+          "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593?utm_source=tldrinfosec",
+          "reading_time_minutes": 3,
+          "source_domain": "patreon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a19",
+          "order": 4,
+          "title": "WHY IS MY BASIL TURNING YELLOW? NO. THE TITLE IS HOW I GOT A LIVE FEED OF EVERYONE'S GEMINI CHAT TITLES",
+          "summary": "Gemini's Punctual watch service streamed chat title updates to subscribers. It required no account, cookies, or OAuth token, and per-user notifications had their owner set to is_public, so the user ID in the path matched only events. Each event included the chat title, conversation ID, turn ID, status, timestamps, and a stable pseudonymous user identifier. Titles appeared while tasks were still in progress, and private objects returned UNAUTHENTICATED. Paul Koeck reported it on September 7, and Google fixed it on November 19.",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles?utm_source=tldrinfosec",
+          "reading_time_minutes": 5,
+          "source_domain": "paul.koeck.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a20",
+          "order": 5,
+          "title": "ANNA'S ARCHIVE SHUTS DOWN FOLLOWING SUSPECTED ENFORCEMENT ACTION",
+          "summary": "Anna's Archive, one of the largest shadow libraries, announced it was shutting down after suspected legal action. In addition to mirroring other collections, Anna's Archive made waves with an unprecedented 300 TB Spotify scraping project. Several volunteers have emerged to collect backups of the project's files, and the founder released PGP keys to verify the authenticity of future communications.",
+          "url": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "cyberinsider.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-21:a21",
+          "order": 1,
+          "title": "REACH 8 MILLION TECH PROFESSIONALS READING TLDR",
+          "summary": "Ads get ignored on social media but not in TLDR! Reach security engineers and CISOs where they actually pay attention. Learn more about sponsorship opportunities [21].",
+          "url": "https://advertise.tldr.tech/?utm_source=tldrinfosec&utm_medium=newsletter&utm_campaign=quicklinks12212026&sp=i5WwjOw6rHFm_eRkpL5CyY1R",
+          "reading_time_minutes": null,
+          "source_domain": "advertise.tldr.tech",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a07-02",
+          "order": 2,
+          "title": "CYBERCROOKS GO SHOPPING FOR CUSTOMER DATA AT THE RANGE, HOMEBASE, AND WILKO",
+          "summary": "CDS Superstores, which runs The Range, Homebase, and Wilko, has disclosed a cyberattack.",
+          "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "theregister.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a22",
+          "order": 3,
+          "title": "CRITICAL LITELLM PROXY FLAWS ENABLE ADMIN TAKEOVER AND AI PROVIDER API KEY THEFT",
+          "summary": "LiteLLM maintainers disclosed five advisories.",
+          "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "thehackernews.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-21:a23",
+          "order": 4,
+          "title": "HOW TO DETECT USB SNIFFERS AND HARDWARE TROJANS ON USB: AN INTERESTING AND CREATIVE ANTI-RESEARCH TRICK.",
+          "summary": "US academic researchers built SnoopDog, a system that detected USB bus sniffers and hardware trojans with 100% accuracy across 20 hubs, 12 devices, and 4 commercial sniffers by sending packets addressed to nonexistent devices and measuring the electromagnetic radiation produced when a man-in-the-middle tried to capture them.",
+          "url": "https://it4sec.substack.com/p/how-to-detect-usb-sniffers-and-hardware?utm_source=tldrinfosec%5B24%5D%5B25",
+          "reading_time_minutes": 1,
+          "source_domain": "it4sec.substack.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
