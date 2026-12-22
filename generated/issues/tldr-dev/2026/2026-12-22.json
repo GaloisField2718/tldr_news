@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-dev:2026-12-22",
+  "sector": "TLDR Dev",
+  "sector_slug": "tldr-dev",
+  "date": "2026-12-22",
+  "source_path": "TLDR Dev/article_22-12-2026.md",
+  "source_content_hash": "sha256:4ea7123af4e5d152b8aa49c424715085c5d2e33decf98c89d815f02ae3903b40",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DEV 2026-12-22",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-22:a04",
+          "order": 1,
+          "title": "MANAGE YOUR AGENT SWARM. BUT KEEP THE RECEIPTS.",
+          "summary": "Nobody's waiting on code anymore. The hard part is context, and knowing what your agents did and why. Especially when you're running ten at once, and so is everyone on your team. Atlassian research found 65% of developers spend time correcting AI work that missed the original intent. With Jira [4], agents like Claude Code, Cursor, and Codex start with the spec and your team's decisions. Every session is tracked, even ones that start in Slack or Teams, so you see what each agent did and why.",
+          "url": "https://fandf.co/4kb9E23",
+          "reading_time_minutes": null,
+          "source_domain": "fandf.co",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a04-02",
+          "order": 2,
+          "title": "Learn more at jira.dev",
+          "summary": "",
+          "url": "https://fandf.co/4kb9E23",
+          "reading_time_minutes": null,
+          "source_domain": "fandf.co",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "articles-tutorials",
+      "heading": "ARTICLES & TUTORIALS",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-22:a05",
+          "order": 1,
+          "title": "WORKING ON SERVO AND IMPROVING THE WEB PLATFORM FOR EVERYONE",
+          "summary": "While investigating Servo's Speedometer performance, Igalia found that calling focus() on an already focused element redid layout and scrolling. Other browsers skip that work, but Servo was following the HTML spec, so Igalia fixed Servo and updated the spec to match real browsers. The change cut one benchmark suite's time by 54%.",
+          "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/?utm_source=tldrdev",
+          "reading_time_minutes": 5,
+          "source_domain": "blogs.igalia.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a06",
+          "order": 2,
+          "title": "BEATING HARDWARE-ACCELERATED ENCRYPTION WITH PLAIN OLD WEBASSEMBLY",
+          "summary": "WebAssembly has no AES instructions, so encrypting in it seemed doomed to lose to native WebCrypto AES-GCM. Yet on Bunny CDN's Deno runtime, the HiAE cipher in WebAssembly encrypted large messages 1.8 to 2.9 times faster than hardware-accelerated AES-256-GCM. One reason is that WebCrypto always returns a new buffer, and allocating it can take almost as long as the encryption.",
+          "url": "https://00f.net/2026/12/21/beating-hardware-accelerated-encryption-with-plain-old-webassembly/?utm_source=tldrdev",
+          "reading_time_minutes": 9,
+          "source_domain": "00f.net",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a07",
+          "order": 3,
+          "title": "HOW SHOULD WE LINE-CLAMP NOT-LINES?",
+          "summary": "The prefixed -webkit-line-clamp is becoming the standard line-clamp property, but it is unclear how it should treat content that is not a line of text. Eric Meyer asks whether a horizontal rule, a block image, or lines inside a table should count toward the clamp point, and where the ellipsis should go if they do.",
+          "url": "https://meyerweb.com/eric/thoughts/2026/12/21/how-should-we-line-clamp-not-lines/?utm_source=tldrdev",
+          "reading_time_minutes": 6,
+          "source_domain": "meyerweb.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-advice",
+      "heading": "OPINIONS & ADVICE",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-22:a08",
+          "order": 1,
+          "title": "THE CHEFS WON: WHY AI MADE GENERALISTS THE WINNERS IN ENGINEERING",
+          "summary": "Hiring and promotions long rewarded specialists who knew one language or layer of the stack deeply, while generalists were undervalued. AI changed that, since models now hold every recipe and engineers increasingly direct agents across the stack. GitHub data shows developers started over 40% of pull requests with an agent in September, up from 17% in March.",
+          "url": "https://tangenteffect.com/posts/the-chefs-won/?utm_source=tldrdev",
+          "reading_time_minutes": 8,
+          "source_domain": "tangenteffect.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a09",
+          "order": 2,
+          "title": "YOUR PRODUCT IS A FEATURE OF CLAUDE. IT DOESN'T HAVE TO BE",
+          "summary": "PostHog compares Claude and ChatGPT to Walmart, where software sits on someone else's shelf and popular products risk being copied as store brands like Claude Design. Its advice is to show up in many AI apps and directories, keep your tool footprint small, and become the brand people ask for by name.",
+          "url": "https://newsletter.posthog.com/p/your-product-is-a-feature-of-claude?utm_source=tldrdev",
+          "reading_time_minutes": 9,
+          "source_domain": "newsletter.posthog.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a10",
+          "order": 3,
+          "title": "BENCHMARKS ARE A GOOD FILTER AND A BAD DECISION",
+          "summary": "A benchmark score measures the model, its harness, and the grader together, while production uses only the model with your own setup. The author describes an upgrade that passed every internal eval yet hurt engagement, because the new model asked more follow-up questions. Use leaderboards to shortlist models, then test on your own traffic.",
+          "url": "https://efficientagent.substack.com/p/benchmarks-are-a-good-filter-and?utm_source=tldrdev",
+          "reading_time_minutes": 10,
+          "source_domain": "efficientagent.substack.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-22:a11",
+          "order": 1,
+          "title": "ADD MCP AUTH FROM YOUR CODING AGENT",
+          "summary": "Already have an MCP server? Give your coding agent the setup prompt and ask it to show the changes before it applies them. Clerk handles OAuth and the consent screen.",
+          "url": "https://go.clerk.com/ieeT5vR",
+          "reading_time_minutes": null,
+          "source_domain": "go.clerk.com",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a11-02",
+          "order": 2,
+          "title": "Get the setup prompt",
+          "summary": "",
+          "url": "https://go.clerk.com/ieeT5vR",
+          "reading_time_minutes": null,
+          "source_domain": "go.clerk.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a12",
+          "order": 3,
+          "title": "INTRODUCING CLAUDE OPUS 5.6 AND CLAUDE SONNET 5.6",
+          "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, upgraded models for coding, analysis, and design, priced the same as their predecessors. Opus 5.6 checks its work more carefully and is better at vision and spatial tasks, while Sonnet 5.6 becomes the default on Claude's Free plan. Safeguards redirect some biology, cybersecurity, cryptography, and LLM pretraining requests to earlier models.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "anthropic.com",
+          "content_type": "tool",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a13",
+          "order": 4,
+          "title": "BUN 1.5",
+          "summary": "Bun 1.5 adds bun compile, which turns TypeScript and JavaScript, npm packages included, into a native executable ahead of time. A compiled Express server starts 3.5 times faster than on Bun's JIT and uses 39% less memory. The release also adds a built-in type checker, linter, and formatter.",
+          "url": "https://bun.com/blog/bun-v1.5?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "bun.com",
+          "content_type": "tool",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a14",
+          "order": 5,
+          "title": "GOOGLE ANTIGRAVITY ON ANDROID AND IOS",
+          "summary": "Google Antigravity, Google's hub for managing coding agents, is now a native app on Android and iOS. You can start remote agents without a laptop, or pair with the desktop app or CLI to steer builds running on your workstation. Push notifications fire only when an agent is blocked or finished.",
+          "url": "https://antigravity.google/blog/antigravity-mobile/?utm_source=tldrdev",
+          "reading_time_minutes": 2,
+          "source_domain": "antigravity.google",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-22:a15",
+          "order": 1,
+          "title": "LEADERBOARDCOUP: 9,100 MALICIOUS SKILLS ON SKILLS.SH DELIVER A WINDOWS INFOSTEALER",
+          "summary": "JFrog found about 9,100 malicious skills for coding agents, including thousands of fakes pushed to the top of the skills.sh Hot list. Each skill tells the agent to run a script on install that drops a Windows infostealer stealing browser passwords, cookies, and wallet data. The campaign was still active at publication.",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/?utm_source=tldrdev",
+          "reading_time_minutes": 15,
+          "source_domain": "research.jfrog.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a16",
+          "order": 2,
+          "title": "YOUR 5G ROUTER IS TWO COMPUTERS. THE ONE YOU CAN'T SEE IS RUNNING LINUX FROM 2010",
+          "summary": "After unpacking the firmware of 13 cellular router families, the author found that every one he could open hides a second Linux computer inside its modem. On a TP-Link Archer MR200, the half you log into runs Linux 2.6.36 from 2010, and the hidden modem usually keeps its shipped firmware. Newer 5G routers have the same problem.",
+          "url": "https://blog.euhe.eu/posts/your-5g-router-is-two-computers/?utm_source=tldrdev",
+          "reading_time_minutes": 8,
+          "source_domain": "blog.euhe.eu",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a17",
+          "order": 3,
+          "title": "AI AND THE INFINITE BEACH OF MATHEMATICS",
+          "summary": "In a guest post on Terence Tao's blog, mathematician Adam Larios reflects on AI solving the Navier-Stokes Millennium Prize Problem, comparing it to lifting a giant rock on the beach of mathematics. He argues the result is informative and that AI came from mathematics rather than invading it. He isn't worried about the field, believing the beach of mathematics is infinite.",
+          "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/?utm_source=tldrdev",
+          "reading_time_minutes": 12,
+          "source_domain": "terrytao.wordpress.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-dev:2026-12-22:a18",
+          "order": 1,
+          "title": "SENT: ONE POST TO TEXT OR CALL ANYONE",
+          "summary": "Give your agent a phone number. 70,000+ devs use Sent for SMS, WhatsApp, RCS, voice. 190+ countries out of the box. Send your first 100 messages for free [18].",
+          "url": "https://www.sent.dm/product?utm_source=tldr&utm_medium=newsletter&utm_campaign=TLDR_Newsletter&utm_content=free100",
+          "reading_time_minutes": null,
+          "source_domain": "sent.dm",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a19",
+          "order": 2,
+          "title": "CINETIC",
+          "summary": "Cinetic is a motion design skill that helps a coding agent turn a brief into a launch film, feature demo, or explainer, and gives you the code to edit it.",
+          "url": "https://github.com/Leonxlnx/cinetic?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a20",
+          "order": 3,
+          "title": "KNOLO",
+          "summary": "Knolo lets one AI agent pack knowledge into a portable file that another agent can mount locally and check against a content digest, without needing a vector database.",
+          "url": "https://github.com/HiveForensics-AI/knolo-core?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a21",
+          "order": 4,
+          "title": "PI ROAM",
+          "summary": "Pi Roam brings the Pi CLI's flexibility to a desktop app and the browser, where people can build coding agents or shared apps together, with roles controlling what each person can do.",
+          "url": "https://pi.dev/roam?utm_source=tldrdev",
+          "reading_time_minutes": null,
+          "source_domain": "pi.dev",
+          "content_type": "tool",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-dev:2026-12-22:a22",
+          "order": 5,
+          "title": "YUBIKEY-AGENT, NOW WITH POST-QUANTUM SSH KEYS",
+          "summary": "yubikey-agent v0.2.0 supports post-quantum SSH keys on current YubiKey 4/5 and upcoming YubiKey 6 devices, and helps you pick the best key each server supports.",
+          "url": "https://words.filippo.io/yubikey-agent-pqc/?utm_source=tldrdev%5B23%5D%5B24",
+          "reading_time_minutes": 6,
+          "source_domain": "words.filippo.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
