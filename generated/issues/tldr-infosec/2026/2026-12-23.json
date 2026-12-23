@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-infosec:2026-12-23",
+  "sector": "TLDR InfoSec",
+  "sector_slug": "tldr-infosec",
+  "date": "2026-12-23",
+  "source_path": "TLDR InfoSec/article_23-12-2026.md",
+  "source_content_hash": "sha256:0bd80a9e9233d61d86156b3961b9595c4b198a4ef42da8dae063380dbae36c8c",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR INFORMATION SECURITY 2026-12-23",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-23:a04",
+          "order": 1,
+          "title": "WHAT HAPPENS WHEN ATTACKERS BECOME AUTONOMOUS?",
+          "summary": "AI isn't just helping security teams find vulnerabilities faster. Attackers are gaining tools that probe applications, adapt their techniques, and exploit weaknesses with less human intervention. At Harness's free virtual AppSec Summit on January 7 [5], security experts from Atlassian, Amazon, Google, McKinsey, and more will explore:\n\n* FIND: Where LLM scanning beats traditional testing, and where it doesn't * FIX: Automating vulnerability triage and remediation * ANTICIPATE: Defending against autonomous attackers * GOVERN: Securing AI agents from development to runtime",
+          "url": "https://www.harness.io/event/security-summit-2027?campaign_id=701jB0000091PNdQAM&utm_source=tldr&utm_medium=email-paid&utm_campaign=2026-12-23_tldr_infosec_primary_harness&utm_content=header_what_happens_when&utm_term=infosec-primary_2026-12-23_tldr_infosec",
+          "reading_time_minutes": null,
+          "source_domain": "harness.io",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-infosec:2026-12-23:a07",
+          "order": 2,
+          "title": "Register [6] | See the agenda",
+          "summary": "",
+          "url": "https://www.harness.io/event/security-summit-2027?campaign_id=701jB0000091PNdQAM&utm_source=tldr&utm_medium=email-paid&utm_campaign=2026-12-23_primary_harness&utm_content=cta_agenda&utm_term=infosec-primary_2026-12-23",
+          "reading_time_minutes": null,
+          "source_domain": "harness.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "attacks-vulnerabilities",
+      "heading": "ATTACKS & VULNERABILITIES",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-23:a08",
+          "order": 1,
+          "title": "CLICKDIMENSIONS TAKES PLATFORM OFFLINE AS HACKERS ABUSE APP SECRETS ACROSS 18 TENANTS",
+          "summary": "Click, formerly ClickDimensions, has taken its platform offline. Huntress saw customer application secrets abused in 18 Microsoft 365 or Google Workspace tenants. Attackers used the secrets to get tokens for Dataverse, Azure Resource Manager, and Microsoft Graph. In one tenant, they added six secrets across three apps. Customers should remove the Entra ID client secret, review app sign-in activity, and check owner MFA.",
+          "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "thehackernews.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-23:a09",
+          "order": 2,
+          "title": "DIRTY WRAP IS THE LATEST IN A STRING OF LINUX KERNEL VULNERABILITIES",
+          "summary": "Dirty Wrap (CVE-2026-145930, CVSS 7.8) lets local unprivileged users gain root. The kTLS page cache flaw dates to kernel 4.20 and allows escaping a default Docker container on Ubuntu 22.04 and 24.04. Debian and AlmaLinux have patches while Ubuntu remains affected. TuxCare reports exploit files on hosting servers since December 17.",
+          "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/?utm_source=tldrinfosec",
+          "reading_time_minutes": 4,
+          "source_domain": "arstechnica.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-23:a10",
+          "order": 3,
+          "title": "APPLE PATCHES MOBILEBACKUP ZERO-DAY FLAW EXPLOITED IN ATTACKS",
+          "summary": "Apple released security updates to fix a high-severity SQL injection vulnerability discovered by researchers from OpenAI and The Citizen Lab. The vulnerability in Apple's MobileBack system framework for creating, managing, and restoring system backups can be exploited by attackers to read and modify application data, bypass protection mechanisms, escalate privileges, and execute system commands. Apple warned that attackers are exploiting this vulnerability in an “extremely sophisticated attack.”",
+          "url": "https://links.tldrnewsletter.com/gAwZfD",
+          "reading_time_minutes": 2,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "strategies-tactics",
+      "heading": "STRATEGIES & TACTICS",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-23:a11",
+          "order": 1,
+          "title": "INSIDE AN ARTEX OPERATOR WORKFLOW: HOW AUTOMATION SCALES CREDENTIAL THEFT AND FOLLOW-ON ACCESS",
+          "summary": "An ARTEX operator ran intrusions as a throughput pipeline, loading targets in batches of 500 into the AI-enabled offensive testing platform and tracking credentials collected per hour. The files identified exposed Jenkins, Docker, and Coolify services as targets and contained 174 n8n credential records plus 310 secret candidates. Rapid7 tested none of the secrets and found too little evidence to confirm a victim count or name an actor. Defenders should take management interfaces off the public internet, replace long-lived secrets with short-lived workload-bound credentials, and alert on IAM enumeration followed by key creation or bulk secret-store reads followed by new external logins.",
+          "url": "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access/?utm_source=tldrinfosec",
+          "reading_time_minutes": 17,
+          "source_domain": "rapid7.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-23:a12",
+          "order": 2,
+          "title": "HUMANS IN THE LOOP, AGENTS ON THE WIRE: STATE OF AI IN CYBER OPERATIONS",
+          "summary": "AI agents now carry out reconnaissance, exploitation, and lateral movement with little human input. Storm-0940 used the open-source ARTEX framework to reach privileged cloud access across multiple organizations, often within three hours. Initial access still relied mostly on stolen credentials and exposed services, and humans picked the targets in most 2026 intrusions, though Sekoia expects fully autonomous attacks to emerge in 2027. Defenders should patch known flaws faster, automate triage and response to match agent speed, and monitor AI infrastructure such as LiteLLM, Langflow, and Flowise as highly privileged systems, since attackers target it for API keys and compute.",
+          "url": "https://www.sekoia.com/blog/humans-in-the-loop-agents-on-the-wire-state-of-ai-in-cyber-operations?utm_source=tldrinfosec",
+          "reading_time_minutes": 30,
+          "source_domain": "sekoia.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-23:a13",
+          "order": 3,
+          "title": "WHAT TO DO WHEN YOU SUSPECT A SECURITY EVENT IN YOUR AWS ACCOUNT",
+          "summary": "AWS published a comprehensive guide on how to respond to a security event in your AWS account that goes from opening the initial support case to post-remediation hardening. After opening a support case, users should begin by taking immediate, reversible actions or use the AWS containment runbooks to contain and remove the attacker while preserving evidence. After the immediate containment operations, users should check other accounts and potential backdoors to ensure the attacker is fully removed and then run post-incident hardening.",
+          "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/?utm_source=tldrinfosec",
+          "reading_time_minutes": 5,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "launches-tools",
+      "heading": "LAUNCHES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-23:a14",
+          "order": 1,
+          "title": "REDACT: STRIP SECRETS FROM LOGS, JSON AND KUBERNETES YAML BEFORE THEY REACH AN LLM",
+          "summary": "redact is an open-source Go library and CLI that masks passwords, API keys, and tokens in text and structured data before they reach AI agents or other recipients. Across tests of eight tools, it hid 91% of the secrets found in those projects' test cases and processed log lines in 0.14 microseconds each. The comparison was not blind, and the tool still misses some secrets.",
+          "url": "https://github.com/skyhook-io/redact?utm_source=tldrinfosec",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-23:a15",
+          "order": 2,
+          "title": "PERCIVAL: FREE SECURITY SCANNER FOR VIBE-CODED AND AI-BUILT APPS",
+          "summary": "Percival is a free, local security scanner that tests a private copy of an AI-built app for vulnerabilities. It can retest after a coding agent applies fixes. Scans don't need an account or API key, do not upload code, and use only GET, HEAD, and OPTIONS requests. Its makers recommend scanning against a local or staging database rather than production.",
+          "url": "https://percivalhq.dev?utm_source=tldrinfosec",
+          "reading_time_minutes": 1,
+          "source_domain": "percivalhq.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-23:a16",
+          "order": 3,
+          "title": "GPT-6.2 CYBER IS REALLY GOOD AT MAKE-ME-ROOT EXPLOIT CHAINS",
+          "summary": "OpenAI released GPT-6.2 Cyber to select Daybreak Red customers. It chained six vulnerabilities across kernel and userspace in an unnamed vendor's appliance firmware with the chain giving a remote attacker root without credentials. It reached code execution in Chrome's renderer in 82.7 percent of ExploitBench Plus cases while Gemini Titanium managed 63.5 percent.",
+          "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "theregister.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-23:a17",
+          "order": 1,
+          "title": "SATYA NADELLA URGES CHEAPER, COORDINATED AI CYBER DEFENSES",
+          "summary": "AI has lowered the barrier to launching cyberattacks, letting attackers find and exploit vulnerabilities faster than companies can fix them. This could impose a \"permanent tax\" on businesses' cybersecurity spending. Microsoft CEO Satya Nadella has proposed a shared system that combines leading AI models for defense at or near the cost of compute, early access to advanced models for trusted security teams, and greater investment in security by design, faster patching, and containment.",
+          "url": "https://links.tldrnewsletter.com/tZ2rvv",
+          "reading_time_minutes": 6,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-23:a18",
+          "order": 2,
+          "title": "SWING AND MISS, TWICE: THE OFFICIAL MILVUS SDK SHIPS A BROKEN STEALER",
+          "summary": "Attackers pushed a credential stealer into pymilvus 3.0.6 through the project's release pipeline and sat on PyPI from 07:24 to 07:56 UTC on December 22. The code targets environment variables, PID 1 environment, cloud, and AI tool credentials. A path-unpacking ValueError and a namespace cleanup NameError stop exfiltration.",
+          "url": "https://www.aikido.dev/blog/pymilvus-compromised?utm_source=tldrinfosec",
+          "reading_time_minutes": 3,
+          "source_domain": "aikido.dev",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-23:a19",
+          "order": 3,
+          "title": "ARC IS OFFICIALLY DEAD, ALL SERVICES HAVE BEEN SHUT DOWN",
+          "summary": "Following The Browser Company's announcement in October, the Arc browser has officially shut down. When The Browser Company announced they were shutting down Arc, they cited the increasing number of threats due to the rapidly evolving AI-powered threat landscape. All Arc accounts have been deleted, and their data will be deleted within 30 days. Users are encouraged to migrate to The Browser Company's new Dia browser.",
+          "url": "https://www.neowin.net/news/arc-is-officially-dead-all-services-have-been-shut-down/?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "neowin.net",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-infosec:2026-12-23:a20",
+          "order": 1,
+          "title": "PALO ALTO NETWORKS TO ACQUIRE CLUTCH SECURITY TO DISCOVER AND SECURE ALL AI AGENT IDENTITIES ACROSS THE ENTERPRISE",
+          "summary": "Shadow AI agents and the API keys, tokens, and machine credentials they rely on are the target of Palo Alto Networks' planned acquisition of non-human identity startup Clutch Security, which will be built into Prisma AIRS after the deal closes, expected in the company's fiscal Q3 2027.",
+          "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-clutch-security-discover-and-secure?utm_source=tldrinfosec",
+          "reading_time_minutes": 2,
+          "source_domain": "investors.paloaltonetworks.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-23:a21",
+          "order": 2,
+          "title": "NESTLÉ CONFIRMS BREACH AFTER EXTORTION GROUP LEAKS OVER 1 MILLION EMPLOYEE AND PARTNER ACCOUNTS",
+          "summary": "The Cabal, an extortion group, leaked a copy of Nestlé's Microsoft Entra ID directory.",
+          "url": "https://ceoeconomy.com/article/nestl-confirms-breach-after-extortion-group-leaks-over-1-million-emplo?utm_source=tldrinfosec",
+          "reading_time_minutes": 3,
+          "source_domain": "ceoeconomy.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-infosec:2026-12-23:a22",
+          "order": 3,
+          "title": "HACKERS ACCESSED DATA OF 26.5 MILLION YAZIO USERS",
+          "summary": "Attackers used compromised technical credentials to enter Yazio's internal analytics environment on November 15-16.",
+          "url": "https://links.tldrnewsletter.com/2xEgoR[23][24",
+          "reading_time_minutes": 2,
+          "source_domain": "links.tldrnewsletter.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}

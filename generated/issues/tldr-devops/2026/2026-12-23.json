@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0.0",
+  "generator_version": "0.1.3",
+  "issue_id": "tldr-devops:2026-12-23",
+  "sector": "TLDR DevOps",
+  "sector_slug": "tldr-devops",
+  "date": "2026-12-23",
+  "source_path": "TLDR DevOps/article_23-12-2026.md",
+  "source_content_hash": "sha256:ab4c66610f2e50da25e68a184f00ed13c8423010abf90370359310e3afcd16bc",
+  "format_family": "links_block",
+  "parse_status": "complete",
+  "parse_warnings": [
+    {
+      "code": "footer_truncated",
+      "message": "Subscription/account footer truncated before parse",
+      "line": null
+    }
+  ],
+  "title": "TLDR DEVOPS 2026-12-23",
+  "sections": [
+    {
+      "id": "general",
+      "heading": "GENERAL",
+      "order": 1,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-23:a04",
+          "order": 1,
+          "title": "YOUR TERRAFORM PLATFORM SHOULDN'T BE A SINGLE POINT OF FAILURE",
+          "summary": "The recent HCP Terraform incident exposed a critical dependency for DevOps teams: access to state and the ability to deploy infrastructure changes can depend on a single vendor's availability. In this 40-minute on-demand session [5] featuring two technical demos, Spacelift demonstrates how to:\n\n* Automatically back up vendor-managed state to your own S3 bucket * Run Terraform and OpenTofu with self-managed backends * Enforce state management requirements through policy as code * Retain the ability to make emergency infrastructure changes",
+          "url": "https://events.spacelift.io/state-runs-resiliency-webinar?utm_source=tldr&utm_medium=email&utm_campaign=62106170-FY26+-+Webinar+-+State%2C+Runs%2C+and+Resiliency+-+December+2026&utm_content=header_terraform_platform_shouldnt&utm_term=2026-12-23",
+          "reading_time_minutes": null,
+          "source_domain": "events.spacelift.io",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-devops:2026-12-23:a06",
+          "order": 2,
+          "title": "",
+          "summary": "",
+          "url": "https://events.spacelift.io/state-runs-resiliency-webinar?utm_source=tldr&utm_medium=email&utm_campaign=62106170-FY26+-+Webinar+-+State%2C+Runs%2C+and+Resiliency+-+December+2026&utm_content=cta_watch_terraform_state&utm_term=2026-12-23_tldr_devops",
+          "reading_time_minutes": null,
+          "source_domain": "events.spacelift.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "news-trends",
+      "heading": "NEWS & TRENDS",
+      "order": 2,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-23:a07",
+          "order": 1,
+          "title": "AWS CODEBUILD NOW SUPPORTS LAMBDA MICROVM COMPUTE",
+          "summary": "CodeBuild's new Lambda MicroVM option gives each build an isolated MicroVM with Docker support and timeouts up to eight hours. Configurations provide up to 16 vCPUs, 32 GB of memory, and 128 GB of disk, while existing buildspec files work unchanged.",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/?utm_source=tldrdevops",
+          "reading_time_minutes": 2,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-23:a08",
+          "order": 2,
+          "title": "CLOUDFLARE INTRODUCES SPENDING LIMITS FOR WORKERS AND DURABLE OBJECTS",
+          "summary": "Cloudflare's Spend Management beta lets pay-as-you-go customers cap spending on Workers and Durable Objects. Once a limit is hit, new billable invocations are blocked. Spend data can lag by up to about 10 minutes.",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_source=tldrdevops",
+          "reading_time_minutes": 3,
+          "source_domain": "infoq.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-23:a09",
+          "order": 3,
+          "title": "WHAT'S NEW IN GIT 2.98.0?",
+          "summary": "Git 2.98.0 is out, with an experimental extension that lets repositories declare their object storage backend. This release also fixes a git log --follow performance regression and automatically reads .git-blame-ignore-revs. Git 3.0 is planned to ship alongside 2.99.1 in Spring 2027.",
+          "url": "https://about.gitlab.com/blog/whats-new-in-git-2-98-0/?utm_source=tldrdevops",
+          "reading_time_minutes": 13,
+          "source_domain": "about.gitlab.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "opinions-tutorials",
+      "heading": "OPINIONS & TUTORIALS",
+      "order": 3,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-23:a10",
+          "order": 1,
+          "title": "SPOTIFY INCIDENT - SEP 29, 2026",
+          "summary": "Two deployment changes interacted in Spotify's outage on September 29: a move to Argo Rollouts and an Argo CD ignore rule that covered only Deployments. Argo CD kept scaling the login service to its minimum, and recovery traffic hit about 200 times normal.",
+          "url": "https://surfingcomplexity.blog/2026/12/19/spotify-incident-sep-29-2026/?utm_source=tldrdevops",
+          "reading_time_minutes": 13,
+          "source_domain": "surfingcomplexity.blog",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-23:a11",
+          "order": 2,
+          "title": "CI EGRESS CONTROL: DOMAIN AND PATH SECURITY",
+          "summary": "Harness argues CI build machines need egress control, citing the Codecov breach and the tj-actions/changed-files compromise affecting more than 23,000 repositories. Its gateway fails closed, and a load test of about 1,000 concurrent builds showed a failure rate below 0.1%.",
+          "url": "https://www.harness.io/blog/your-ci-build-can-reach-the-entire-internet-it-shouldnt?utm_source=tldrdevops",
+          "reading_time_minutes": 13,
+          "source_domain": "harness.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "resources-tools",
+      "heading": "RESOURCES & TOOLS",
+      "order": 4,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-23:a12",
+          "order": 1,
+          "title": "IF YOUR AI FACTORY ISN'T RUNNING ON YOUR CLOUD, DO YOU EVEN OWN IT?",
+          "summary": "Don't let Big AI control your engineering delivery. Build on infrastructure you own: agents, models, and data stay yours. Get Union.ai's durable runtime [12] up and running on your cluster in as little as 15 minutes - no credit card, no sale call. Start free on AWS",
+          "url": "https://signup.hosted.unionai.cloud/sign-in?utm_source=Influencer&utm_medium=partnership&utm_campaign=TLDR+DevOps",
+          "reading_time_minutes": null,
+          "source_domain": "signup.hosted.unionai.cloud",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-devops:2026-12-23:a12-02",
+          "order": 2,
+          "title": "or GCP Marketplace",
+          "summary": "",
+          "url": "https://signup.hosted.unionai.cloud/sign-in?utm_source=Influencer&utm_medium=partnership&utm_campaign=TLDR+DevOps",
+          "reading_time_minutes": null,
+          "source_domain": "signup.hosted.unionai.cloud",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-23:a13",
+          "order": 3,
+          "title": "FLUID-SINAPIS: INTELLIGENT CLOUD NATIVE CACHE MANAGEMENT",
+          "summary": "Fluid-Sinapis combines Kubernetes, cache, and application metrics with an LLM agent that plans and reviews cache operations before executing them. Its initial release supports cache warming, eviction, expansion, and shrinking through Alluxio Runtime, with configurable policies and execution records.",
+          "url": "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/?utm_source=tldrdevops",
+          "reading_time_minutes": 8,
+          "source_domain": "cncf.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-23:a14",
+          "order": 4,
+          "title": "NOCA",
+          "summary": "NOCA is an experimental toolkit from NVIDIA for studying secure computer use by AI agents across desktop applications, browsers, and terminals. It runs tasks on isolated target machines, supports separate models for planning and execution, and records tool approvals, actions, and outcomes for inspection.",
+          "url": "https://github.com/NVIDIA/NOCA?utm_source=tldrdevops",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-23:a15",
+          "order": 5,
+          "title": "LLM-D ROUTER",
+          "summary": "llm-d Router is an entry point for inference traffic with load and prefix-cache aware routing, request prioritization, and flow control. It uses an Endpoint Picker with Envoy via ext-proc, and can run standalone or integrate with L7 load balancers through the Kubernetes Gateway API.",
+          "url": "https://github.com/llm-d/llm-d-router?utm_source=tldrdevops",
+          "reading_time_minutes": null,
+          "source_domain": "github.com",
+          "content_type": "github_repo",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "miscellaneous",
+      "heading": "MISCELLANEOUS",
+      "order": 5,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-23:a16",
+          "order": 1,
+          "title": "HOW WE BUILT UDP FLOOD PROTECTION FOR CLOUDFLARE REALTIME",
+          "summary": "Cloudflare built eBPF socket filters to protect its STUN and TURN services from UDP floods. The engineering breakdown explains why filtering at the socket layer fit its infrastructure better than XDP, and how shared rate limits previously caused legitimate video traffic to be dropped.",
+          "url": "https://blog.cloudflare.com/dos-protection-stun-turn/?utm_source=tldrdevops",
+          "reading_time_minutes": 13,
+          "source_domain": "blog.cloudflare.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-23:a17",
+          "order": 2,
+          "title": "ACCELERATING META'S MIGRATION TO POST-QUANTUM CRYPTOGRAPHY",
+          "summary": "Meta plans to complete its post-quantum cryptography mitigations by the end of 2027, prioritizing critical systems and moving authentication work forward alongside encryption. WhatsApp already uses hybrid post-quantum protection for connections between its apps and messaging servers, and has begun rolling it out for one-to-one end-to-end encrypted messages on mobile and web.",
+          "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/?utm_source=tldrdevops",
+          "reading_time_minutes": 7,
+          "source_domain": "engineering.fb.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    },
+    {
+      "id": "quick-links",
+      "heading": "QUICK LINKS",
+      "order": 6,
+      "articles": [
+        {
+          "id": "tldr-devops:2026-12-23:a18",
+          "order": 1,
+          "title": "DEPLOY VIBE-CODED APPS ON INFRASTRUCTURE YOU CAN GOVERN",
+          "summary": "Vibe coding's here to stay - and needs a path to (secure!) deployment. See a full workflow using Terraform and Spacelift to enable self-service, governed infrastructure for citizen developers.",
+          "url": "https://events.spacelift.io/vibe-coded-apps-governed-infrastructure?refid=tldr&utm_medium=email&utm_source=tldr&utm_campaign=60030801-FY26+-+Masterpoint+Webinar+-+Vibe-Coded+Apps+GitOps+-+January+2027",
+          "reading_time_minutes": null,
+          "source_domain": "events.spacelift.io",
+          "content_type": "sponsor",
+          "is_sponsor": true
+        },
+        {
+          "id": "tldr-devops:2026-12-23:a18-02",
+          "order": 2,
+          "title": "Join live",
+          "summary": "",
+          "url": "https://events.spacelift.io/vibe-coded-apps-governed-infrastructure?refid=tldr&utm_medium=email&utm_source=tldr&utm_campaign=60030801-FY26+-+Masterpoint+Webinar+-+Vibe-Coded+Apps+GitOps+-+January+2027",
+          "reading_time_minutes": null,
+          "source_domain": "events.spacelift.io",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-23:a19",
+          "order": 3,
+          "title": "AWS DEADLINE CLOUD NOW TRACKS IDLE WORKER COSTS",
+          "summary": "Deadline Cloud now reports compute costs incurred during worker startup, shutdown, and idle periods between jobs.",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/?utm_source=tldrdevops",
+          "reading_time_minutes": 1,
+          "source_domain": "aws.amazon.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        },
+        {
+          "id": "tldr-devops:2026-12-23:a20",
+          "order": 4,
+          "title": "GO VS. RUST: PLANETSCALE PROGRAMMER HELPS YOU PICK YOUR POISON",
+          "summary": "Go suits distributed networking, while Rust suits heavy computation.",
+          "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840?utm_source=tldrdevops%5B21%5D%5B22",
+          "reading_time_minutes": 4,
+          "source_domain": "theregister.com",
+          "content_type": "editorial",
+          "is_sponsor": false
+        }
+      ]
+    }
+  ]
+}
